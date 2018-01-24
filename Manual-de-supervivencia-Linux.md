@@ -151,6 +151,19 @@ Siempre que arranquemos la terminal, nos **encontramos** dentro de **nuestro dir
 
 ## Visualizando los ficheros
 
+Para ver los ficheros que hay en el directorio en el que nos encontramos, usamos el **comando ls**
+
+```
+obijuan@alpha02:~$ ls
+AI	   Documentos  Imágenes  Plantillas  Vídeos
+Descargas  Escritorio  Música	 Público
+```
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-04.png)
+
+
+
+
 TODO
 
 # Autor
