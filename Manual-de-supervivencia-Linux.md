@@ -61,7 +61,7 @@ Al hacer el **doble click** accedemos a la carpeta
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-09.png)
 
-Como la acabamos de crear, en su interior no hay nada, y lo vemos todo en blanco
+Como la acabamos de crear, en su interior **no hay nada** todavía, y lo vemos todo en blanco
 
 # Trabajando en la línea de comandos
 
