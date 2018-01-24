@@ -282,6 +282,42 @@ obijuan@alpha02:~/Descargas$ cp Ejemplo-1.tgz ~/test
 
 Otra manera equivalente de copiarlo sería usar como directorio destino **../test**
 
+Ahora **cambiamos al directorio test** para comprobar que efectivamente se ha copiado el archivo:
+
+```
+obijuan@alpha02:~/Descargas$ cd ..
+obijuan@alpha02:~$ cd test/
+obijuan@alpha02:~/test$ ls
+Ejemplo-1.tgz
+obijuan@alpha02:~/test$
+```
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-15.png)
+
+Aquí hemos cambiado de directorio en dos partes. Primero hemos subido al directorio superior (..) que es el personal, y luego hemos cambiado al de test. Esto lo poddríamos haber hecho con un único comando:
+
+```
+obijuan@alpha02:~/Descargas$ cd ../test
+```
+
+o también con:
+
+```
+obijuan@alpha02:~/Descargas$ cd ~/test
+```
+
+La copia del fichero se puede hacer del múltiples formas. Otra posibilidad hubiese sido movernos al directorio test y ejecutar:
+
+```
+obijuan@alpha02:~test$ cp ~/Descargas/Ejemplo-1.tgz .
+```
+
+En este comando hemos especificado la **ruta completa del fichero origen**: ~/Descargas y como **directorio destino** el **directorio actual**, que se identifica con el carácter **.** (punto)
+
+En esta **animación** se muestra el proceso de copia
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-17.gif)
+
 ## Descomprimir un archivo
 
 TODO
