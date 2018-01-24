@@ -16,6 +16,10 @@ En la parte de la izquierda tenemos la **barra de herramientas**, con accesos di
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-02.png)
 
+Nos aparecerá una **ventana nueva** donde veremos todas las **carpetas** y **archivos** que tenemos en nuestra **cuenta de usuario**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-03.png)
+
 # Trabajando en la línea de comandos
 
 TODO
