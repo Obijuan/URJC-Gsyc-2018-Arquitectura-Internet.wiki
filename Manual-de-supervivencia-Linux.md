@@ -145,7 +145,7 @@ Nos fijamos en los detalles. Aparece una **línea en blanco** con la informació
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-03.png)
 
-Cuando trabajamos en la terminal, denominamos a las carpetas con la palabra **directorio**. Nuestra carpeta personal será entonces nuestro **directorio personal**, que se denota por el **símbolo ~**
+Cuando trabajamos en la terminal, denominamos a las carpetas con la palabra **directorio**. Nuestra carpeta personal será entonces nuestro **directorio personal**, que se denota por el **símbolo \~**
 
 Siempre que arranquemos la terminal, nos **encontramos** dentro de **nuestro directorio personal**
 
