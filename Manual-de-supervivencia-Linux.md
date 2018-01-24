@@ -120,6 +120,10 @@ Nos **metemos** en la carpeta Ejemplo-1 para verlos
 
 Hay dos archivos, uno de texto, llamado **Mi-documento.txt** y una imagen de un pingüino: **tux.png** (Es la mascota de Linux) 
 
+En esta **animación** de muestra el ejemplo anterior
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-21.gif)
+
 # Trabajando en la línea de comandos
 
 TODO
