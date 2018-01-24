@@ -272,6 +272,16 @@ Ejemplo-1.tgz
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-13.png)
 
+Copiamos el fichero Ejemplo-1.tgz al directorio test. Para ello utilizamos el **comando cp**. Indicamos primero el **nombre** del archivo que queremos copiar, en este caso Ejemplo-1.tgz y a continuación el **directorio de destino**, que es **\~/test**
+
+```
+obijuan@alpha02:~/Descargas$ cp Ejemplo-1.tgz ~/test
+```
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-14.png)
+
+Otra manera equivalente de copiarlo sería usar como directorio destino **../test**
+
 ## Descomprimir un archivo
 
 TODO
