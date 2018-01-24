@@ -235,6 +235,24 @@ obijuan@alpha02:~/test$ ls
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-09.png)
 
+Para cambiar al directorio superior (en este caso el directorio personal) usamos el **comando cd ..**
+
+```
+obijuan@alpha02:~/test$ cd ..
+```
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-10.png)
+
+También podemos llegar al directorio personal, desde cualquier otro directorio (no sólo uno que esté por debajo) especificando el directorio **\~**
+
+```
+obijuan@alpha02:~/test$ cd ~
+```
+
+En esta **animación** se muestra un ejemplo de lo explicado
+
+
+
 
 # Autor
 
