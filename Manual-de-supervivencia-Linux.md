@@ -9,6 +9,7 @@
   * [Descomprimir archivos](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#descomprimir-archivos)
 * [Trabajando en la línea de comandos](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#trabajando-en-la-l%C3%ADnea-de-comandos)
   * [Arrancando la terminal](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#arrancando-la-terminal)
+  * [Visualizando los ficheros](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#visualizando-los-ficheros)
 
 # Introducción
 
