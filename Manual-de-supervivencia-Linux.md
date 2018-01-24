@@ -85,6 +85,11 @@ Al descargar el archivo, si estáis usando **Firefox**, os aparecerá una ventan
 
 Pincháis en **Save File** para guardar el fichero. Ya lo tenemos en Descargas. Nos vamos al gestor de fichero y navegamos hasta la **carpeta de Descargas** para comprobarlo
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-13.png)
+
+Ahí tenemos nuestro fichero. Lo vamos a **copiar a la carpeta AI**. Existen muchas formas de hacerlo, una de ellas sería la siguiente. Situamos el puntero sobre el fichero y le damos al **botón derecho**
+
+
 
 
 # Trabajando en la línea de comandos
