@@ -14,6 +14,8 @@ El funcionamiento del sistema operativo **GNU/Linux** usando la interfaz gráfic
 
 En los [laboratorios de la ETSIT](https://labs.gsyc.urjc.es/) tenemos instalado [Ubuntu 16.04.3LTS](https://es.wikipedia.org/wiki/Ubuntu#Ubuntu_16.04)
 
+## Abriendo el gestor de archivos
+
 Al entrar en nuestra cuenta y cerrar todas las ventanas, nos aparecerá un **escritorio** como este
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-01.png)
