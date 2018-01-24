@@ -264,6 +264,12 @@ Nos **descargamos** este archivo: [Ejemplo-1.tgz](https://github.com/Obijuan/URJ
 
 Abrimos un terminal y navegamos hasta el **directorio de Descargas**. Comprobamos que el fichero está ahí:
 
+```
+obijuan@alpha02:~$ cd Descargas/
+obijuan@alpha02:~/Descargas$ ls
+Ejemplo-1.tgz
+```
+
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-13.png)
 
 ## Descomprimir un archivo
