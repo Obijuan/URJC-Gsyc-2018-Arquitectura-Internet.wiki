@@ -61,7 +61,11 @@ Al hacer el **doble click** accedemos a la carpeta
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-09.png)
 
-Como la acabamos de crear, en su interior **no hay nada** todavía, y lo vemos todo en blanco
+Como la acabamos de crear, en su interior **no hay nada** todavía, y lo vemos todo en blanco. Para volver a nuestra carpeta personal (home) pinchamos en la parte superior donde pone **Carpeta personal**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-10.png)
+
+En la **barra superior** nos indicará la carpeta en la que **nos encontramos** actualmente, y también **la última en la que hemos estado**, por si queremos volver a ella. Por eso, nos aparece el nombre **AI** a la derecha de **Carpeta personal**, aunque ya no estamos en esa carpeta
 
 # Trabajando en la línea de comandos
 
