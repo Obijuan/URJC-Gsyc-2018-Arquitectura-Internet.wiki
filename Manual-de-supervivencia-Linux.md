@@ -38,7 +38,7 @@ Pulsamos el **botón derecho** del ratón y se nos abrirá este **menú**
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-04.png)
 
-pinchamos en la opción **Carpeta nueva**. Nos aparecerá una nueva carpeta con el nombre "Carpeta sin título"
+pinchamos en la opción **Carpeta nueva**. Nos aparecerá una nueva carpeta con el nombre **Carpeta sin título**
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-05.png)
 
