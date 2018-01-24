@@ -99,8 +99,9 @@ Elegimos la opción de **Pegar**
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-16.png)
 
-y se nos copia / mueve el fichero. El proceso completo se muestra en esta animación:
+y se nos **copia** / **mueve** el fichero. El proceso completo se muestra en esta **animación**:
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-17.gif)
 
 
 # Trabajando en la línea de comandos
