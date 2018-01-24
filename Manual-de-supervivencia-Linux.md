@@ -180,6 +180,9 @@ drwxr-xr-x 2 obijuan gsyc 4096 ene 24 12:44 Vídeos
 
 Ahora cada fila se corresponde con un fichero. A la **derecha** del todo vemos los **nombres de los ficheros** y la letra de la **izquierda** del todo nos indica el **tipo de fichero**. Una **d** significa que es un **directorio**
 
+En esta **animación** se muestra el **comando ls** en acción para ver los ficheros de nuestro directorio personal
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-06.gif)
 
 TODO
 
