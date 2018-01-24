@@ -22,7 +22,9 @@
 
 # Introducción
 
-TODO
+Las máquinas con el sistema operativo **GNU/Linux** se pueden manejar de dos formas: **modo usuario** o **modo experto**. En el modo usuario se utiliza la **interfaz gráfica** y su funcionamiento es muy parecido a cómo se hace con otros sistemas operativos. En el **modo experto** utilizamos la **línea de comandos**
+
+En las prácticas de la asignatura **Arquitectura de Internet**, en el primer curso de Ingeniería de Sistemas Audiovisuales y Multimedia en la  **Universidad Rey Juan Carlos**, utilizamos **máquinas virtuales** para crear configuraciones de **redes de ordenadores** y observar su funcionamiento. Estas máquinas tiene el sistema operativo GNU/Linux instalado, pero no está disponible la interfaz de usuario. Necesitaremos aprender a manejar mínimamente la línea de comandos
 
 # Trabajando con la interfaz gráfica
 
