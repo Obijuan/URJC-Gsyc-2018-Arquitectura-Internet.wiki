@@ -318,10 +318,35 @@ En esta **animación** se muestra el proceso de copia
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-17.gif)
 
+Si en vez de copiar queremos **mover** un fichero, usamos el **comando mv** en lugar de cp
+
 ## Descomprimir un archivo
 
-TODO
+Nos metemos en el **directorio test** donde hemos copiado el fichero Ejemlo-1.tgz. Se trata de un **archivo comprimido**
 
+```
+obijuan@alpha02:~$ cd test
+```
+
+Lo descomprimimos usando el **comando tar** y pasándole los argumentos **vzxf**
+
+```
+obijuan@alpha02:~/test$ tar vzxf Ejemplo-1.tgz 
+Mi-documento.txt
+Tux.png
+```
+
+comprobamos que están los ficheros:
+
+```
+obijuan@alpha02:~/test$ ls
+Ejemplo-1.tgz  Mi-documento.txt  Tux.png
+```
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-18.png)
+
+En esta **anmación** se muestra el proceso completo
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-19.gif)
 
 # Autor
 
