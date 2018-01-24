@@ -214,7 +214,26 @@ drwxr-xr-x 2 obijuan gsyc 4096 ene 24 12:44 Vídeos
 
 Comprobamos que efectivamente aparece el **directorio test**
 
-TODO
+## Navegando por los directorio
+
+Para **cambiar** a otro directorio usamos el **comando cd**. Vamos a meternos dentro del directorio recién credo test. Escribimos:
+
+```
+obijuan@alpha02:~$ cd test
+```
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-08.png)
+
+Vemos que ahora nos aparece la cadena **\~/test** indicando que estamos dentro del directorio test
+
+Dentro de este directorio no hay nada todavía, por lo que si ejecutamos el comando ls no saldrá nada:
+
+```
+obijuan@alpha02:~/test$ ls
+```
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-09.png)
+
 
 # Autor
 
