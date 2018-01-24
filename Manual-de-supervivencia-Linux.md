@@ -50,6 +50,12 @@ y pulsamos la tecla **Enter**. Ya tenemos la carpeta creada
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-07.png)
 
+## Entrando en la carpeta AI
+
+Para **acceder** a cualquier carpeta, situamos el **puntero del ratón sobre ella** y hacemos **doble click** con el botón izquierdo
+
+(foto)
+
 # Trabajando en la línea de comandos
 
 TODO
