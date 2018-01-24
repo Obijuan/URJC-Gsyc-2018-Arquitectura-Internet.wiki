@@ -38,6 +38,18 @@ Pulsamos el **botón derecho** del ratón y se nos abrirá este **menú**
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-04.png)
 
+pinchamos en la opción **Carpeta nueva**. Nos aparecerá una nueva carpeta con el nombre "Carpeta sin título"
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-05.png)
+
+Escribimos el nombre de la carpeta: **AI**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-06.png)
+
+y pulsamos la tecla **Enter**. Ya tenemos la carpeta creada
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-07.png)
+
 # Trabajando en la línea de comandos
 
 TODO
