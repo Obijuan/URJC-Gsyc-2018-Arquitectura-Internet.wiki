@@ -6,6 +6,7 @@
   * [Creando carpetas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#creando-carpetas)
   * [Navegando por las carpetas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#navegando-por-las-carpetas)
   * [Copiando/Moviendo archivos](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#copiandomoviendo-archivos)
+  * [Descomprimir archivos](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#descomprimir-archivos)
 
 # Introducción
 
