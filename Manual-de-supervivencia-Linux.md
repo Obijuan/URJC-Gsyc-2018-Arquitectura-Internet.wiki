@@ -249,9 +249,13 @@ También podemos llegar al directorio personal, desde cualquier otro directorio 
 obijuan@alpha02:~/test$ cd ~
 ```
 
+Si intentamos acceder a un directorio que no existe, o que no es un fichero normal (y no un directorio) obtendremos el mensaje de error: **No existe el archivo o el directorio**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-11.png)
+
 En esta **animación** se muestra un ejemplo de lo explicado
 
-
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-12.gif)
 
 
 # Autor
