@@ -15,6 +15,8 @@
   * [Copiando/Moviendo archivos](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#copiando--moviendo-archivos)
   * [Descomprimir un archivo](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#descomprimir-un-archivo)
 * [Autor](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#autor)
+* [Licencia](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#licencia)
+* [Enlaces]()
 
 # Introducción
 
