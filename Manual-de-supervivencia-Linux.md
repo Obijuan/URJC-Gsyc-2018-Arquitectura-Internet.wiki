@@ -79,6 +79,12 @@ Vamos a **descargar** un fichero de ejemplo, que se guardará en la carpeta **De
 
 * Fichero de ejemplo para **descargar**: [Ejemplo-1.tgz](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/Descarga/Ejemplo-1.tgz)
 
+Al descargar el archivo, si estáis usando **Firefox**, os aparecerá una ventana como esta
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-12.png)
+
+Pincháis en **Save File** para guardar el fichero. Ya lo tenemos en Descargas. Nos vamos al gestor de fichero y navegamos hasta la **carpeta de Descargas** para comprobarlo
+
 
 
 # Trabajando en la línea de comandos
