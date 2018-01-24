@@ -73,6 +73,10 @@ En este animación se puede ver un **ejemplo de navegación**. Primero se entra 
 
 * **Ejercicio 1**: Practicar la navegación, entrando en las diferentes carpetas (Descargas, Documentos, etc) y volviendo a la personal
 
+## Copiando/moviendo archivos
+
+
+
 # Trabajando en la línea de comandos
 
 TODO
