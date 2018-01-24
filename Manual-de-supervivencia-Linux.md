@@ -67,6 +67,12 @@ Como la acabamos de crear, en su interior **no hay nada** todavía, y lo vemos t
 
 En la **barra superior** nos indicará la carpeta en la que **nos encontramos** actualmente, y también **la última en la que hemos estado**, por si queremos volver a ella. Por eso, nos aparece el nombre **AI** a la derecha de **Carpeta personal**, aunque ya no estamos en esa carpeta
 
+En este animación se puede ver un **ejemplo de navegación**. Primero se entra en la **carpeta AI**, luego se vuelve a la **personal**, después se entra en **Descargas** y se vuelve otra vez a la **personal**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-11.gif)
+
+* **Ejercicio 1**: Practicar la navegación, entrando en las diferentes carpetas (Descargas, Documentos, etc) y volviendo a la personal
+
 # Trabajando en la línea de comandos
 
 TODO
