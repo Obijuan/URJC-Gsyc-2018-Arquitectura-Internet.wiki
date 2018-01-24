@@ -139,6 +139,16 @@ Se nos **abre la terminal**, que tiene un aspecto como este
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-02.png)
 
+Nos fijamos en los detalles. Aparece una **línea en blanco** con la información del **nombre de usuario**, la **máquina** y la **carpeta** en la que nos encontramos
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-03.png)
+
+Cuando trabajamos en la terminal, denominamos a las carpetas con la palabra **directorio**. Nuestra carpeta personal será entonces nuestro **directorio personal**, que se denota por el **símbolo ~**
+
+Siempre que arranquemos la terminal, nos **encontramos** dentro de **nuestro directorio personal**
+
+## Visualizando los ficheros
+
 TODO
 
 # Autor
