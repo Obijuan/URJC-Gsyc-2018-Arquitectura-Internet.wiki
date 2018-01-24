@@ -53,9 +53,15 @@ y pulsamos la tecla **Enter**. Ya tenemos la carpeta creada
 
 ## Navegando por las carpetas
 
-Para **acceder** a cualquier carpeta, situamos el **puntero del ratón sobre ella** y hacemos **doble click** con el botón izquierdo
+Para **acceder** a cualquier carpeta, situamos el **puntero del ratón sobre ella** y hacemos **doble click** con el botón izquierdo. Vamos a entrar en la carpeta que acabamos de crear: AI
 
-(foto)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-08.png)
+
+Al hacer el **doble click** accedemos a la carpeta
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-09.png)
+
+Como la acabamos de crear, en su interior no hay nada, y lo vemos todo en blanco
 
 # Trabajando en la línea de comandos
 
