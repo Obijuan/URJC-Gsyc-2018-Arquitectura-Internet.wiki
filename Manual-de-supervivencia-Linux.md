@@ -195,9 +195,18 @@ obijuan@alpha02:~$ mkdir test
 y a continuación **mostramos los ficheros** para comprobar que se ha creado test
 
 ```
-obijuan@alpha02:~$ ls
-AI	   Documentos  Imágenes  Plantillas  test
-Descargas  Escritorio  Música	 Público     Vídeos
+obijuan@alpha02:~$ ls -l
+total 40
+drwxr-xr-x 3 obijuan gsyc 4096 ene 24 12:43 AI
+drwxr-xr-x 2 obijuan gsyc 4096 ene 24 12:05 Descargas
+drwxr-xr-x 5 obijuan gsyc 4096 ene 24 12:00 Documentos
+drwxr-xr-x 2 obijuan gsyc 4096 ene 24 10:00 Escritorio
+drwxr-xr-x 2 obijuan gsyc 4096 ene 24 13:02 Imágenes
+drwxr-xr-x 2 obijuan gsyc 4096 oct  3 14:28 Música
+drwxr-xr-x 2 obijuan gsyc 4096 oct  3 14:28 Plantillas
+drwxr-xr-x 2 obijuan gsyc 4096 oct  3 14:28 Público
+drwxr-xr-x 2 obijuan gsyc 4096 ene 24 14:18 test
+drwxr-xr-x 2 obijuan gsyc 4096 ene 24 12:44 Vídeos
 ```
 
 TODO
