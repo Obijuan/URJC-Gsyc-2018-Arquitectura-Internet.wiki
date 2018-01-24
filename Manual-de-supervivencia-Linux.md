@@ -161,6 +161,22 @@ Descargas  Escritorio  Música	 Público
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-04.png)
 
+Nos aparece una **lista** de todos los nombres de los ficheros/directorios. Sin embargo, no sabemos qué es cada cosa. Pueden ser ficheros normales o directorios. Para obtener **más información** ejecutamos el comando ls con la **opción -l**
+
+```
+obijuan@alpha02:~$ ls -l
+total 36
+drwxr-xr-x 3 obijuan gsyc 4096 ene 24 12:43 AI
+drwxr-xr-x 2 obijuan gsyc 4096 ene 24 12:05 Descargas
+drwxr-xr-x 5 obijuan gsyc 4096 ene 24 12:00 Documentos
+drwxr-xr-x 2 obijuan gsyc 4096 ene 24 10:00 Escritorio
+drwxr-xr-x 2 obijuan gsyc 4096 ene 24 13:02 Imágenes
+drwxr-xr-x 2 obijuan gsyc 4096 oct  3 14:28 Música
+drwxr-xr-x 2 obijuan gsyc 4096 oct  3 14:28 Plantillas
+drwxr-xr-x 2 obijuan gsyc 4096 oct  3 14:28 Público
+drwxr-xr-x 2 obijuan gsyc 4096 ene 24 12:44 Vídeos
+```
+
 
 
 
