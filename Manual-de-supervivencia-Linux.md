@@ -97,6 +97,11 @@ Seleccionamos la opción de **Copiar**. Si en vez de copiar, queremos moverlo, s
 
 Elegimos la opción de **Pegar**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-16.png)
+
+y se nos copia / mueve el fichero. El proceso completo se muestra en esta animación:
+
+
 
 # Trabajando en la línea de comandos
 
