@@ -103,6 +103,9 @@ y se nos **copia** / **mueve** el fichero. El proceso completo se muestra en est
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-17.gif)
 
+## Descomprimir archivos
+
+Para **descomprimir** un fichero situamos el puntero del ratón sobre él, pulsamos el botón derecho y seleccionamos la opción **Extraer aquí**. Vamos a descomprimir el fichero **Ejemplo-1.tgz** que hemos copiado anteriormente
 
 # Trabajando en la línea de comandos
 
