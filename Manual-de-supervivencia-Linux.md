@@ -4,7 +4,7 @@
 * [Trabajando con la interfaz gráfica](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#trabajando-con-la-interfaz-gr%C3%A1fica)
   * [Abriendo el gestor de archivos](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#abriendo-el-gestor-de-archivos)
   * [Creando carpetas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#creando-carpetas)
-  * [Navegando por las carpetas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#entrando-en-la-carpeta-ai)
+  * [Navegando por las carpetas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Manual-de-supervivencia-Linux#navegando-por-las-carpetas)
 
 
 # Introducción
