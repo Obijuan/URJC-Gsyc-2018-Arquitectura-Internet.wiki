@@ -127,6 +127,8 @@ En esta **animación** de muestra el ejemplo anterior
 
 # Trabajando en la línea de comandos
 
+Aprenderemos los **comandos básicos** para hacer las mismas operaciones que hemos aprendido antes con la interfaz gráfica
+
 TODO
 
 # Autor
