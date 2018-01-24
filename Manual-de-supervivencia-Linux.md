@@ -129,6 +129,16 @@ En esta **animación** de muestra el ejemplo anterior
 
 Aprenderemos los **comandos básicos** para hacer las mismas operaciones que hemos aprendido antes con la interfaz gráfica
 
+## Arrancando la terminal
+
+Los comandos se introducen en **la terminal**. Es el icono con una pantalla negra que está en la parte superior izquierda. Pinchamos con el ratón para lanzarla
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-01.png)
+
+Se nos **abre la terminal**, que tiene un aspecto como este
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-02.png)
+
 TODO
 
 # Autor
