@@ -4,7 +4,9 @@ TODO
 
 # Trabajando con la interfaz gráfica
 
-TODO
+El funcionamiento del sistema operativo **GNU/Linux** usando la interfaz gráfica es exactamente igual que la de cualquier otro sistema operativo o tableta
+
+En los [laboratorios de la ETSIT](https://labs.gsyc.urjc.es/) tenemos instalado [Ubuntu 16.04.3LTS](https://es.wikipedia.org/wiki/Ubuntu#Ubuntu_16.04)
 
 
 # Trabajando en la línea de comandos
