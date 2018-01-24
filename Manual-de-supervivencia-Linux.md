@@ -260,7 +260,7 @@ En esta **animación** se muestra un ejemplo de lo explicado
 
 ## Copiando / moviendo archivos
 
-Nos **descargamos** este archivo: [Ejemplo-1.tgz](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/Descarga/Ejemplo-1.tgz), si no lo hemos hecho ya, y lo guardamos en la carpeta Descargas
+Nos **descargamos** este archivo: [Ejemplo-1.tgz](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/Descarga/Ejemplo-1.tgz), si no lo hemos hecho ya, y lo guardamos en la carpeta **Descargas**
 
 Abrimos un terminal y navegamos hasta el **directorio de Descargas**. Comprobamos que el fichero está ahí:
 
