@@ -75,6 +75,10 @@ En este animación se puede ver un **ejemplo de navegación**. Primero se entra 
 
 ## Copiando/moviendo archivos
 
+Vamos a **descargar** un fichero de ejemplo, que se guardará en la carpeta **Descargas**
+
+* Fichero de ejemplo para **descargar**: [Ejemplo-1.tgz](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/Descarga/Ejemplo-1.tgz)
+
 
 
 # Trabajando en la línea de comandos
