@@ -176,8 +176,9 @@ drwxr-xr-x 2 obijuan gsyc 4096 oct  3 14:28 Plantillas
 drwxr-xr-x 2 obijuan gsyc 4096 oct  3 14:28 Público
 drwxr-xr-x 2 obijuan gsyc 4096 ene 24 12:44 Vídeos
 ```
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-05.png)
 
-
+Ahora cada fila se corresponde con un fichero. A la **derecha** del todo vemos los **nombres de los ficheros** y la letra de la **izquierda** del todo nos indica el **tipo de fichero**. Una **d** significa que es un **directorio**
 
 
 TODO
