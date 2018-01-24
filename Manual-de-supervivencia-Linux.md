@@ -257,6 +257,14 @@ En esta **animación** se muestra un ejemplo de lo explicado
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-12.gif)
 
+## Copiando / moviendo archivos
+
+TODO
+
+## Descomprimir un archivo
+
+TODO
+
 
 # Autor
 
