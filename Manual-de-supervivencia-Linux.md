@@ -108,6 +108,18 @@ y se nos **copia** / **mueve** el fichero. El proceso completo se muestra en est
 
 Para **descomprimir** un fichero situamos el puntero del ratón sobre él, pulsamos el botón derecho y seleccionamos la opción **Extraer aquí**. Vamos a descomprimir el fichero **Ejemplo-1.tgz** que hemos copiado anteriormente
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-18.png)
+
+A los pocos segundos aparece la **carpeta Ejemplo-1**, que contiene los ficheros **descomprimidos**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-19.png)
+
+Nos **metemos** en la carpeta Ejemplo-1 para verlos
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-20.png)
+
+Hay dos archivos, uno de texto, llamado **Mi-documento.txt** y una imagen de un pingüino: **tux.png** (Es la mascota de Linux) 
+
 # Trabajando en la línea de comandos
 
 TODO
