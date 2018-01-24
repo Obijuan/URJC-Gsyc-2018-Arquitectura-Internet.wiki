@@ -89,7 +89,13 @@ Pincháis en **Save File** para guardar el fichero. Ya lo tenemos en Descargas. 
 
 Ahí tenemos nuestro fichero. Lo vamos a **copiar a la carpeta AI**. Existen muchas formas de hacerlo, una de ellas sería la siguiente. Situamos el puntero sobre el fichero y le damos al **botón derecho**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-14.png)
 
+Seleccionamos la opción de **Copiar**. Si en vez de copiar, queremos moverlo, seleccionamos Cortar. ahora **navegamos hasta la carpeta AI**, colocamos el puntero en un sitio donde no haya ficheros y pulsamos el **botón derecho**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-15.png)
+
+Elegimos la opción de **Pegar**
 
 
 # Trabajando en la línea de comandos
