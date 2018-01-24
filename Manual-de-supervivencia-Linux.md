@@ -209,6 +209,10 @@ drwxr-xr-x 2 obijuan gsyc 4096 ene 24 14:18 test
 drwxr-xr-x 2 obijuan gsyc 4096 ene 24 12:44 Vídeos
 ```
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-07.png)
+
+Comprobamos que efectivamente aparece el **directorio test**
+
 TODO
 
 # Autor
