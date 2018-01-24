@@ -24,6 +24,10 @@ Nos aparecerá una **ventana nueva** donde veremos todas las **carpetas** y **ar
 
 Vamos a crear una **carpeta nueva**, llamada **AI** (de Arquitectura de Internet), que será donde trabajemos
 
+Pulsamos el **botón derecho** del ratón y se nos abrirá este **menú**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-04.png)
+
 # Trabajando en la línea de comandos
 
 TODO
