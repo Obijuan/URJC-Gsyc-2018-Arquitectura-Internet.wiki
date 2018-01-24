@@ -184,6 +184,22 @@ En esta **animación** se muestra el **comando ls** en acción para ver los fich
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-06.gif)
 
+## Crear directorio
+
+Los directorios se crean con el **comando mkdir**. Vamos a crear el directorio **test**, que usaremos para hacer pruebas. Tecleamos el siguiente comando
+
+```
+obijuan@alpha02:~$ mkdir test
+```
+
+y a continuación **mostramos los ficheros** para comprobar que se ha creado test
+
+```
+obijuan@alpha02:~$ ls
+AI	   Documentos  Imágenes  Plantillas  test
+Descargas  Escritorio  Música	 Público     Vídeos
+```
+
 TODO
 
 # Autor
