@@ -12,6 +12,10 @@ Al entrar en nuestra cuenta y cerrar todas las ventanas, nos aparecerá un **esc
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-01.png)
 
+En la parte de la izquierda tenemos la barra de herramientas, con acceso a algunas aplicaciones. Vamos a abrir el **gestor de archivos** pinchando en este icono
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/pant-02.png)
+
 # Trabajando en la línea de comandos
 
 TODO
