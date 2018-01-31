@@ -105,6 +105,8 @@ Estas etiquetas se corresponden con el nombre que se les da a las **interfaces d
 
 Los cables los **eliminamos** igual que el resto de objetos: usando la herramienta de las **tijeras**. Nos situamos sobre el cable y hacemos **click** en él para borrarlo
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-11.gif)
+
 ## Grabando el escenario
 
 # Escenario con la red ya configurada
