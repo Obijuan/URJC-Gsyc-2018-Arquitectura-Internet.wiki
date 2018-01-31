@@ -7,6 +7,7 @@
   * [Colocando las máquinas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#colocando-las-m%C3%A1quinas)
     * [Creando el ordenador PC1](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#creando-el-ordenador-pc1)
     * [Colocando el resto de ordenadores PC](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#colocando-el-resto-de-ordenadores-pc)
+    * [Moviendo las máquinas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#moviendo-las-m%C3%A1quinas)
 
 # Introducción
 
