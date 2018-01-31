@@ -142,8 +142,11 @@ En este apartado veremos cómo **arrancar las máquinas virtuales**
 
 Podemos arrancar las **máquinas virtuales** con el escenario creado anteriormente, sin embargo, al no estar configuradas, se comportarán como **máquinas aisladas**. Así que partiremos de un **escenario que YA está configurado**.
 
-Bajamos este paquete:  [escenario-p0.tgz](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Descargas/escenario-p0.tgz) y lo **descomprimimos** en nuestra **carpeta de trabajo**. Si ya está creado el directorio escenario-p0, mejor borrarlo o seleccionar otra carpeta de trabajo donde no exista
+* **Bajamos este paquete**:  [escenario-p0.tgz](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Descargas/escenario-p0.tgz) y lo **descomprimimos** en nuestra **carpeta de trabajo**. Si ya está creado el directorio escenario-p0, mejor borrarlo o seleccionar otra carpeta de trabajo donde no exista
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-15.gif)
+
+* **Lanzamos netgui** y cargamos el **escenario-p0**
 
 ## Arrancando la máquina PC1
 
