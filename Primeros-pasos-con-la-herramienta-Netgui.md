@@ -17,7 +17,7 @@
     * [Quitando cables](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#quitando-cables)
     * [Moviendo máquinas cableadas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#moviendo-m%C3%A1quinas-cableadas)
   * [Grabando el escenario](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#grabando-el-escenario)
-* dd  
+* [Cargando un escenario](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#cargando-un-escenario)
 
 # Introducción
 
