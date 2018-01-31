@@ -20,7 +20,7 @@ Al cabo de unos segundos aparece la ventana de Bienvenida. Para **salir** usamos
 
 Crearemos un **escenario de red** paso a paso, compuesto por cinco **ordenadores PC**, dos **hubs** y un **router**. Aprenderemos a usar la interfaz gráfica
 
-(dibujo)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-02.png)
 
 ## Colocando las máquinas
 
