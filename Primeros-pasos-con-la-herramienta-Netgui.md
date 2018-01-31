@@ -19,6 +19,8 @@
   * [Grabando el escenario](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#grabando-el-escenario)
 * [Cargando un escenario](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#cargando-un-escenario)
 * [Trabajando con nuestro escenario de red](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#trabajando-con-nuestro-escenario-de-red)
+  * [Cargando el escenario con la red configurada](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#cargando-el-escenario-con-la-red-configurada)
+
 
 # Introducción
 
