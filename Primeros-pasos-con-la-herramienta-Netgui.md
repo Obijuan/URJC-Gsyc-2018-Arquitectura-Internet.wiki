@@ -61,6 +61,10 @@ Las máquinas, o cualquier otro objeto, los **eliminamos** seleccionado el **ico
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-06.gif)
 
+### Moviendo, centrando y haciendo zoom
+
+
+
 ## Colocando los hubs
 
 ## Colocando el Router
