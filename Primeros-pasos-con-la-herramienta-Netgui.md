@@ -24,6 +24,10 @@ Crearemos un **escenario de red** paso a paso, compuesto por cinco **ordenadores
 
 ## Colocando las máquinas
 
+Arrancamos Netgui. Colocaremos primero **todos los ordenadores PC**, empezando por el **PC1**
+
+### Creando el ordenador PC1
+
 ## Colocando los hubs
 
 ## Colocando el Router
