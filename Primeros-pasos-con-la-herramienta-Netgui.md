@@ -153,6 +153,8 @@ Podemos arrancar las **máquinas virtuales** con el escenario creado anteriormen
 
 ## Arrancando la máquina PC1
 
+Empezamos arrancando la máquina pc1. Para ello pinchamos en el icono superior xx y luego pinchamos en la máquina pc1. Se nos abrirá un terminal nuevo y la máquina empezará a arrancar
+
 ## Arrancando el resto de máquinas
 
 ## Apagando la máquina PC1
