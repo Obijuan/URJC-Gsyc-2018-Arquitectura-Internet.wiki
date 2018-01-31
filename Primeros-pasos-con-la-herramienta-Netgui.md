@@ -62,7 +62,7 @@ Las máquinas, o cualquier otro objeto, los **eliminamos** seleccionado el **ico
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-06.gif)
 
-### Cámara: Moviendo, centrando, acercando y alejando
+## Cámara: Moviendo, centrando, acercando y alejando
 
 Podemos hacer las siguientes operaciones con la cámara:
 
