@@ -18,6 +18,7 @@
     * [Moviendo máquinas cableadas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#moviendo-m%C3%A1quinas-cableadas)
   * [Grabando el escenario](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#grabando-el-escenario)
 * [Cargando un escenario](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#cargando-un-escenario)
+* [Trabajando con nuestro escenario de red](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#trabajando-con-nuestro-escenario-de-red)
 
 # Introducción
 
