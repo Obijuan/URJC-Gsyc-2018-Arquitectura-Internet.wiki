@@ -12,6 +12,7 @@
   * [Cámara: Moviendo, centrando, acercando y alejando](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#c%C3%A1mara-moviendo-centrando-acercando-y-alejando)
   * [Creando los hubs](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#colocando-los-hubs)
   * [Colocando el Router](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#colocando-el-router)
+  * [Conectando las máquinas en red](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#conectando-las-m%C3%A1quinas-en-red)
   
 
 # Introducción
