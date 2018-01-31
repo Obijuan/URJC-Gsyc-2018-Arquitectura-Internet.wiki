@@ -168,8 +168,17 @@ Repetimos la operación con el resto de máquinas. Al final, tenemos que tener 6
 
 Como en este escenario tenemos la **red configurada**, al cabo de un tiempo nos aparecerá en azul las **direcciones IP** de cada una de las **interfaces de las máquinas**
 
-(imagen)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-20.png)
 
 ## Apagando la máquina PC1
 
+Como cualquier máquina real, los ordenadores virtuales no podemos cerrarlos de golpe, sino que hay que hacerlo igual que los reales. Pinchamos en el **botón de desconectar** y a continuación en la máquina a apagar. Empezaremos por **pc1** por ejemplo
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-18.gif)
+
 ## Apagando el resto de máquinas
+
+Antes de terminar con Netgui, es muy importante **Cerrar todas las máquinas**. Lo hacemos una a una, en el orden que queramos
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-19.gif)
+
