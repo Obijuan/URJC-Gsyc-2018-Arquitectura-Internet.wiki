@@ -74,6 +74,10 @@ Podemos hacer las siguientes operaciones con la cámara:
 
 ## Colocando los hubs
 
+Continuamos creando nuestro escenario de prueba. Ahora colocamos los **hubs** pinchando en su icono correspondiente en la barra de herramientas (ver animación). Como cualquier otro elemento, lo podemos borrar y mover igual que hemos hecho con los ordenadores. En este caso, **no podemos asignarle un nombre**, sino que los pone Netgui: **hub1**, **hub2**...
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-08.gif)
+
 ## Colocando el Router
 
 ## Conectando las máquinas en red
