@@ -117,6 +117,12 @@ Las máquinas que ya están conectadas, también se pueden mover para recolocarl
 
 ## Grabando el escenario
 
+Una vez que tenemos el escenario ya creado, lo grabamos para poder seguir trabajando en él más adelante. Este escenario se graba en una carpeta (no en un fichero). Dicha carpeta no puede estar ya creada, o no dará error. Tiene que ser una carpeta que no exista
+
+Este ejemplo yo lo grabaré en la carpeta **AI/escenario-p0**. La Carpeta AI ya existe, pero escenario-p0 no.  No olvidar poner la barra **/** detrás de AI
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-13.gif)
+
 # Escenario con la red ya configurada
 
 ## Arrancando la máquina PC1
