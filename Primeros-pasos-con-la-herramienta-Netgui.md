@@ -132,7 +132,18 @@ En el apartado anterior hemos grabado el proyecto en la carpeta **AI/escenario-p
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-14.gif)
 
-# Escenario con la red ya configurada
+# Trabajando con nuestro escenario de red
+
+Una vez creado el escenario de red, ya podemos empezar a trabajar. En el escenario que hemos creado, las máquinas **NO están configuradas**, por lo que no se pueden comunicar todavía. Veremos cómo hacerlo en prácticas posteriores
+
+En este apartado veremos cómo **arrancar las máquinas virtuales**
+
+## Cargando el escenario con la red configurada
+
+Podemos arrancar las **máquinas virtuales** con el escenario creado anteriormente, sin embargo, al no estar configuradas, se comportarán como **máquinas aisladas**. Así que partiremos de un **escenario que YA está configurado**.
+
+Bajamos este paquete:  [escenario-p0.tgz](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Descargas/escenario-p0.tgz) y lo **descomprimimos** en nuestra **carpeta de trabajo**. Si ya está creado el directorio escenario-p0, mejor borrarlo o seleccionar otra carpeta de trabajo donde no exista
+
 
 ## Arrancando la máquina PC1
 
