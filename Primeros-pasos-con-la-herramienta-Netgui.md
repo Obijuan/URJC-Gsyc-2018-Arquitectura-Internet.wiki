@@ -101,6 +101,10 @@ Las máquinas se conectan **físicamente** entre sí usando **cables**. Seleccio
 
 Estas etiquetas se corresponden con el nombre que se les da a las **interfaces de ethernet** en las **máquinas linux**. Todas las conexiones tendrán la etiqueta **eth0** salvo el **Router**, que al estar conectado a **dos redes**, tendrá dos etiquetas: **eth0** y **eth1**
 
+### Quitando cables
+
+Los cables los **eliminamos** igual que el resto de objetos: usando la herramienta de las **tijeras**. Nos situamos sobre el cable y hacemos **click** en él para borrarlo
+
 ## Grabando el escenario
 
 # Escenario con la red ya configurada
