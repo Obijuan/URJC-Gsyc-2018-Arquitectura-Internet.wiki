@@ -5,6 +5,7 @@
 * [Arrancando Netgui](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#arrancando-netgui)
 * [Creando nuestro primer escenario](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#creando-nuestro-primer-escenario)
   * [Colocando las máquinas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#colocando-las-m%C3%A1quinas)
+    * [Creando el ordenador PC1](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#creando-el-ordenador-pc1)
 
 # Introducción
 
