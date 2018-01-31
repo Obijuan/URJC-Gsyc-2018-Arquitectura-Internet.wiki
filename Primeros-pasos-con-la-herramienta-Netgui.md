@@ -1,14 +1,26 @@
-TODO
 
 # Introducción
 
 # Arrancando Netgui
 
-# Colocando las máquinas
+# Creando nuestro primer escenario
 
-# Colocando los hubs
+## Colocando las máquinas
 
-# Colocando el Router
+## Colocando los hubs
 
-# Conectando las máquinas en red
+## Colocando el Router
 
+## Conectando las máquinas en red
+
+## Grabando el escenario
+
+# Escenario con la red ya configurada
+
+## Arrancando la máquina PC1
+
+## Arrancando el resto de máquinas
+
+## Apagando la máquina PC1
+
+## Apagando el resto de máquinas
