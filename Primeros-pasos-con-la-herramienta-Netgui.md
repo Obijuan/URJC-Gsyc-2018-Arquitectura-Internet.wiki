@@ -16,7 +16,8 @@
     * [Cableando las máquinas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#cableando-las-m%C3%A1quinas)
     * [Quitando cables](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#quitando-cables)
     * [Moviendo máquinas cableadas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#moviendo-m%C3%A1quinas-cableadas)
-  * [Grabando el escenario](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#grabando-el-escenario)  
+  * [Grabando el escenario](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#grabando-el-escenario)
+* dd  
 
 # Introducción
 
@@ -124,6 +125,12 @@ Este ejemplo yo lo grabaré en la carpeta **AI/escenario-p0**. La Carpeta AI ya 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-13.gif)
 
 # Cargando un escenario
+
+Cuando arrancamos Netgui no aparece ningún escenario. Bien lo creamos desde cero, como hemos hecho en el apartado anterior, o bien **cargamos** uno **ya creado anteriormente**. El proceso es muy sencillo: Seleccionamos la opción **File/Open** y navegamos hasta la carpeta que hemos usado para grabar el proyecto
+
+En el apartado anterior hemos grabado el proyecto en la carpeta **AI/escenario-p0**, así que seleccionamos **escenario-p0**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-14.gif)
 
 # Escenario con la red ya configurada
 
