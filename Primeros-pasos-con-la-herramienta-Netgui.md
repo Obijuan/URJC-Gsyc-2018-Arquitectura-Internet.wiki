@@ -3,6 +3,15 @@
 
 # Arrancando Netgui
 
+El **Netgui** ya está instalado en los ordenadores de los laboratorios. Para lanzarlo **abrimos la terminal** y escribimos el comando
+
+```
+netgui.sh
+```
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-01.gif)
+
+Al cabo de unos segundos se abre el programa. Para **salir** usamos la opción **File/Exit**
+
 # Creando nuestro primer escenario
 
 ## Colocando las máquinas
