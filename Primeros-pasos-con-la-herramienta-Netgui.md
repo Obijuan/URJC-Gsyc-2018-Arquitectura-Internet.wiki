@@ -1,6 +1,8 @@
 
 # Introducción
 
+En esta asignatura aprenderemos los conceptos de **redes de ordenadores** de una forma **práctica**, creando nuestras propias redes, configurándolas y analizando el tráfico que hay en ellas. Utilizaremos la herramienta Netgui, que nos permite crear los escenarios de red y lanzar las máquinas virtuales 
+
 # Arrancando Netgui
 
 El **Netgui** ya está instalado en los ordenadores de los laboratorios. Para lanzarlo **abrimos la terminal** y escribimos el comando
