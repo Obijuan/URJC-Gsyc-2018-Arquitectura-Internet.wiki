@@ -18,6 +18,10 @@ Al cabo de unos segundos aparece la ventana de Bienvenida. Para **salir** usamos
 
 # Creando nuestro primer escenario
 
+Crearemos un **escenario de red** paso a paso, compuesto por cinco **ordenadores PC**, dos **hubs** y un **router**. Aprenderemos a usar la interfaz gráfica
+
+(dibujo)
+
 ## Colocando las máquinas
 
 ## Colocando los hubs
