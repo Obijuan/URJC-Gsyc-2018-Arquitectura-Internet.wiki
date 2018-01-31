@@ -8,7 +8,7 @@ El **Netgui** ya está instalado en los ordenadores de los laboratorios. Para la
 ```
 netgui.sh
 ```
-Al cabo de unos segundos se abre el programa. Para **salir** usamos la opción **File/Exit**
+Al cabo de unos segundos aparece la ventana de Bienvenida. Para **salir** usamos la opción **File/Exit**
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-01.gif)
 
