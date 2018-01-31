@@ -9,6 +9,7 @@
     * [Colocando el resto de ordenadores PC](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#colocando-el-resto-de-ordenadores-pc)
     * [Moviendo las máquinas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#moviendo-las-m%C3%A1quinas)
     * [Eliminado máquinas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#eliminando-m%C3%A1quinas)
+    * [Cámara: Moviendo, centrando, acercando y alejando](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#c%C3%A1mara-moviendo-centrando-acercando-y-alejando)
 
 # Introducción
 
