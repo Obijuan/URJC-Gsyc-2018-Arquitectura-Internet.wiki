@@ -11,6 +11,7 @@
     * [Eliminado máquinas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#eliminando-m%C3%A1quinas)
   * [Cámara: Moviendo, centrando, acercando y alejando](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#c%C3%A1mara-moviendo-centrando-acercando-y-alejando)
   * [Creando los hubs](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#colocando-los-hubs)
+  
 
 # Introducción
 
@@ -80,6 +81,10 @@ Continuamos creando nuestro escenario de prueba. Ahora colocamos los **hubs** pi
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-08.gif)
 
 ## Colocando el Router
+
+Y seguimos el mismo proceso para colocar el **Router**, de nombre **r1**. Pinchamos en su icono correspondiente y lo colocamos de manera similar a los ordenadores y hubs
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-09.gif)
 
 ## Conectando las máquinas en red
 
