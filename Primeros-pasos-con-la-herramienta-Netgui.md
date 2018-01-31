@@ -49,6 +49,10 @@ Pinchamos en el icono del PC, en la parte superior izquierda. Colocamos el punte
 
 ### Moviendo las máquinas
 
+Tanto las máquinas, como cualquier otro objeto que coloquemos en el panel, los podemos **mover de posición**. Pinchamos en el **icono** superior con forma de **puntero de ratón**. Nos situamos **encima** del objeto a mover y pulsamos el **botón izquierdo**. Lo arrastramos a la nueva posición y soltamos el botón. Esta operación la podemos repetir con todos los ordenadores
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-05.gif)
+
 ### Eliminando máquinas
 
 ## Colocando los hubs
