@@ -14,6 +14,7 @@
   * [Colocando el Router](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#colocando-el-router)
   * [Conectando las máquinas en red](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#conectando-las-m%C3%A1quinas-en-red)
     * [Cableando las máquinas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#cableando-las-m%C3%A1quinas)
+    * [Quitando cables](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#quitando-cables)
   
 
 # Introducción
