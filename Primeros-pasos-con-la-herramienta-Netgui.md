@@ -99,7 +99,7 @@ Las máquinas se conectan **físicamente** entre sí usando **cables**. Seleccio
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-10.gif)
 
-Estas etiquetas se corresponden con el nombre que se les da a las **interfaces de ethernet** en las **máquinas linux**. Todas las conexiones tendrán la etiqueta **eth0** salvo el **Router**, que al estar conectado a dos redes, tendrá dos etiquetas: **eth0** y **eth1**
+Estas etiquetas se corresponden con el nombre que se les da a las **interfaces de ethernet** en las **máquinas linux**. Todas las conexiones tendrán la etiqueta **eth0** salvo el **Router**, que al estar conectado a **dos redes**, tendrá dos etiquetas: **eth0** y **eth1**
 
 ## Grabando el escenario
 
