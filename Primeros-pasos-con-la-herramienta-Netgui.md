@@ -36,6 +36,8 @@ Arrancamos Netgui. Colocaremos primero **todos los ordenadores PC**, empezando p
 
 ### Creando el ordenador PC1
 
+Pinchamos en el icono del PC, en la parte superior izquierda. Colocamos el puntero del ratón en la posición donde queremos situar el ordenador y clicamos. Se nos abrirá una **ventana** para introducir el **nombre de la máquina**. Por defecto nos aparece **pc1**, por lo que **pinchamos en OK**.
+
 ## Colocando los hubs
 
 ## Colocando el Router
