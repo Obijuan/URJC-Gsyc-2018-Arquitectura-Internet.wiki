@@ -8,6 +8,7 @@
     * [Creando el ordenador PC1](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#creando-el-ordenador-pc1)
     * [Colocando el resto de ordenadores PC](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#colocando-el-resto-de-ordenadores-pc)
     * [Moviendo las máquinas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui#moviendo-las-m%C3%A1quinas)
+    * []()
 
 # Introducción
 
@@ -55,6 +56,10 @@ Tanto las máquinas, como cualquier otro objeto que coloquemos en el panel, los 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-05.gif)
 
 ### Eliminando máquinas
+
+Las máquinas, o cualquier otro objeto, los **eliminamos** seleccionado el **icono de la tijera**, y **pinchando** en el ordenador que queremos **borrar**.  En esta animación se borran los ordenadores pc4 y pc5. Pero vuelve a colocarlos después porque los necesitaremos para el ejemplo :-)
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-06.gif)
 
 ## Colocando los hubs
 
