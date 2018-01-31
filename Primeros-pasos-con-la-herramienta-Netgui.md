@@ -89,6 +89,12 @@ Y seguimos el mismo proceso para colocar el **Router**, de nombre **r1**. Pincha
 
 ## Conectando las máquinas en red
 
+La última operación que nos queda es **conectar las máquinas físicamente entre sí**, usando **cables**. Seleccionamos la **herramienta de tirar cables** (icono del cable). Hacemos **click** en la **primera máquina** a conectar y luego en el **hub** (o a la inversa). Aparecerá una **línea recta** uniendo ambos equipos, con la **etiqueta eth0**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-10.gif)
+
+Estas etiquetas se corresponden con el nombre que se les da a las **interfaces de ethernet** en las **máquinas linux**. Todas las conexiones tendrán la etiqueta **eth0** salvo el **Router**, que al estar conectado a dos redes, tendrá dos etiquetas: **eth0** y **eth1**
+
 ## Grabando el escenario
 
 # Escenario con la red ya configurada
