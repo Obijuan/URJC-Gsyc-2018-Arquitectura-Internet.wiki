@@ -90,7 +90,11 @@ Y seguimos el mismo proceso para colocar el **Router**, de nombre **r1**. Pincha
 
 ## Conectando las máquinas en red
 
-La última operación que nos queda es **conectar las máquinas físicamente entre sí**, usando **cables**. Seleccionamos la **herramienta de tirar cables** (icono del cable). Hacemos **click** en la **primera máquina** a conectar y luego en el **hub** (o a la inversa). Aparecerá una **línea recta** uniendo ambos equipos, con la **etiqueta eth0**
+Por último crearemos la red en sí
+
+### Cableando las máquinas
+
+Las máquinas se conectan **físicamente** entre sí usando **cables**. Seleccionamos la **herramienta de tirar cables** (icono del cable). Hacemos **click** en la **primera máquina** a conectar y luego en el **hub** (o a la inversa). Aparecerá una **línea recta** uniendo ambos equipos, con la **etiqueta eth0**
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-10.gif)
 
