@@ -61,8 +61,15 @@ Las máquinas, o cualquier otro objeto, los **eliminamos** seleccionado el **ico
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-06.gif)
 
-### Moviendo, centrando y haciendo zoom
+### Cámara: Moviendo, centrando, acercando y alejando
 
+Podemos hacer las siguientes operaciones con la cámara:
+
+* **Desplazamiento de cámara**: Con la **herramienta de movimiento** activada (icono del ratón) pinchamos con el botón izquierdo sobre el fondo y lo arrastramos
+* **Centrado del escenario**. Si apretamos en la **herramienta de centrado** (icono superior derecho), la cámara se moverá hasta que el escenario esté centrado, aunque el nivel de zoom actual no varía
+* *Acercamiento/alejamiento** (zoom in/out): Pinchando con el **botón derecho** sobre el fondo y arrastramos el ratón a **derecha** o **izquierda** 
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-07.gif)
 
 
 ## Colocando los hubs
