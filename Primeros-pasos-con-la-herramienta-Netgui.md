@@ -108,6 +108,10 @@ Los cables los **eliminamos** igual que el resto de objetos: usando la herramien
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-11.gif)
 
+## Moviendo máquinas cableadas
+
+Las máquinas que ya están conectadas, también se pueden mover para recolocarlas. Lo hacemos igual que en el caso en el que no estaban cableadas: con la **herramienta de movimiento**
+
 ## Grabando el escenario
 
 # Escenario con la red ya configurada
