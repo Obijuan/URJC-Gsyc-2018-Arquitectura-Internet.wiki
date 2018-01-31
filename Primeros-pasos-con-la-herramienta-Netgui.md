@@ -161,6 +161,13 @@ Es importante ver que esa máquina es una **máquina virtual**, totalmente opera
 
 ## Arrancando el resto de máquinas
 
+Repetimos la operación con el resto de máquinas. Al final, tenemos que tener 6 máquinas virtuales, incluido el Router. Los hubs no son ordenadores. **Es muy importante abrir las máquinas de una en una**. Hasta que no haya terminado de arrancar una, no pasamos a la otra
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-17.gif)
+
+Como en este escenario tenemos la **red configurada**, al cabo de un tiempo nos aparecerá en azul las **direcciones IP** de cada una de las **interfaces de las máquinas**
+
+(imagen)
 
 ## Apagando la máquina PC1
 
