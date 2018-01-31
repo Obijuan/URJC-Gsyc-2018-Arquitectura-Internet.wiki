@@ -42,6 +42,10 @@ Pinchamos en el icono del PC, en la parte superior izquierda. Colocamos el punte
 
 ### Colocando el resto de Ordenadores PC
 
+**Repetimos** la operación para colocar el **resto de ordenadores PC**. Con cada **click** que hagamos, se colocará un **ordenador nuevo**. Sus nombres se pondrán en orden: pc2, pc3...  En este escenario dejaremos estos nombres, pero podemos asignarles cualquier otro
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-04.gif)
+
 ### Moviendo las máquinas
 
 ### Eliminando máquinas
