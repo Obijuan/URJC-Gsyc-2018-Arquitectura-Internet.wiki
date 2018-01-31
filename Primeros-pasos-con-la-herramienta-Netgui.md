@@ -3,6 +3,8 @@
 
 En esta asignatura aprenderemos los conceptos de **redes de ordenadores** de una forma **práctica**, creando nuestras propias redes, configurándolas y analizando el tráfico que hay en ellas. Utilizaremos la [herramienta Netgui](http://mobiquo.gsyc.es/netlab.html), que nos permite **crear los escenarios de red** y lanzar las **máquinas virtuales** 
 
+  Puedes encontrar **más información** sobre el programa en [este documento PDF](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Descargas/intro-netgui.pdf)
+
 # Arrancando Netgui
 
 El **Netgui** ya está instalado en los ordenadores de los laboratorios. Para lanzarlo **abrimos la terminal** y escribimos el comando
