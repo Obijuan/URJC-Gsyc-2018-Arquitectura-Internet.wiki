@@ -153,9 +153,14 @@ Podemos arrancar las **máquinas virtuales** con el escenario creado anteriormen
 
 ## Arrancando la máquina PC1
 
-Empezamos arrancando la máquina pc1. Para ello pinchamos en el icono superior xx y luego pinchamos en la máquina pc1. Se nos abrirá un terminal nuevo y la máquina empezará a arrancar
+Empezamos **arrancando la máquina pc1**. Para ello pinchamos en el icono superior de los dos **triángulos azules** y luego pinchamos en la **máquina pc1**. Se nos abrirá un terminal nuevo y la máquina empezará a arrancar. Una vez que ha arrancado, podemos escribir comandos. Por ejemplo ls, aunque no hay ficheros en nuestra carpeta personal de esa máquina
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-16.gif)
+
+Es importante ver que esa máquina es una **máquina virtual**, totalmente operativo, sólo que es **mínima**, y **no tiene interfaz gráfica**. Todo lo tendremos que hacer a través de la **línea de comandos**
 
 ## Arrancando el resto de máquinas
+
 
 ## Apagando la máquina PC1
 
