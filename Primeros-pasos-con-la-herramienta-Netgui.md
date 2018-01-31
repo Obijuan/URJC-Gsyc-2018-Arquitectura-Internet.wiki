@@ -123,6 +123,8 @@ Este ejemplo yo lo grabaré en la carpeta **AI/escenario-p0**. La Carpeta AI ya 
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s1-netgui/Pant-13.gif)
 
+# Cargando un escenario
+
 # Escenario con la red ya configurada
 
 ## Arrancando la máquina PC1
