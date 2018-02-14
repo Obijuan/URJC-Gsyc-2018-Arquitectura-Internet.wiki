@@ -93,3 +93,20 @@ Desde la **máquina virtual** nos podemos **comunicar** con el ordenador a trav�
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-07.png)
 
+En mi caso tengo **6 carpetas**. Si desde la máquina virtual nos al directorio **/hosthome**:
+
+```bash
+pc1:~# cd /hosthome/
+pc1:/hosthome# ls
+Descargas   Escritorio  Música      Público
+Documentos  Imágenes    Plantillas  Vídeos
+```
+Vemos esas mismas carpetas. Si ahora **creamos** un fichero nuevo, llamado por ejemplo, **hola.txt**, nos aparecerá en el **ordenador**. 
+
+
+
+
+
+
+Y vice-versa. Si en el ordenador creamos un fichero en la carpeta personal, lo veremos desde la máquina virtual
+
