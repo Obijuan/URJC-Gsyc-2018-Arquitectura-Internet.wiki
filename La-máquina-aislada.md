@@ -101,12 +101,8 @@ pc1:/hosthome# ls
 Descargas   Escritorio  Música      Público
 Documentos  Imágenes    Plantillas  Vídeos
 ```
-Vemos esas mismas carpetas. Si ahora **creamos** un fichero nuevo, llamado por ejemplo, **hola.txt**, nos aparecerá en el **ordenador**. 
+Vemos esas mismas carpetas. Si ahora **creamos** un fichero nuevo, llamado por ejemplo, **hola.txt**, nos aparecerá en el **ordenador**. Y Si lo editamos desde el ordenador, veremos los cambios en la máquina virtual
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-08.gif)
 
-
-
-
-
-Y vice-versa. Si en el ordenador creamos un fichero en la carpeta personal, lo veremos desde la máquina virtual
 
