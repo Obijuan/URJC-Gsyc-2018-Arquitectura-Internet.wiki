@@ -166,7 +166,7 @@ Resumen de algunos de los comandos que hemos aprendido:
 
 # Conclusiones
 
-Ya sabemos crear un **escenario** con **una máquina** en Netgui, y meternos dentro de ella. También hemos aprendido a comunicar esta **máquina virtual** la con el **ordenador local**, para intercambiar datos
+Ya sabemos crear un **escenario** con **una máquina** en Netgui, y meternos dentro de ella. También hemos aprendido a comunicar esta **máquina virtual** la con el **ordenador local**, para intercambiar datos. Ya estamos listos para añadir más máquinas y aprender sobre **Internet** construyendo redes con ellas
 
 # Autor
 
