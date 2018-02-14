@@ -116,3 +116,18 @@ pc1:/hosthome#
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-09.png)
 
 Esto lo utilizamos mucho cuando capturemos paquetes en la **red de máquinas virtuales**, y guardemos los resultados en el ordenador para **analizar** qué ha ocurrido
+
+* Resumen de comandos
+
+Resumen de algunos de los comandos que hemos aprendido:
+
+| Comando    |  Descripción |
+|------------|--------------|
+| *who am i* | Saber con qué usuario he entrado en la máquina |
+| *pwd*      | Saber en qué directorio estamos  |
+| *ls*       | Mostrar los ficheros del directorio en el que estoy |
+| *date*     | Mostrar en pantalla la fecha y la hora  |
+| *mcedit*   | Lanzar el editor para crear o modificar ficheros |
+| *cd*       | Cambiar a otro directorio | 
+
+* Conclusiones
