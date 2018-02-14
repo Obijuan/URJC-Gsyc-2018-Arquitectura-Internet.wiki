@@ -47,4 +47,7 @@ Con el comando **date** podemos saber la fecha y la hora
 pc1:~# date
 Wed Feb 14 16:21:56 UTC 2018
 ```
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-03.gif)
+
+
 
