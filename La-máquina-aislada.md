@@ -132,6 +132,8 @@ Lo creamos en la carpeta **prog**, en nuestro ordenador local, usando por ejempl
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-10.png)
 
+(**NOTA**: [Puedes encontrar más información sobre el ATOM y cómo usarlo en el laboratorio para programar en python desde este enlace](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/Configurando-el-entorno-de-trabajo:-Atom))
+
 En la **máquina virtual** nos metemos en el directorio **/hosthome/prog**. Veremos que allí se encuentra el fichero **hola.py**, y lo ejecutamos con el comando **python hola.py**
 
 ```bash
