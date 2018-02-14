@@ -117,6 +117,14 @@ pc1:/hosthome#
 
 Esto lo utilizamos mucho cuando capturemos paquetes en la **red de máquinas virtuales**, y guardemos los resultados en el ordenador para **analizar** qué ha ocurrido
 
+# Programando en python
+
+Aunque no es el objetivo de esta asignatura enseñar programación, ni crear programas, podemos utilizar los escenarios de red de netgui para **comunicar programas**, simulando que están en máquinas diferentes. Utilizaremos el lenguje **Python**. Estos programas lo crearemos en la carpeta **prog** dentro de la carpeta personal y los **ejecutaremos** desde la **máquina virtual**
+
+Empezaremos probando el programa **hola mundo** en python, que simplemente imprime una cadena en la pantalla. El programa es este:
+
+
+
 # Resumen de comandos
 
 Resumen de algunos de los comandos que hemos aprendido:
