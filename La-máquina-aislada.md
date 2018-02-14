@@ -49,6 +49,12 @@ Wed Feb 14 16:21:56 UTC 2018
 ```
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-03.gif)
 
+# Creando y editando ficheros
+
+Una de las cosas que tendremos que hacer con mucha frecuencia es crear y editar ficheros de texto para configurar la máquina. Esto lo haremos con el comando mcedit, que nos abrirá un editor en el terminal
+
+Vamos a crear un fichero de ejemplo. Lanzamos el editor
+
 # Comunicación con la máquina virtual
 
 Desde la **máquina virtual** nos podemos comunicar con el ordenador a través del directorio **/hosthome**
