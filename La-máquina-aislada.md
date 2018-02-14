@@ -160,7 +160,8 @@ Resumen de algunos de los comandos que hemos aprendido:
 | **date**     | Mostrar en pantalla la fecha y la hora  |
 | **mcedit**   | Lanzar el editor para crear o modificar ficheros |
 | **cd**       | Cambiar a otro directorio | 
+| **python**   | Ejecutar un comando en python |
 
 # Conclusiones
 
-Ya sabemos crear un escenario con una máquina en Netgui, y meternos dentro de ella. También hemos aprendido a comunicarla con el ordenador local, para intercambiar datos
+Ya sabemos crear un **escenario** con **una máquina** en Netgui, y meternos dentro de ella. También hemos aprendido a comunicar esta **máquina virtual** la con el **ordenador local**, para intercambiar datos
