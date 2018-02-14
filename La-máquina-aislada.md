@@ -84,8 +84,7 @@ pc1:~# mcedit fichero.txt
 ```
 y se nos **abre el fichero en el editor**. Hacemos los cambios y lo guardamos con **F2**
 
-
-
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-06.png)
 
 # Comunicación con la máquina virtual
 
