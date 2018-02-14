@@ -168,6 +168,7 @@ Resumen de algunos de los comandos que hemos aprendido:
 | **ls**       | Mostrar los ficheros del directorio en el que estoy |
 | **date**     | Mostrar en pantalla la fecha y la hora  |
 | **mcedit**   | Lanzar el editor para crear o modificar ficheros |
+| **cat**      | Mostrar el contenido de un fichero
 | **cd**       | Cambiar a otro directorio | 
 | **python**   | Ejecutar un comando en python |
 
