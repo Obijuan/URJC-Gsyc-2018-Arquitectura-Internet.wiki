@@ -51,9 +51,32 @@ Wed Feb 14 16:21:56 UTC 2018
 
 # Creando y editando ficheros
 
-Una de las cosas que tendremos que hacer con mucha frecuencia es crear y editar ficheros de texto para configurar la máquina. Esto lo haremos con el comando mcedit, que nos abrirá un editor en el terminal
+Una de las cosas que tendremos que hacer con mucha frecuencia es **crear** y **editar** ficheros de texto para configurar la máquina. Esto lo haremos con el comando **mcedit**, que nos abrirá un **editor** en el terminal
 
-Vamos a crear un fichero de ejemplo. Lanzamos el editor
+Vamos a crear un **fichero de ejemplo**, al que le daremos el nombre **fichero.txt**. Lanzamos el editor con este comando:
+
+```bash
+pc1:~# mcedit fichero.txt
+```
+Se **abre** el editor y **escribirmos** unas líneas de texto cualquiera. Cuando terminamos lo **grabamos** pulsando la tecla **F2** y ***salimos** apretando **F10**
+
+Comprobamos que se nos ha **creado** el fichero, con **ls**. Con el comando **cat** veremos su contenido
+
+```bash
+pc1:~# ls
+fichero.txt
+pc1:~# cat fichero.txt 
+Esto es una prueba de fichero de texto
+
+Grabamos con F2, y salimos con F10
+
+pc1:~#
+```
+
+
+
+
+
 
 # Comunicación con la máquina virtual
 
