@@ -3,7 +3,7 @@
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [Creando y arrancando la máquina](#creando-y-arrancando-la-m%C3%A1quina)
+* [Creando y arrancando la máquina Virtual](#creando-y-arrancando-la-m%C3%A1quina)
 * [Creando y editando ficheros](#creando-y-editando-ficheros)
 * [Comunicación con la máquina virtual](#comunicaci%C3%B3n-con-la-m%C3%A1quina-virtual)
 * [Programando en python](#programando-en-python)
@@ -17,7 +17,7 @@
 
 Empezaremos a estudiar las **redes de ordenadores**, y cómo funciona **internet**, desde lo más básico: un **ordenador aislado**. Aprenderemos cómo crear este escenario desde **Netgui**, lanzar la máquina virtual, ejecutar algunos comandos Linux, editar y crear ficheros y comunicar ambas máquinas: la real con la virtual
 
-# Creando y arrancando la máquina
+# Creando y arrancando la máquina Virtual
 
 **Lanzamos Netgui** y creamos un escenario con sólo con **una máquina**, a la que llamaremos **pc1** (el nombre por defecto). La arrancamos
 
