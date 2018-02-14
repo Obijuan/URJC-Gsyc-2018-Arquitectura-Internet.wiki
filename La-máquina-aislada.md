@@ -49,5 +49,7 @@ Wed Feb 14 16:21:56 UTC 2018
 ```
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-03.gif)
 
+# Comunicación con la máquina virtual
 
+Desde la **máquina virtual** nos podemos comunicar con el ordenador a través del directorio **/hosthome**
 
