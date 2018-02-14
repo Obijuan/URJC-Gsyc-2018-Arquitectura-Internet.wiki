@@ -13,7 +13,7 @@
 
 # Introducción
 
-TODO
+Empezaremos a estudiar las **redes de ordenadores**, y cómo funciona **internet**, desde lo más básico: un **ordenador aislado**. Aprenderemos cómo crear este escenario desde **Netgui**, lanzar la máquina virtual, ejecutar algunos comandos Linux, editar y crear ficheros y comunicar ambas máquinas: la real con la virtual
 
 # Creando y arrancando la máquina
 
