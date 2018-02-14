@@ -24,4 +24,21 @@ Para comprobar que realmente somos el usuario root, **ejecutamos este comando**:
 pc1:~# who am i
 root     tty0
 ```
+Con el comando **pwd** comprobamos en qué directorio estamos y con **ls** veremos los ficheros que están ahí guardados
+
+```bash
+pc1:~# pwd
+/root
+pc1:~# ls
+pc1:~#
+```
+
+Estamos en el directorio del root, y no hay ningún fichero
+
+Con el comando **date** podemos saber la fecha y la hora
+
+```bash
+pc1:~# date
+Wed Feb 14 16:21:56 UTC 2018
+```
 
