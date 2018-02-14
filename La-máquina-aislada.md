@@ -6,6 +6,7 @@
 * [Comunicación con la máquina virtual](#comunicaci%C3%B3n-con-la-m%C3%A1quina-virtual)
 * [Programando en python](#programando-en-python)
 * [Resumen de comandos](#resumen-de-comandos)
+* [Conclusiones](#conclusiones)
 
 # Introducción
 
