@@ -7,3 +7,13 @@ TODO
 **Lanzamos Netgui** y creamos un escenario con sólo con **una máquina**. La arrancamos
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/pant-01.gif)
+
+Esta máquina está **aislada del mundo**. No tiene conexión con otras máquinas. En ella sólo podremos ejecutar comandos Linux
+
+# Probando algunos comandos
+
+Esta es la **pantalla** que nos aparece al arrancar la máquina
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/pant-02.png)
+
+Hemos entrado como el **usuario root**, que es el **administrador**. Es decir, que tenemos superpoderes y podemos cambiar cualquier cosa de la máquina :-)
