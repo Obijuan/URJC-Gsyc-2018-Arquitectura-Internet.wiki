@@ -39,7 +39,7 @@ pc1:~# ls
 pc1:~#
 ```
 
-Estamos en el directorio del root, y no hay ningún fichero
+Estamos en el **directorio del root**, y **no** hay **ningún fichero**
 
 Con el comando **date** podemos saber la fecha y la hora
 
