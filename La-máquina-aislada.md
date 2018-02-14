@@ -105,4 +105,11 @@ Vemos esas mismas carpetas. Si ahora **creamos** un fichero nuevo, llamado por e
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-08.gif)
 
+Ahora tanto en la **máquina virtual** como en la **carpeta personal** vemos el nuevo fichero creado: **hola.txt**
 
+```bash
+pc1:/hosthome# ls
+Descargas   Escritorio  Imágenes  Plantillas  Vídeos
+Documentos  hola.txt    Música    Público
+pc1:/hosthome#
+```
