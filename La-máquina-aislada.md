@@ -31,6 +31,8 @@ Esta es la **pantalla** que nos aparece al arrancar la máquina
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/pant-02.png)
 
+En estas **máquinas virtuales** trabajaremos en la **línea de comandos**. Son máquinas muy básicas, que no tienen interfaz gráfica. Por contra, en el ordenador local sí que utilizaremos su interfaz gráfica
+
 Hemos entrado como el **usuario root**, que es el **administrador**. Es decir, que tenemos superpoderes y podemos cambiar cualquier cosa de la máquina :-)
 
 Para comprobar que realmente somos el usuario root, **ejecutamos este comando**:
