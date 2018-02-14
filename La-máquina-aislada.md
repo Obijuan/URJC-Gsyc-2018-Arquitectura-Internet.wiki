@@ -131,6 +131,20 @@ Lo creamos en la carpeta **prog**, en nuestro ordenador local, usando por ejempl
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-10.png)
 
+En la **máquina virtual** nos metemos en el directorio **/hosthome/prog**. Veremos que allí se encuentra el fichero **hola.py**, y lo ejecutamos con el comando **python hola.py**
+
+```bash
+pc1:/hosthome# cd prog/
+pc1:/hosthome/prog# ls
+hola.py
+pc1:/hosthome/prog# python hola.py 
+Ola k ase
+Programa en python o k ase
+pc1:/hosthome/prog#
+```
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-11.gif)
+
 # Resumen de comandos
 
 Resumen de algunos de los comandos que hemos aprendido:
