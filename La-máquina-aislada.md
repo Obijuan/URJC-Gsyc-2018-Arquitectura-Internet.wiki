@@ -117,17 +117,19 @@ pc1:/hosthome#
 
 Esto lo utilizamos mucho cuando capturemos paquetes en la **red de máquinas virtuales**, y guardemos los resultados en el ordenador para **analizar** qué ha ocurrido
 
-* Resumen de comandos
+# Resumen de comandos
 
 Resumen de algunos de los comandos que hemos aprendido:
 
 | Comando    |  Descripción |
 |------------|--------------|
-| *who am i* | Saber con qué usuario he entrado en la máquina |
-| *pwd*      | Saber en qué directorio estamos  |
-| *ls*       | Mostrar los ficheros del directorio en el que estoy |
-| *date*     | Mostrar en pantalla la fecha y la hora  |
-| *mcedit*   | Lanzar el editor para crear o modificar ficheros |
-| *cd*       | Cambiar a otro directorio | 
+| **who am i** | Saber con qué usuario he entrado en la máquina |
+| **pwd**      | Saber en qué directorio estamos  |
+| **ls**       | Mostrar los ficheros del directorio en el que estoy |
+| **date**     | Mostrar en pantalla la fecha y la hora  |
+| **mcedit**   | Lanzar el editor para crear o modificar ficheros |
+| **cd**       | Cambiar a otro directorio | 
 
-* Conclusiones
+# Conclusiones
+
+Ya sabemos crear un escenario con una máquina en Netgui, y meternos dentro de ella. También hemos aprendido a comunicarla con el ordenador local, para intercambiar datos
