@@ -7,6 +7,7 @@
 * [Programando en python](#programando-en-python)
 * [Resumen de comandos](#resumen-de-comandos)
 * [Conclusiones](#conclusiones)
+* [Autor](#autor)
 
 # Introducción
 
