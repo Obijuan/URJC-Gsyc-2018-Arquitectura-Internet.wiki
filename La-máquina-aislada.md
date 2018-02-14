@@ -4,6 +4,7 @@
 * [Creando y arrancando la máquina](#creando-y-arrancando-la-m%C3%A1quina)
 * [Creando y editando ficheros](#creando-y-editando-ficheros)
 * [Comunicación con la máquina virtual](#comunicaci%C3%B3n-con-la-m%C3%A1quina-virtual)
+* [Programando en python](#programando-en-python)
 
 # Introducción
 
