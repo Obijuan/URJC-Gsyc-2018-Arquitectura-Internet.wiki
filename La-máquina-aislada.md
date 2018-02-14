@@ -89,5 +89,7 @@ y se nos **abre el fichero en el editor**. Hacemos los cambios y lo guardamos co
 
 # Comunicación con la máquina virtual
 
-Desde la **máquina virtual** nos podemos comunicar con el ordenador a través del directorio **/hosthome**
+Desde la **máquina virtual** nos podemos **comunicar** con el ordenador a través del directorio **/hosthome**. Desde ese directorio tenemos acceso a nuestra **carpeta personal** del ordenador. Vamos a comprobarlo. Abrimos un **navegador de archivos** en el ordenador, para ver lo que tenemos en la carpeta personal:
+
+
 
