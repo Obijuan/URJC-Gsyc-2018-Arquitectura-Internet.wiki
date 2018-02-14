@@ -119,11 +119,17 @@ Esto lo utilizamos mucho cuando capturemos paquetes en la **red de máquinas vir
 
 # Programando en python
 
-Aunque no es el objetivo de esta asignatura enseñar programación, ni crear programas, podemos utilizar los escenarios de red de netgui para **comunicar programas**, simulando que están en máquinas diferentes. Utilizaremos el lenguje **Python**. Estos programas lo crearemos en la carpeta **prog** dentro de la carpeta personal y los **ejecutaremos** desde la **máquina virtual**
+Aunque **NO es el objetivo de esta asignatura** enseñar programación, ni crear programas, podemos utilizar los escenarios de red de netgui para **comunicar programas**, simulando que están en máquinas diferentes. Utilizaremos el lenguje **Python**. Estos programas lo crearemos en la carpeta **prog** dentro de la carpeta personal y los **ejecutaremos** desde la **máquina virtual**. Si te apetece aprender más cosas y quieres explorar nuevos territorios, esto es para tí :-)
 
-Empezaremos probando el programa **hola mundo** en python, que simplemente imprime una cadena en la pantalla. El programa es este:
+Empezaremos probando el programa **hola mundo** en python, que simplemente imprime una **cadena** en la pantalla. El programa es este ([hola.py](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Descargas/hola.py))
 
+```python
+print("Ola k ase")
+print("Programa en python o k ase")
+```
+Lo creamos en la carpeta **prog**, en nuestro ordenador local, usando por ejemplo el **editor Atom**:
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-10.png)
 
 # Resumen de comandos
 
