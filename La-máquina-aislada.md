@@ -18,7 +18,7 @@ Esta es la **pantalla** que nos aparece al arrancar la máquina
 
 Hemos entrado como el **usuario root**, que es el **administrador**. Es decir, que tenemos superpoderes y podemos cambiar cualquier cosa de la máquina :-)
 
-Para comprobar que realmente somos el usuario root, ejecutamos este comando:
+Para comprobar que realmente somos el usuario root, **ejecutamos este comando**:
 
 ```bash
 pc1:~# who am i
