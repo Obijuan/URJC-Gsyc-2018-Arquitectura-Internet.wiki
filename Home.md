@@ -8,6 +8,11 @@ Universidad Rey Juan Carlos de Madrid
 
 * [Primeros pasos con la herramienta Netgui](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui)
 
+  Netgui es la herramienta que utilizaremos para crear **escenarios de red** con máquinas virtuales y aprender sobre la **arquitectura de Internet**, de una forma práctica. Lo primero es  aprender a manejar esta herramienta
+
+* [La máquina aislada](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Primeros-pasos-con-la-herramienta-Netgui)
+
+
 * [Práctica 0: Ethernet](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Pr%C3%A1ctica-0:-Ethernet)
 
  
