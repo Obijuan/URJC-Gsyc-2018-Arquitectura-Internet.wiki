@@ -77,6 +77,15 @@ pc1:~#
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-05.gif)
 
+Para modificar un fichero ya creado, simplemente lanzamos el comando mcedit pasándole el nombre del fichero a editar. Por ejemplo, si queremos editar el fichero que acabamos de crear, fichero.txt, ejecutamos:
+
+```bash
+pc1:~# mcedit fichero.txt
+```
+y se nos **abre el fichero en el editor**. Hacemos los cambios y lo guardamos con **F2**
+
+
+
 
 # Comunicación con la máquina virtual
 
