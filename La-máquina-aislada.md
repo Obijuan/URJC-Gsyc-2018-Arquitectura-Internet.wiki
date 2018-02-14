@@ -115,3 +115,4 @@ pc1:/hosthome#
 ```
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-09.png)
 
+Esto lo utilizamos mucho cuando capturemos paquetes en la **red de máquinas virtuales**, y guardemos los resultados en el ordenador para **analizar** qué ha ocurrido
