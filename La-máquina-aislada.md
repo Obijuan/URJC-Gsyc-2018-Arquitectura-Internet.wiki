@@ -8,6 +8,7 @@
 * [Resumen de comandos](#resumen-de-comandos)
 * [Conclusiones](#conclusiones)
 * [Autor](#autor)
+* [Licencia](#licencia)
 
 # Introducción
 
