@@ -75,9 +75,7 @@ Grabamos con F2, y salimos con F10
 pc1:~#
 ```
 
-
-
-
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-05.gif)
 
 
 # Comunicación con la máquina virtual
