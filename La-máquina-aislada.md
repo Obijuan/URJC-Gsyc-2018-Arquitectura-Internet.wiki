@@ -58,6 +58,8 @@ Vamos a crear un **fichero de ejemplo**, al que le daremos el nombre **fichero.t
 ```bash
 pc1:~# mcedit fichero.txt
 ```
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-04.png)
+
 Se **abre** el editor y **escribirmos** unas líneas de texto cualquiera. Cuando terminamos lo **grabamos** pulsando la tecla **F2** y ***salimos** apretando **F10**
 
 Comprobamos que se nos ha **creado** el fichero, con **ls**. Con el comando **cat** veremos su contenido
