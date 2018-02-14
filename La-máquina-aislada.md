@@ -91,5 +91,5 @@ y se nos **abre el fichero en el editor**. Hacemos los cambios y lo guardamos co
 
 Desde la **máquina virtual** nos podemos **comunicar** con el ordenador a través del directorio **/hosthome**. Desde ese directorio tenemos acceso a nuestra **carpeta personal** del ordenador. Vamos a comprobarlo. Abrimos un **navegador de archivos** en el ordenador, para ver lo que tenemos en la carpeta personal:
 
-
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-07.png)
 
