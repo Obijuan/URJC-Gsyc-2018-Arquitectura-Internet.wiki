@@ -113,3 +113,5 @@ Descargas   Escritorio  Imágenes  Plantillas  Vídeos
 Documentos  hola.txt    Música    Público
 pc1:/hosthome#
 ```
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Pant-09.png)
+
