@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s2-una-maquina/Portada/Portada.png)
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
