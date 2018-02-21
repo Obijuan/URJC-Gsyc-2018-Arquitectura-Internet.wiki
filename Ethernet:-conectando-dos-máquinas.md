@@ -10,7 +10,7 @@ TODO
 
 # Dos máquinas sin conectar
 
-Comenzaremos por crear un **escenario*** en **netgui** con **dos** ordenadores PC **aislados**, sin conexión de red entre ellos
+Comenzaremos por crear un **escenario** en **netgui** con **dos** ordenadores PC **aislados**, sin conexión de red entre ellos
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/pant-01.png)
 
