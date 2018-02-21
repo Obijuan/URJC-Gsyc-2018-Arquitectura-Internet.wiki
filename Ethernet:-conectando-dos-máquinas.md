@@ -26,5 +26,21 @@ TODO
 
 ## Creando el escenario
 
+TODO
 
-## dd 
+## Activando la ethernet en PC1
+
+TODO
+* ifconfig 
+* ifconfig eth0
+* ifconfig eth0 up
+* ifconfig
+
+Dirección hardware
+
+## Activando la ethernet en PC2
+
+## Enviando tramas desde PC1 a PC2
+
+
+
