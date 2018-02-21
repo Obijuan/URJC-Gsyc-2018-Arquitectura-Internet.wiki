@@ -44,4 +44,17 @@ Dirección hardware
 
 $HOME/netgui
 
+## Enviando tramas desde PC2 a PC1
 
+## Capturando tramas
+
+# Analizando las tramas con wireshark
+
+# Tramas recibidas por el nivel superior
+
+TODO
+
+Programa python de recepcion de tramas. Solo las que van con la direccion para mi se procesan (o broadcast)
+
+
+Titulo siguiente: Ethernet: varias máquinas en red local
