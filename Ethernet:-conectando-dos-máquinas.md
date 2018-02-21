@@ -24,9 +24,11 @@ En Linux, los **interfaces de red** para identificar conexiones de tipo **ethern
 
 Todas las máquinas, además de sus interfaces físcios, disponen de una **interfaz de red lógica**, denominada **loopback**, y denotada por el nemónico **lo**. Se trata de una interfaz que hace "eco" de todo lo transmitido por el ordenador. Se usa para poder comunicar procesos dentro del ordenador, simulando una red real (pero en realidad todo se queda dentro del ordenador. Nada sale a la red real)
 
+(dibujo)
+
+## ifconfig: Viendo las interfaces de red
 TODO
 
-* Interfaces de red
 * Lanzar una máquina
 * ifconfig --> Interface lo (loopback). Interfaz lógica
 * ifconfig eth0
