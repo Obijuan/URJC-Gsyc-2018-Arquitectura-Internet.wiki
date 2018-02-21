@@ -42,5 +42,6 @@ Dirección hardware
 
 ## Enviando tramas desde PC1 a PC2
 
+$HOME/netgui
 
 
