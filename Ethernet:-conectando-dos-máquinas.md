@@ -14,7 +14,7 @@ Comenzaremos por crear un **escenario** en **netgui** con **dos** ordenadores PC
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/pant-01.png)
 
-Para poder **comunicarse** entre ellos **necesitamos** que los ordenadores dispongan del **hardware necesario**. Bien **Wifi**, o bien una **tarjeta de red** para conectarse por **cable**. En esta asignatura utilizaremos ordenadores con **redes Ethernet**, que usan cables
+Para poder **comunicarse** entre ellos **necesitamos** que los ordenadores dispongan del **hardware necesario**. Bien **Wifi**, o bien una **tarjeta de red** para conectarse por **cable**. En esta asignatura utilizaremos ordenadores con **redes Ethernet**, que usan **cables**
 
 
 TODO
