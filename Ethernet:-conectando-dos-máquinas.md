@@ -27,7 +27,8 @@ Todas las máquinas, además de sus interfaces físcios, disponen de una **inter
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/pant-02.png)
 
-## ifconfig: Viendo las interfaces de red
+## Mostrando las interfaces de red: ifconfig
+
 TODO
 
 * Lanzar una máquina
