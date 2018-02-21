@@ -16,9 +16,17 @@ Comenzaremos por crear un **escenario** en **netgui** con **dos** ordenadores PC
 
 Para poder **comunicarse** entre ellos **necesitamos** que los ordenadores dispongan del **hardware necesario**. Bien **Wifi**, o bien una **tarjeta de red** para conectarse por **cable**. En esta asignatura utilizaremos ordenadores con **redes Ethernet**, que usan **cables**
 
+## Interfaces de red
+
+Cada ordenador dispondrá de su propia **tarjeta de red**, que le permite tanto **transmitir** información hacia **la red**, como **recibirla** de ella. Los denominamos de manera genérica: **interfaces de red**. Un ordenador puede tener **varios interfaces de red**, que le permite conectarse a redes diferentes
+
+En Linux, los **interfaces de red** para identificar conexiones de tipo **ethernet**, se denotan por **eth0**, **eth1**, etc. Son interfaces con **existencia físicia**: eth0 se corresponde con la primera tarjeta de red conectada, eth1 con la segunda, etc.
+
+Todas las máquinas, además de sus interfaces físcios, disponen de una **interfaz de red lógica**, denominada **loopback**, y denotada por el nemónico **lo**. Se trata de una interfaz que hace "eco" de todo lo transmitido por el ordenador. Se usa para poder comunicar procesos dentro del ordenador, simulando una red real (pero en realidad todo se queda dentro del ordenador. Nada sale a la red real)
 
 TODO
 
+* Interfaces de red
 * Lanzar una máquina
 * ifconfig --> Interface lo (loopback). Interfaz lógica
 * ifconfig eth0
