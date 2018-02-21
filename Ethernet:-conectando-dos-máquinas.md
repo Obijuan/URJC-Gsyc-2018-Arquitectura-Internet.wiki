@@ -3,6 +3,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Dos máquinas sin conectar](#dos-m%C3%A1quinas-sin-conectar)
+  * [Interfaces de red](#interfaces-de-red)
 
 # Introducción
 
