@@ -129,8 +129,13 @@ En esta asignatura vamos a utilizar la **nomenclatura clásica** para las interf
 
 La **nueva nomenclatura** es un poco más complicada para los humanos, pero ofrece muchas ventanas y hace la vida de los administradores de red un poco más fácil. Se denomina [nombres de interfaces de red predecibles](https://www.freedesktop.org/wiki/Software/systemd/PredictableNetworkInterfaceNames/)
 
-[Más info nombre de los dispositivos de interfaz](https://github.com/systemd/systemd/blob/master/src/udev/udev-builtin-net_id.c#L20)
 
+
+Los nombres están formados por **identificadores** y **números**. Estos son algunos ejemplos: **enp1s0**, **wlp2s0**, **ens18**...
+
+En [este enlace](https://github.com/systemd/systemd/blob/master/src/udev/udev-builtin-net_id.c#L20) se puede encontrar más información sobre el significado de los campos. Aquí haremos un breve resumen:
+
+* d
 TODO
 
  * enp1s0: en=Ethernet. p=PCI. s=slot
