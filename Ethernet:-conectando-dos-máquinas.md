@@ -125,13 +125,16 @@ Nos sale un mensaje indicando que **NO SE HA ENCONTRADO EL DISPOSITIVO**.  Claro
 
 ## Más sobre interfaces de red
 
+En esta asignatura vamos a utilizar la **nomenclatura clásica** para las interfaces de red de tipo **ethernet**: **eth0**, **eth1**, etc. Sin embargo, desde el **2015**, la mayoría de las distribuciones de Linux, incluida Ubuntu, que es la que usamos en el laboratorio, han migrado a [systemd](https://es.wikipedia.org/wiki/Systemd), un sistema de arranque que ha **renombrado las interfaces de red**. Las comentaremos aquí para tenerlas como referencia
+
+
 TODO
-* systemd
-* ls /sys/class/net
-* teql0 --> Dispositivo virtual utilizado para repartir tráfico entre varios enlaces (no usaremos en esta asignatura)
-* systemd --> Los nombres de los dispositivos cambian. Es lo que se usa en los sistemas modernos (Ubuntu...)
+
  * enp1s0: en=Ethernet. p=PCI. s=slot
  * wlp2s0: wl=wifi lan. p=PCI. s=slop
+
+### Otra forma de obtener las interfaces de red
+* ls /sys/class/net
 
 $ lspci
 
