@@ -52,6 +52,8 @@ pc1:~#
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/pant-04.gif)
 
+Vamos a **analizar** la información que ha aparecido
+
 TODO
 
 * ifconfig --> Interface lo (loopback). Interfaz lógica (virtual)
