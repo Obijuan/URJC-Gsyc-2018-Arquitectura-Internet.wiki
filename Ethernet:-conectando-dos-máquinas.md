@@ -121,7 +121,7 @@ eth0: error fetching interface information: Device not found
 pc1:~# 
 ```
 
-Nos sale un mensaje indicando que **NO SE HA ENCONTRADO EL DISPOSITIVO**.  Claro, hemos arrancado el ***pc1**, pero está aislado. No lo hemos conectado a ninguna red de area local, por lo **no dispone de tarjeta de red**. En los siguientes apartados conectaremos dos ordenadores entre sí, y entonces ya sí que nos aparecerán sus interfaces red
+Nos sale un mensaje indicando que **NO SE HA ENCONTRADO EL DISPOSITIVO**.  Claro, hemos arrancado el **pc1**, pero está aislado. No lo hemos conectado a ninguna red de area local, por lo **no dispone de tarjeta de red**. En los siguientes apartados conectaremos dos ordenadores entre sí, y entonces ya sí que nos aparecerán sus interfaces red
 
 ## Más sobre interfaces de red
 
