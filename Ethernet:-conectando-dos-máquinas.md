@@ -42,6 +42,13 @@ TODO
 * ls /sys/class/net
 * teql0 --> Dispositivo virtual utilizado para repartir tráfico entre varios enlaces (no usaremos en esta asignatura)
 * systemd --> Los nombres de los dispositivos cambian. Es lo que se usa en los sistemas modernos (Ubuntu...)
+ * enp1s0: en=Ethernet. p=PCI. s=slot
+ * wlp2s0: wl=wifi lan. p=PCI. s=slop
+
+$ lspci
+
+01:00.0 Ethernet controller: Realtek Semiconductor Co., Ltd. RTL8101/2/6E PCI Express Fast/Gigabit Ethernet controller (rev 05)
+02:00.0 Network controller: Intel Corporation Wireless 3160 (rev 83)
 
 
 # Ethernet
