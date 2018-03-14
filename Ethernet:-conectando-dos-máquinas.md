@@ -97,8 +97,30 @@ Ahora nos aparece una nueva: **teql0**, cuya descripción es UNSPEC (Sin especif
 
 ## Mostrando la interfaz eth0
 
-TODO
-* ifconfig eth0
+Con el comando **ifconfig** podemos obtener **información** de una interfaz en concreto, simplemente pasando como parámetro el **nemónico de la interfaz**. Por ejemplo, si queremos ver la información del **interfaz de loopback** escribiremos:
+
+```
+pc1:~# ifconfig lo
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:16436  Metric:1
+          RX packets:2 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:2 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:100 (100.0 B)  TX bytes:100 (100.0 B)
+
+pc1:~#
+```
+Las redes de ordenadores que utilizaremos en esta asignaturas se conectan mediante redes locales de tipo **Ethernet**, cuyo nemónico en Linux es **eth0**. Vamos a obtener **más información** de eth0:
+
+```
+pc1:~# ifconfig eth0
+eth0: error fetching interface information: Device not found
+pc1:~# 
+```
+
+Nos sale un mensaje indicando que **NO SE HA ENCONTRADO EL DISPOSITIVO**.  Claro, hemos arrancado el ***pc1**, pero está aislado. No lo hemos conectado a ninguna red de area local, por lo **no dispone de tarjeta de red**. En los siguientes apartados conectaremos dos ordenadores entre sí, y entonces ya sí que nos aparecerán sus interfaces red
 
 ## Más sobre interfaces de red
 
