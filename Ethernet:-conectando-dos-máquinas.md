@@ -127,6 +127,9 @@ Nos sale un mensaje indicando que **NO SE HA ENCONTRADO EL DISPOSITIVO**.  Claro
 
 En esta asignatura vamos a utilizar la **nomenclatura clásica** para las interfaces de red de tipo **ethernet**: **eth0**, **eth1**, etc. Sin embargo, desde el **2015**, la mayoría de las distribuciones de Linux, incluida Ubuntu, que es la que usamos en el laboratorio, han migrado a [systemd](https://es.wikipedia.org/wiki/Systemd), un sistema de arranque que ha **renombrado las interfaces de red**. Las comentaremos aquí para tenerlas como referencia
 
+La **nueva nomenclatura** es un poco más complicada para los humanos, pero ofrece muchas ventanas y hace la vida de los administradores de red un poco más fácil. Se denomina [nombres de interfaces de red predecibles](https://www.freedesktop.org/wiki/Software/systemd/PredictableNetworkInterfaceNames/)
+
+[Más info nombre de los dispositivos de interfaz](https://github.com/systemd/systemd/blob/master/src/udev/udev-builtin-net_id.c#L20)
 
 TODO
 
