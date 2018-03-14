@@ -30,6 +30,9 @@ Todas las máquinas, además de sus interfaces físcios, disponen de una **inter
 
 ## Mostrando las interfaces de red: ifconfig
 
+Arrancamos la máquina **pc1**
+
+
 TODO
 
 * Lanzar una máquina
