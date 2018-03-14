@@ -94,6 +94,8 @@ pc1:~#
 
 Ahora nos aparece una nueva: **teql0**, cuya descripción es UNSPEC (Sin especificar) y que **no está lanzada** (su estado no es UP). Se trata de una **interfaz virtual** (no está asociada a ninguna interfaz físicia) que sirve para **repartir el tráfico** cuando hay varios enlaces entre dos máquinas. **NO lo veremos** en esta asignatura 
 
+## Mostrando la interfaz eth0
+
 TODO
 * ifconfig eth0
 
