@@ -138,6 +138,7 @@ Los nombres están formados por **identificadores** y **números**. Estos son al
 En [este enlace](https://github.com/systemd/systemd/blob/master/src/udev/udev-builtin-net_id.c#L20) se puede encontrar más información sobre el significado de los campos. Aquí haremos un **breve resumen**:
 
 | Cadena | Descripción |
+|--------|-------------|
 | **en** | Identifica a los interfaces de tipo **Ethernet** |
 | **wl** | Interfaces de tipo **wireless** (wifi) |
 | **p**  | Número de bus PCI |
