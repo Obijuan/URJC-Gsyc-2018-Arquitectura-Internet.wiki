@@ -50,9 +50,10 @@ lo        Link encap:Local Loopback
 pc1:~#
 ```
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/pant-04.gif)
+
 TODO
 
-* Lanzar una máquina
 * ifconfig --> Interface lo (loopback). Interfaz lógica (virtual)
 * ifconfig -a (todas) --> teql0
 * ifconfig eth0
