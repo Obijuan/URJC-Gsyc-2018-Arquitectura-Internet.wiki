@@ -131,7 +131,7 @@ La **nueva nomenclatura** es un poco más complicada para los humanos, pero ofre
 
 Si ejecutamos el comando ifconfig desde alguna de las **máquinas físicas del laboratorio** (no desde las máquinas lanzadas desde netgui), obtendremos algo como esto:
 
-(Pantallazo)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/pant-07.png)
 
 Los nombres están formados por **identificadores** y **números**. Estos son algunos ejemplos: **enp1s0**, **wlp2s0**, **ens18**...
 
