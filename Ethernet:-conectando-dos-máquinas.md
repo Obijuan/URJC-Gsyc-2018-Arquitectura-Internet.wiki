@@ -33,8 +33,15 @@ Todas las máquinas, además de sus interfaces físcios, disponen de una **inter
 TODO
 
 * Lanzar una máquina
-* ifconfig --> Interface lo (loopback). Interfaz lógica
+* ifconfig --> Interface lo (loopback). Interfaz lógica (virtual)
+* ifconfig -a (todas) --> teql0
 * ifconfig eth0
+
+## Más sobre interfaces de red
+
+* ls /sys/class/net
+* teql0 --> Dispositivo virtual utilizado para repartir tráfico entre varios enlaces (no usaremos en esta asignatura)
+
 
 # Ethernet
 
