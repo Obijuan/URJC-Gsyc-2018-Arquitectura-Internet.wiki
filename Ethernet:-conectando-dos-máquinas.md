@@ -133,7 +133,7 @@ Si ejecutamos el comando ifconfig desde alguna de las **máquinas físicas del l
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/pant-07.png)
 
-Los nombres están formados por **identificadores** y **números**. Estos son algunos ejemplos: **enp1s0**, **wlp2s0**, **ens18**...
+Los nombres están formados por **identificadores** y **números**. Estos son algunos ejemplos: **enp1s0**, **wlp2s0**, **eno1**...
 
 En [este enlace](https://github.com/systemd/systemd/blob/master/src/udev/udev-builtin-net_id.c#L20) se puede encontrar más información sobre el significado de los campos. Aquí haremos un **breve resumen**:
 
