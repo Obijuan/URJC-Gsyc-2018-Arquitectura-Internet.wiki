@@ -153,19 +153,31 @@ Las **interfaces activas** que aparecen son:
 
 | Interfaz  | Descripción |
 |-----------|-------------|
-| **enp1s0** | Como empieza por **en**, se trata de una tarjeta ethernet, que se encuentra en el bus PCI 1, en el slot 0. Si lo comprobamos con el comando **lspci** vemos que efectivamente en el **bus 1**, **slot 0** hay una tarjeta de ethernet. Como **no estoy conectado por cable** en el momento de la captura, aunque la interfaz está activa, no se está ejecutando (running). Vemos también que el **número de bytes** tanto enviados como recibidos es de cero |
+| **enp1s0** | Como empieza por **en**, se trata de una tarjeta ethernet, que se encuentra en el bus PCI 1, en el slot 0. Como **no estoy conectado por cable** en el momento de la captura, aunque la interfaz está activa, no se está ejecutando (running). Vemos también que el **número de bytes** tanto enviados como recibidos es de cero |
 | **lo** | Es el interfaz de loopback que ya conocemos |
-| **wlp2s0** | Es la **interfaz de la wifi**, que se encuentra en el bus **PCI 2**, **slot 0**. Lo podemos comprobar con el **comando lspci* |
+| **wlp2s0** | Es la **interfaz de la wifi**, que se encuentra en el bus **PCI 2**, **slot 0** |
 
+El **comando lspci** nos muestra los dispositivos conectados en el **bus PCI**. Si lo ejecuto en mi portátil, observo que hay dos líneas donde aparece la **tarjeta de red** y la **wifi**.
 
-### Otra forma de obtener las interfaces de red
-* ls /sys/class/net
-
+```
 $ lspci
-
+[...]
 01:00.0 Ethernet controller: Realtek Semiconductor Co., Ltd. RTL8101/2/6E PCI Express Fast/Gigabit Ethernet controller (rev 05)
 02:00.0 Network controller: Intel Corporation Wireless 3160 (rev 83)
-ens18: Ethernet (slot 18)
+[...]
+```
+
+La **ethernet** está en el **bus 1**, **slot 0**, y la **wifi** en el **bus 2**, **slot 0**. Se corresponden con los números que aparecen en las **interfaces de red**
+
+### Otra forma de obtener las interfaces de red
+
+En Linux se puede acceder a todos los **dispositivos** a través del **sistema de ficheros**. **Todo son ficheros**. Así, para sacar las **interfaces** de red, además de usar el comando ifconfig, podemos directamente mostrar los ficheros del directorio **/sys/class/net**
+
+```
+obijuan@alpha02:~$ ls /sys/class/net/
+docker0  eno1  lo
+obijuan@alpha02:~$
+```
 
 # Ethernet
 
