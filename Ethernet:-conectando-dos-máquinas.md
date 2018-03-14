@@ -137,17 +137,18 @@ Los nombres están formados por **identificadores** y **números**. Estos son al
 
 En [este enlace](https://github.com/systemd/systemd/blob/master/src/udev/udev-builtin-net_id.c#L20) se puede encontrar más información sobre el significado de los campos. Aquí haremos un **breve resumen**:
 
-* **en**: Identifica a los interfaces de tipo **Ethernet**
-* **wl**: Interfaces de tipo **wireless** (wifi)
-* **p**: Número de bus PCI
-* **s**: Número de slot
-* **o**: Dispositivo integrado
+| Cadena | Descripción |
+| **en** | Identifica a los interfaces de tipo **Ethernet** |
+| **wl** | Interfaces de tipo **wireless** (wifi) |
+| **p**  | Número de bus PCI |
+| **s**  | Número de slot |
+| **o**  | Dispositivo integrado |
 
 En mi portátil tengo **tarjeta ethernet** y **wifi**. Si lo ejecuto en **mi portátil**, que tiene **Ubuntu 16.04**, obtengo:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/pant-08.png)
 
-Las interfaces activas que aparecen son:
+Las **interfaces activas** que aparecen son:
 
 * **enp1s0**. Como empieza por **en**, se trata de una tarjeta ethernet, que se encuentra en el bus PCI 1, en el slot 0. Si lo comprobamos con el comando **lspci** vemos que efectivamente en el **bus 1**, **slot 0** hay una tarjeta de ethernet
 
