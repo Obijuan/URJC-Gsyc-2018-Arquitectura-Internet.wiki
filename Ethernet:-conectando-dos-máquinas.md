@@ -4,7 +4,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Dos máquinas sin conectar](#dos-m%C3%A1quinas-sin-conectar)
   * [Interfaces de red](#interfaces-de-red)
-  * [Mostrando las interfaces de red](#mostrando-las-interfaces-de-red-ifconfig)
+  * [Mostrando las interfaces de red](#mostrando-las-interfaces-de-red-activas-ifconfig)
 
 # Introducción
 
