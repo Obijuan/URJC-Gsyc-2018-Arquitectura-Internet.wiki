@@ -56,6 +56,12 @@ Vamos a **analizar** la información que ha aparecido
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/pant-05.png)
 
+En la parte superior izquierda nos aparece el **nombre** (nemónico) de la primer **interfaz de red detectada**. En este caso es la **interfaz virtual de loopback**. No es una interfaz física. En la parte de la derecha vemos su **descripción**: Loopback
+
+En la segunda línea aparece la **dirección IP** y **máscara de red** de esta interfaz. Veremos qué significa esto en las prácticas venideras
+
+
+
 TODO
 * ifconfig -a (todas) --> teql0
 * ifconfig eth0
