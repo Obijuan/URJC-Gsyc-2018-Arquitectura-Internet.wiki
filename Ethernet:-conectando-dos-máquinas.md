@@ -60,6 +60,9 @@ En la parte superior izquierda nos aparece el **nombre** (nemónico) de la prime
 
 En la segunda línea aparece la **dirección IP** y **máscara de red** de esta interfaz. Veremos qué significa esto en las prácticas venideras
 
+Dos líneas más abajo podemos ver **el estado** en el que se encuentra la interfaz. En este caso, la interfaz de Loopback está **lanzada** (up) y **funcionando** (running)
+
+Por último vemos información sobre el **número de paquetes enviados** a través de esta interfaz, el de **paquetes recibidos** y el **número total de bytes** recibidos y transmitidos
 
 
 TODO
