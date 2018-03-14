@@ -64,6 +64,9 @@ Dos líneas más abajo podemos ver **el estado** en el que se encuentra la inter
 
 Por último vemos información sobre el **número de paquetes enviados** a través de esta interfaz, el de **paquetes recibidos** y el **número total de bytes** recibidos y transmitidos
 
+## Mostrando todas las interfaces de red
+
+Para ver TODAS las interfaces de red disponibles, ejecutamos el comando **ifconfig -a**
 
 TODO
 * ifconfig -a (todas) --> teql0
