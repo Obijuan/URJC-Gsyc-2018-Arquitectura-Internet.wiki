@@ -7,6 +7,7 @@
   * [Mostrando las interfaces de red](#mostrando-las-interfaces-de-red-activas-ifconfig)
   * [Mostrando todas las interfaces de red](#mostrando-todas-las-interfaces-de-red)
   * [Mostrando la interfaz eth0](#mostrando-la-interfaz-eth0)
+  * [Más sobre interfaces de red](#m%C3%A1s-sobre-interfaces-de-red)
 
 # Introducción
 
