@@ -129,11 +129,17 @@ En esta asignatura vamos a utilizar la **nomenclatura clásica** para las interf
 
 La **nueva nomenclatura** es un poco más complicada para los humanos, pero ofrece muchas ventanas y hace la vida de los administradores de red un poco más fácil. Se denomina [nombres de interfaces de red predecibles](https://www.freedesktop.org/wiki/Software/systemd/PredictableNetworkInterfaceNames/)
 
+Si ejecutamos el comando ifconfig desde alguna de las **máquinas físicas del laboratorio** (no desde las máquinas lanzadas desde netgui), obtendremos algo como esto:
 
+(Pantallazo)
+
+Si lo ejecuto en **mi portátil**, que tiene **Ubuntu 16.04**, obtengo:
+
+(Pantallazo)
 
 Los nombres están formados por **identificadores** y **números**. Estos son algunos ejemplos: **enp1s0**, **wlp2s0**, **ens18**...
 
-En [este enlace](https://github.com/systemd/systemd/blob/master/src/udev/udev-builtin-net_id.c#L20) se puede encontrar más información sobre el significado de los campos. Aquí haremos un breve resumen:
+En [este enlace](https://github.com/systemd/systemd/blob/master/src/udev/udev-builtin-net_id.c#L20) se puede encontrar más información sobre el significado de los campos. Aquí haremos un **breve resumen**:
 
 * d
 TODO
