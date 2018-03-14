@@ -49,7 +49,7 @@ $ lspci
 
 01:00.0 Ethernet controller: Realtek Semiconductor Co., Ltd. RTL8101/2/6E PCI Express Fast/Gigabit Ethernet controller (rev 05)
 02:00.0 Network controller: Intel Corporation Wireless 3160 (rev 83)
-
+ens18: Ethernet (slot 18)
 
 # Ethernet
 
