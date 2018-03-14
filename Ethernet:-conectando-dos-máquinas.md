@@ -41,6 +41,7 @@ TODO
 
 * ls /sys/class/net
 * teql0 --> Dispositivo virtual utilizado para repartir tráfico entre varios enlaces (no usaremos en esta asignatura)
+* systemd --> Los nombres de los dispositivos cambian. Es lo que se usa en los sistemas modernos (Ubuntu...)
 
 
 # Ethernet
