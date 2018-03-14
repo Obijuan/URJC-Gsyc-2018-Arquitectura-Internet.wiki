@@ -149,13 +149,14 @@ En mi portátil tengo **tarjeta ethernet** y **wifi**. Si lo ejecuto en **mi por
 
 Las interfaces activas que aparecen son:
 
-* **enp1s0**. Como empieza por **en**, se trata de una tarjeta ethernet, que se encuentra en el bus PCI 1, en el slot 0. Si lo comprobamos con el comando lspci vemos que efectivamente en el bus 1, slot 0 hay una tarjeta de ethernet
+* **enp1s0**. Como empieza por **en**, se trata de una tarjeta ethernet, que se encuentra en el bus PCI 1, en el slot 0. Si lo comprobamos con el comando **lspci** vemos que efectivamente en el **bus 1**, **slot 0** hay una tarjeta de ethernet
 
   Como **no estoy conectado por cable** en el momento de la captura, aunque la interfaz está activa, no se está ejecutando (running). Vemos también que el **número de bytes** tanto enviados como recibidos es de cero
 
-TODO
+* **lo**. Es el interfaz de loopback que ya conocemos
 
- * wlp2s0: wl=wifi lan. p=PCI. s=slop
+* **wlp2s0**. Es la **interfaz de la wifi**, que se encuentra en el bus **PCI 2**, **slot 0**. Lo podemos comprobar con el **comando lspci*
+
 
 ### Otra forma de obtener las interfaces de red
 * ls /sys/class/net
