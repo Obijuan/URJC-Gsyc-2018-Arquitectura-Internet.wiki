@@ -182,6 +182,14 @@ obijuan@alpha02:~$
 
 # Ethernet
 
+Los ordenadores los conectamos entre sí formando una **red de área local**. En esta asignatura usaremos el estándar [Ethernet](https://es.wikipedia.org/wiki/Ethernet)
+
+La conexión se realiza a través de un **cable único** que llega a **todas las máquinas**. Este tipo de conexión se denomina **topología en bus**
+
+(dibujo)
+
+
+
 * Direcciones hw
 * Trama ethernet
 
