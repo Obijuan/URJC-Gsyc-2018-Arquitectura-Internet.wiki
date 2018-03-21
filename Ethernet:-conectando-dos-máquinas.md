@@ -189,7 +189,7 @@ La conexión se realiza a través de un **cable único** que llega a **todas las
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/pant-09.png)
 
-
+Tiene una propiedad muy importante: cuando una máquina realiza una transmisión, **la señal llega a través del cable a todas las máquinas**.
 
 * Direcciones hw
 * Trama ethernet
