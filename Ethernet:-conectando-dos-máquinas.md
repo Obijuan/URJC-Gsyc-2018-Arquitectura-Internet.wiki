@@ -187,7 +187,7 @@ Los ordenadores los conectamos entre sí formando una **red de área local**. En
 
 La conexión se realiza a través de un **cable único** que llega a **todas las máquinas**. Este tipo de conexión se denomina **topología en bus**
 
-(dibujo)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/pant-09.png)
 
 
 
