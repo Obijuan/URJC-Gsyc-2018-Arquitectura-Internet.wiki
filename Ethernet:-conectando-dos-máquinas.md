@@ -10,6 +10,7 @@
   * [Más sobre interfaces de red](#m%C3%A1s-sobre-interfaces-de-red)
   * [Otra forma de obtener las interfaces de red](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Ethernet:-conectando-dos-m%C3%A1quinas#otra-forma-de-obtener-las-interfaces-de-red)
 * [Ethernet](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Ethernet:-conectando-dos-m%C3%A1quinas#ethernet)
+  * [Direcciones físicas](#direcciones-f%C3%ADsicas)
 
 # Introducción
 
