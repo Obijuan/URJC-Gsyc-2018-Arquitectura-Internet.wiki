@@ -207,7 +207,11 @@ Cuando una máquina quiero transmitir información a cualquier otra de la red, *
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/trama-ethernet-1.png)
 
-TODO
+Las partes en verdes son detalles del **nivel físico**. Inicialmente, el transmisor envía un **preámbulo**, que le permite al receptor sincronizarse. A continuación envía un byte especial para indicarle que la trama empieza. Envía los datos de trama, que comentaremos más adelante, y finaliza con el envío del **CRC** para comprobar la integridad de la trama (detectar errores)
+
+Tanto el **preámbulo**, el **comienzo de trama** y el **CRC** se gestionan a nivel físico, en la propia tarjeta de red. Por lo que la información que se almacena para ser **leída por los niveles superiores** es la mostrada en la siguiente figura. Si el CRC fuese incorrecto, la trama se descartaría y el nivel superior no recibiría nada
+
+(foto)
 
 ## Colisiones
 
