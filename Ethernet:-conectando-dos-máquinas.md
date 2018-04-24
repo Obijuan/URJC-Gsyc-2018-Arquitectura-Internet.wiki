@@ -202,6 +202,16 @@ En esta figura se muestra un ejemplo de **4 máquinas conectadas** a través de 
 
 ## Tramas ethernet
 
+Cuando una máquina quiero transmitir información a cualquier otra de la red, **envía una trama** por la tarjeta de red, indicando la **dirección física de la máquina destino**. La trama tiene el siguiente **formato**:
+
+(Dibujo trama)
+
+
+
+## Colisiones
+
+## Cableado estructurado
+
 TODO
 
 # Dos máquinas conectadas por Ethernet
