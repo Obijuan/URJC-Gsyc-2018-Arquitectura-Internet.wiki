@@ -211,7 +211,7 @@ Las partes en verdes son detalles del **nivel físico**. Inicialmente, el transm
 
 Tanto el **preámbulo**, el **comienzo de trama** y el **CRC** se gestionan a nivel físico, en la propia tarjeta de red. Por lo que la información que se almacena para ser **leída por los niveles superiores** es la mostrada en la siguiente figura. Si el CRC fuese incorrecto, la trama se descartaría y el nivel superior no recibiría nada
 
-(foto)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/trama-ethernet-2.png)
 
 ## Colisiones
 
