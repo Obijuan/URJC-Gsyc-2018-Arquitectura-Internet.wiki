@@ -193,8 +193,10 @@ Tiene una propiedad muy importante: cuando una máquina realiza una transmisión
 
 ## Direcciones físicas
 
-* Direcciones hw
-* Trama ethernet
+Todas las **interfaces de red físicas**, tiene asignado un **número único** que denominamos **dirección física** o **MAC**, de **6 bytes** (48 bits). **No** hay dos dispositivos con la **misma dirección física** en el mundo. Se representa mediante **6 números en hexadecimal** separados por dos puntos (:). Un ejemplo de dirección física es: *00:16:96:e5:05:e7*
+
+
+* Trama etherneteuropafm emisora
 
 # Dos máquinas conectadas por Ethernet
 
