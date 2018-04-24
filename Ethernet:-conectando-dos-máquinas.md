@@ -213,6 +213,8 @@ Tanto el **preámbulo**, el **comienzo de trama** y el **CRC** se gestionan a ni
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/trama-ethernet-2.png)
 
+TODO
+
 ## Colisiones
 
 ## Cableado estructurado
