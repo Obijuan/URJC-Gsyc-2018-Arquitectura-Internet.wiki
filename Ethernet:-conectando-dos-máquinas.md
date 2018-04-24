@@ -191,6 +191,8 @@ La conexión se realiza a través de un **cable único** que llega a **todas las
 
 Tiene una propiedad muy importante: cuando una máquina realiza una transmisión, **la señal llega a través del cable a todas las máquinas**.
 
+## Direcciones físicas
+
 * Direcciones hw
 * Trama ethernet
 
