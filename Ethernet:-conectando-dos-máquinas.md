@@ -194,10 +194,15 @@ Tiene una propiedad muy importante: cuando una máquina realiza una transmisión
 
 ## Direcciones físicas
 
-Todas las **interfaces de red físicas**, tiene asignado un **número único** que denominamos **dirección física** o **MAC**, de **6 bytes** (48 bits). **No** hay dos dispositivos con la **misma dirección física** en el mundo. Se representa mediante **6 números en hexadecimal** separados por dos puntos (:). Un ejemplo de dirección física es: *00:16:96:e5:05:e7*
+Todas las **interfaces de red físicas**, tiene asignado un **número único** que denominamos **dirección física** o **MAC**, de **6 bytes** (48 bits). **No** hay dos dispositivos con la **misma dirección física** en el mundo. Cada dirección se representa mediante **6 números en hexadecimal** separados por dos puntos (:). Un ejemplo de dirección física es: *00:16:96:e5:05:e7*
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/pant-10.png)
 
-* Trama etherneteuropafm emisora
+En esta figura se muestra un ejemplo de **4 máquinas conectadas** a través de una red **ethernet**. Se muestran las **direcciones físicas** de cada interfaz, así como el nemónico usado para representar esa interfaz física (eth0)
+
+## Tramas ethernet
+
+TODO
 
 # Dos máquinas conectadas por Ethernet
 
