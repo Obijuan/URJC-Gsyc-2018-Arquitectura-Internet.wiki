@@ -205,9 +205,9 @@ En esta figura se muestra un ejemplo de **4 máquinas conectadas** a través de 
 
 Cuando una máquina quiero transmitir información a cualquier otra de la red, **envía una trama** por la tarjeta de red, indicando la **dirección física de la máquina destino**. La trama tiene el siguiente **formato**:
 
-(Dibujo trama)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/trama-ethernet-1.png)
 
-
+TODO
 
 ## Colisiones
 
