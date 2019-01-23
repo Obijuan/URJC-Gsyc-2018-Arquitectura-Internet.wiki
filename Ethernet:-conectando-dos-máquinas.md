@@ -12,6 +12,7 @@
 * [Ethernet](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Ethernet:-conectando-dos-m%C3%A1quinas#ethernet)
   * [Direcciones físicas](#direcciones-f%C3%ADsicas)
   * [Tramas ethernet](#tramas-ethernet)
+    * [Tamaño mínimo](tama%C3%B1o-m%C3%ADnimo)
 
 # Introducción
 
