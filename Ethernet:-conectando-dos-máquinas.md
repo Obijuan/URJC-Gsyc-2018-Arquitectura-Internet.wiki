@@ -13,6 +13,7 @@
   * [Direcciones físicas](#direcciones-f%C3%ADsicas)
   * [Tramas ethernet](#tramas-ethernet)
     * [Tamaño mínimo](#tama%C3%B1o-m%C3%ADnimo)
+    * [Tamaño máximo](#tama%C3%B1o-m%C3%A1ximo)
 
 # Introducción
 
