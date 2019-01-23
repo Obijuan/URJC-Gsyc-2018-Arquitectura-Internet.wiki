@@ -238,7 +238,11 @@ Al estar varias máquinas conectadas en el mismo bus, puedo ocurrir que dos o m�
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/colision-01.png)
 
-(explicación de cómo funciona el acceso al medio, un poco)
+En Ethernet, las máquinas realizan la **transmisión** de la siguiente forma:
+
+* Todas las máquinas que quieren transmitir están **escuchando el bus**, para saber si está **libre** u **ocupado**
+* Si **está libre**, transmiten, y siguen escuchando
+* Si detectan que ha habido colisión, esperan un **tiempo aleatorio**, y vuelven a transmitir (si el bus está libre)
 
 ## Cableado estructurado
 
