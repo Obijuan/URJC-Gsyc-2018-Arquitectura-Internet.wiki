@@ -231,8 +231,6 @@ En este ejemplo, la máquina quiere enviar un total de **1600 bytes**. Tendrá q
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/trama-ethernet-4.png)
 
-TODO
-
 ## Colisiones
 
 ## Cableado estructurado
