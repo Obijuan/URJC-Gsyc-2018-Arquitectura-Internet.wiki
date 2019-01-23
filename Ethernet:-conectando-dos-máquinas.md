@@ -234,6 +234,10 @@ En este ejemplo, la máquina quiere enviar un total de **1600 bytes**. Tendrá q
 
 ## Colisiones
 
+Al estar varias máquinas conectadas en el mismo bus, puedo ocurrir que dos o más de ellas **transmitan a la vez**. En ese caso, los datos del bus NO SON VÁLIDOS (Es basura) y hay que **descartarlos** y repetir las transmisiones. Esto se denomina **colisión**
+
+(Dibujo)
+
 ## Cableado estructurado
 
 TODO
