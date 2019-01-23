@@ -236,7 +236,9 @@ En este ejemplo, la máquina quiere enviar un total de **1600 bytes**. Tendrá q
 
 Al estar varias máquinas conectadas en el mismo bus, puedo ocurrir que dos o más de ellas **transmitan a la vez**. En ese caso, los datos del bus **NO SON VÁLIDOS** (Es basura) y hay que **descartarlos** y repetir las transmisiones. Esto se denomina **colisión**
 
-(Dibujo)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/colision-01.png)
+
+(explicación de cómo funciona el acceso al medio, un poco)
 
 ## Cableado estructurado
 
