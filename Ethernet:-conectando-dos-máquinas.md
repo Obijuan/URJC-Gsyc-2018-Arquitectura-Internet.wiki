@@ -222,6 +222,14 @@ Asi, por ejemplo, si una máquina quiere enviar el mensaje "HOLA", que tiene 4 b
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/trama-ethernet-3.png)
 
+### Tamaño máximo
+
+Por otro lado, las tramas ethernet **NO PUEDEN** tener un tamaño mayor a 1514 (sin incluir el CRC). Teniendo en cuenta los 14 bytes de la cabecera, significa que como máximo una máquinada puede enviar **1500 bytes** de una sola vez. Si tiene que enviar mayor cantidad de datos, deberá fragmentarlo en dos o más tramas
+
+En este ejemplo, la máquina quiere enviar un total de **1600 bytes**. Tendrá que partir los datos, y enviar una **trama con 1500 bytes** y otra con los **100** restantes
+
+(Dibujo)
+
 TODO
 
 ## Colisiones
