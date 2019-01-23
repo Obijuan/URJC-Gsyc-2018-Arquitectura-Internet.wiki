@@ -213,6 +213,8 @@ Tanto el **preámbulo**, el **comienzo de trama** y el **CRC** se gestionan a ni
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/trama-ethernet-2.png)
 
+Las **tramas ethernet** deben tener un **tamaño mínimo** de **60 bytes** (64 si se cuenta el CRC). Puesto que se emplean **6 bytes** para la dirección destino, otros **6** para le dirección origen y **2** para el tipo de protocolo, **14 bytes** en total, al menos hay que enviar 60 - 14 = **46 bytes de datos**.  Por ello, si el ordenador origen tiene que enviar **menos de 46 bytes**, deberá añair **datos de relleno** (padding) hasta completar esos 46, y tener así una trama de ethernet válida 
+
 TODO
 
 ## Colisiones
