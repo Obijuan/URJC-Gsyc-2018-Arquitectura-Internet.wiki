@@ -229,7 +229,7 @@ Por otro lado, las tramas ethernet **NO PUEDEN** tener un tamaño mayor a 1514 (
 
 En este ejemplo, la máquina quiere enviar un total de **1600 bytes**. Tendrá que partir los datos, y enviar una **trama con 1500 bytes** y otra con los **100** restantes
 
-(Dibujo)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/trama-ethernet-4.png)
 
 TODO
 
