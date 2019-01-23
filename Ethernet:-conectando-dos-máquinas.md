@@ -216,7 +216,9 @@ Tanto el **preámbulo**, el **comienzo de trama** y el **CRC** se gestionan a ni
 
 ### Tamaño mínimo
 
-Las **tramas ethernet** deben tener un **tamaño mínimo** de **60 bytes** (64 si se cuenta el CRC). Puesto que se emplean **6 bytes** para la dirección destino, otros **6** para le dirección origen y **2** para el tipo de protocolo, **14 bytes** en total, al menos hay que enviar 60 - 14 = **46 bytes de datos**.  Por ello, si el ordenador origen tiene que enviar **menos de 46 bytes**, deberá añadir **datos de relleno** (padding) hasta completar esos 46, y tener así una trama de ethernet válida 
+Las **tramas ethernet** deben tener un **tamaño mínimo** de **60 bytes** (64 si se cuenta el CRC). Puesto que se emplean **6 bytes** para la dirección destino, otros **6** para le dirección origen y **2** para el tipo de protocolo, **14 bytes** en total, al menos hay que enviar 60 - 14 = **46 bytes de datos**.  Por ello, si el ordenador origen tiene que enviar **menos de 46 bytes**, deberá añadir **datos de relleno** (padding) hasta completar esos 46, y tener así una **trama de ethernet válida** 
+
+Asi, por ejemplo, si una máquina quiere enviar el mensaje "HOLA", que tiene 4 bytes, deberá generar una trama ethernet con esos 4** bytes de datos** más **42 bytes de relleno**
 
 (Dibujo)
 
