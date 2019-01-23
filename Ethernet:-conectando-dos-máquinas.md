@@ -220,7 +220,7 @@ Las **tramas ethernet** deben tener un **tamaño mínimo** de **60 bytes** (64 s
 
 Asi, por ejemplo, si una máquina quiere enviar el mensaje "HOLA", que tiene 4 bytes, deberá generar una trama ethernet con esos 4** bytes de datos** más **42 bytes de relleno**
 
-(Dibujo)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/trama-ethernet-3.png)
 
 TODO
 
