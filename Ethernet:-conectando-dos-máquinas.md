@@ -15,6 +15,7 @@
     * [Tamaño mínimo](#tama%C3%B1o-m%C3%ADnimo)
     * [Tamaño máximo](#tama%C3%B1o-m%C3%A1ximo)
   * [Colisiones](#colisiones)
+  * [Cableado estructurado](#cableado-estructurado)
 
 # Introducción
 
