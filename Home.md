@@ -12,7 +12,7 @@ Universidad Rey Juan Carlos de Madrid
 
 * [La máquina aislada](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/La-m%C3%A1quina-aislada)
 
-  Empezaremos a estudiar las **edes de ordenadores**, y cómo funciona **internet**, desde lo más básico: un **ordenador aislado**.
+  Empezaremos a estudiar las **redes de ordenadores**, y cómo funciona **internet**, desde lo más básico: un **ordenador aislado**.
 
 * [Práctica 0: Ethernet](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Pr%C3%A1ctica-0:-Ethernet)
 
