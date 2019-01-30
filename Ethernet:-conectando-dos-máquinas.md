@@ -255,6 +255,8 @@ Así por ejemplo, si queremos tener **4 máquinas** conectadas a una **red ether
 
 El hub es un aparato que funciona a **nivel físico**: es decir, no procesa las tramas que llegan, sino que simplemente difunde las señales para que lleguen a todas las máquinas. **NO es un nodo** más de la red ethernet (no tiene dirección física)
 
+Usaremos el **hub** en **todos los escenarios** a partir de ahora, aunque sólo sea para conectar dos máquinas
+
 # Dos máquinas conectadas por Ethernet
 
 TODO
