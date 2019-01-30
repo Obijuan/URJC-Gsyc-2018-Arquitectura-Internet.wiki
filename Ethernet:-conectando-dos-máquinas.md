@@ -277,6 +277,7 @@ El **escenario** está disponible en este archivo: [escenario-2-maq.zip](https:/
 
 TODO
 * ifconfig 
+* ifconfig -a
 * ifconfig eth0
 * ifconfig eth0 up
 * ifconfig
