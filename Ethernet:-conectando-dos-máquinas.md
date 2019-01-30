@@ -17,6 +17,7 @@
   * [Colisiones](#colisiones)
   * [Cableado estructurado](#cableado-estructurado)
 * [Dos máquinas conectadas por ethernet](#dos-m%C3%A1quinas-conectadas-por-ethernet)
+  * [Creando el escenario](#creando-el-escenario)
 
 # Introducción
 
