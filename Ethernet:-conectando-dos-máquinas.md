@@ -247,7 +247,13 @@ En Ethernet, las máquinas realizan la **transmisión** de la siguiente forma:
 
 ## Cableado estructurado
 
-TODO
+El **conexionado** de las máquinas en una **red ethernet** se hace actualmente usando **cableado estructurado**. En vez de tirar un **cable de bus** que pase por todas las máquinas, se coloca un aparato llamado **hub** (concentrador) al que se conectan directametne todas las máquinas.  El hub retransmite las señales al resto de máquinas, a **nivel físico**
+
+Así por ejemplo, si queremos tener **4 máquinas** conectadas a una **red ethernet**, necesitamos colocar el **hub** y **cuatro cables de red** que vayan desde cada ordenador al hub
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/ethernet-hub-1.png)
+
+El hub es un aparato que funciona a **nivel físico**: es decir, no procesa las tramas que llegan, sino que simplemente difunde las señales para que lleguen a todas las máquinas. **NO es un nodo** más de la red ethernet (no tiene dirección física)
 
 # Dos máquinas conectadas por Ethernet
 
