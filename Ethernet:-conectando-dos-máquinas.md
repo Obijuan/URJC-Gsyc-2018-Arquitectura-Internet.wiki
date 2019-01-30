@@ -16,6 +16,7 @@
     * [Tamaño máximo](#tama%C3%B1o-m%C3%A1ximo)
   * [Colisiones](#colisiones)
   * [Cableado estructurado](#cableado-estructurado)
+* [Dos máquinas conectadas por ethernet](#dos-m%C3%A1quinas-conectadas-por-ethernet)
 
 # Introducción
 
