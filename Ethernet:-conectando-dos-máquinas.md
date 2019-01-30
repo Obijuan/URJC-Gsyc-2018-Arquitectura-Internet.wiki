@@ -266,7 +266,11 @@ Conectaremos las **dos máquinas** que estaban aisladas entre ellas, mediante un
 
 ## Creando el escenario
 
-TODO
+El escenario con **Netgui** ya lo sabemos crear. En esta **animación** se resume el proceso
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/escenrio-2maq-02.gif)
+
+El **escenario** está disponible en este archivo: [escenario-2-maq.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/Dowload/escenario-2-maq.zip). Descomprimirlo y abrir la **carpeta escenario-2-maq** desde netgui
 
 ## Activando la ethernet en PC1
 
