@@ -259,7 +259,9 @@ Usaremos el **hub** en **todos los escenarios** a partir de ahora, aunque sólo 
 
 # Dos máquinas conectadas por Ethernet
 
-TODO
+Conectaremos las **dos máquinas** que estaban aisladas entre ellas, mediante una **red ethernet** con **cableado estructurado**. El **escenario** es el siguiente: 
+
+![]()
 
 ## Creando el escenario
 
