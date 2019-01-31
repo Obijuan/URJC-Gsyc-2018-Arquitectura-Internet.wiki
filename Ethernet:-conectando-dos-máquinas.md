@@ -18,6 +18,7 @@
   * [Cableado estructurado](#cableado-estructurado)
 * [Dos máquinas conectadas por ethernet](#dos-m%C3%A1quinas-conectadas-por-ethernet)
   * [Creando el escenario](#creando-el-escenario)
+  * [Activando la ethernet en PC1](#activando-la-ethernet-en-pc1)
 
 # Introducción
 
