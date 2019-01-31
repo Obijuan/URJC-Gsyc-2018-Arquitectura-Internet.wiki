@@ -313,8 +313,9 @@ teql0     Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00
 pc1:~#
 ```
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/escenario-2-maq-04.png)
+
 TODO
-* ifconfig -a
 * ifconfig eth0
 * ifconfig eth0 up
 * ifconfig
