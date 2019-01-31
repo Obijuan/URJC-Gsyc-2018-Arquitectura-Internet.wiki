@@ -317,7 +317,8 @@ pc1:~#
 
 Vamos a **analizar** la información de la interfaz **eth0**, usando el comando **ifconfig eth0**
 
-(Dibujo)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/escenario-2-maq-05.png)
+
 
 TODO
 * ifconfig eth0 up
