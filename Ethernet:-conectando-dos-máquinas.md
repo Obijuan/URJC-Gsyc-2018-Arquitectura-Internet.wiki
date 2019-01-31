@@ -276,7 +276,7 @@ El **escenario** está disponible en este archivo: [escenario-2-maq.zip](https:/
 
 ## Activando la ethernet en PC1
 
-**Arrancamos** la máquina **PC1**, y ejecutamos el comando **ifconfig** para ver qué **interfaces de red** que están **activas**
+**Arrancamos** la máquina **PC1**, y ejecutamos el comando **ifconfig** para ver qué **interfaces de red** están **activas**
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/escenario-2-maq-03.png)
 
