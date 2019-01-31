@@ -275,6 +275,8 @@ El **escenario** está disponible en este archivo: [escenario-2-maq.zip](https:/
 
 ## Activando la ethernet en PC1
 
+Arrancamos la máquina PC1, como ya sabemos: 
+
 TODO
 * ifconfig 
 * ifconfig -a
