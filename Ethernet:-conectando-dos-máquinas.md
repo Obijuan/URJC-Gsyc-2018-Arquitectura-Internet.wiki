@@ -261,7 +261,7 @@ Usaremos el **hub** en **todos los escenarios** a partir de ahora, aunque sólo 
 
 # Dos máquinas conectadas por Ethernet
 
-Conectaremos las **dos máquinas** que estaban aisladas entre ellas, mediante una **red ethernet** con **cableado estructurado**. El **escenario** es el siguiente: 
+Conectaremos las **dos máquinas** que antes estaban aisladas mediante una **red ethernet** con **cableado estructurado**. El **escenario** es el siguiente: 
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/escenario-2-maq-01.png)
 
