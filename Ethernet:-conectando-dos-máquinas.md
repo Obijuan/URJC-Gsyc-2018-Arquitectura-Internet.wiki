@@ -315,8 +315,11 @@ pc1:~#
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/escenario-2-maq-04.png)
 
+Vamos a **analizar** la información de la interfaz **eth0**, usando el comando **ifconfig eth0**
+
+(Dibujo)
+
 TODO
-* ifconfig eth0
 * ifconfig eth0 up
 * ifconfig
 
