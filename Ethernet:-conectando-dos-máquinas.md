@@ -275,7 +275,9 @@ El **escenario** está disponible en este archivo: [escenario-2-maq.zip](https:/
 
 ## Activando la ethernet en PC1
 
-Arrancamos la máquina PC1, como ya sabemos: 
+**Arrancamos** la máquina **PC1**, y ejecutamos el comando **ifconfig** para ver las interfaces de red que están activas
+
+(Screenshot) 
 
 TODO
 * ifconfig 
