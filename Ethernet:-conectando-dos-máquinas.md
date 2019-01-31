@@ -280,6 +280,13 @@ El **escenario** está disponible en este archivo: [escenario-2-maq.zip](https:/
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/escenario-2-maq-03.png)
 
+Observamos que sale exactamente ***lo mismo** que en el caso de la **máquina aislada**: Sólo está activa la interfaz de loopback. No hemos configurado todavía la conexión ethernet, por lo que no está activada.
+
+Al ejecutar el comando **ifconfig -a** para ver todas las interfaces disponibles, nos aparece **eth0**
+
+```bash
+```
+
 TODO
 * ifconfig -a
 * ifconfig eth0
