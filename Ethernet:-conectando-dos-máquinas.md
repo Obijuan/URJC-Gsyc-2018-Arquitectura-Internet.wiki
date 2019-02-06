@@ -19,6 +19,7 @@
 * [Dos máquinas conectadas por ethernet](#dos-m%C3%A1quinas-conectadas-por-ethernet)
   * [Creando el escenario](#creando-el-escenario)
   * [Activando la ethernet en PC1](#activando-la-ethernet-en-pc1)
+  * [Activando la ethernet en PC2](#activando-la-ethernet-en-pc2)
 
 # Introducción
 
