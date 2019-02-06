@@ -338,7 +338,7 @@ Efectivamente, ahora vemos la palabra UP en el estado de la interfaz eth0. ¡Ten
 
 ## Activando la ethernet en PC2
 
-Repetimos el proceso en PC2. **Arrancamos** la máquina. Si ejecutamos **ifconfig** veremos que sólo está activada la intefaz **lo**. Pero si ejecutamos **ifconfig eth0** veremos que exite la interfaz de red, pero **NO está lanzada**. La lanzamos con **ifconfig eth0 up**
+Repetimos el proceso en PC2. **Arrancamos** la máquina. Si ejecutamos **ifconfig** veremos que sólo está activada la intefaz **lo**. Pero si ejecutamos **ifconfig eth0** veremos que exite la interfaz de red, pero **NO está lanzada**. La lanzamos con **ifconfig eth0 up**. Volvemos a ejecutar **ifconfig** para confirmar que la **interfaz eth0** está **activa**
 
 (Foto)
 
