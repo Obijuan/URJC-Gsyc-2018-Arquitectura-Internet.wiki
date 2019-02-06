@@ -336,8 +336,9 @@ Al hacerlo no notaremos nada. No aparece ningún mensaje ni nada. Pero si ahora 
 
 Efectivamente, ahora vemos la palabra UP en el estado de la interfaz eth0. ¡Tenemos la interfaz de red lanzada! Esto significa que el **sistema operativo** (u otros programas) pueden **acceder a la tarjeta de red para enviar tramas**
 
-
 ## Activando la ethernet en PC2
+
+(Repetir el proceso: Arrancar pc2, ifconfig (no sale eth0), ifconfig eth0 (aparece), ifconfig eth0 up, ifconfig)
 
 ## Enviando tramas desde PC1 a PC2
 
