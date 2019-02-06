@@ -319,6 +319,12 @@ Vamos a **analizar** la información de la interfaz **eth0**, usando el comando 
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/escenario-2-maq-05.png)
 
+Vemos que la interfaz eth0 es efectivamente una **red ethernet**, cuya **dirección física** es: **7e:b1:11:0e:0d:a9**.  Sabemos que esta interfaz **NO está funcionando**, porque **NO aparece** la palabra clave **UP** al comienzo de la segunda línea. Nos muestra también información sobre la **unidad máxima de datos** que se puede enviar por esta red (**MTU**): 1500 bytes. Es un dato que ya conocíamos. Significa que los programas que envíen más de **1500 bytes** deberán dividirlo e varias tramos, y en cada una de ellas no pueden enviar más de 1500 bytes
+
+También nos da **información** sobre los **paquetes enviados**, las **coliciones** y el **número total de bytes** enviados y recibidos. Todos estos valores están a cero porque esta **interfaz no está operativa** todavía
+
+ 
+
 
 TODO
 * ifconfig eth0 up
