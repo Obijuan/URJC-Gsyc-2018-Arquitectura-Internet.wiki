@@ -349,7 +349,9 @@ En esta **animación** se muestra todo el proceso. ¡Ya tenemos las **dos máqui
 
 ## Enviando tramas desde PC1 a PC2
 
-$HOME/netgui
+(Ejecutar eth-sniffer.py en PC2)  
+(Ejecutar etherframe.py en PC1: Envía una trama a una dir fisica concreta, con "Hola" como datos  
+(Tal vez cambiar el título a enviando tramas a la ethernet). O enviando y escuchando la red
 
 ## Enviando tramas desde PC2 a PC1
 
