@@ -323,14 +323,18 @@ Vemos que la interfaz eth0 es efectivamente una **red ethernet**, cuya **direcci
 
 También nos da **información** sobre los **paquetes enviados**, las **coliciones** y el **número total de bytes** enviados y recibidos. Todos estos valores están a cero porque esta **interfaz no está operativa** todavía
 
- 
+Vamos a **activar la interfaz eth0**. Para ello ejecutamos el siguiente **comando**: 
 
+```
+ifconfig eth0 up
+```
 
-TODO
-* ifconfig eth0 up
-* ifconfig
+Al hacerlo no notaremos nada. No aparece ningún mensaje ni nada. Pero si ahora ejecutamos el comando **ifconfig**, nos mostrará las **dos interfazces** que están activas: **eth0** y **lo**
 
-Dirección hardware
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/escenario-2-maq-06.png)
+
+Efectivamente, ahora vemos la palabra UP en el estado de la interfaz eth0. ¡Tenemos la interfaz de red lanzada! Esto significa que el **sistema operativo** (u otros programas) pueden **acceder a la tarjeta de red para enviar tramas**
+
 
 ## Activando la ethernet en PC2
 
