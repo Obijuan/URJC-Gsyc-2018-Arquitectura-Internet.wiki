@@ -31,7 +31,7 @@ Partimos del mismo escenario anterior. Vamos a configurarlo para que la informac
 
 2. **Edita** el fichero **/etc/network/interfaces** de cada máquina y añade las direcciones IP
 
-3. **Ejecuta** en cada máquina la orden necesaria para que se **configuren** las interfaces de red según lo que has escrito en el fichero de configuración. Comprueba que las interfaces están configuradas, utizando ifconfig
+3. **Ejecuta** en cada máquina la orden necesaria para que se **configuren** las interfaces de red según lo que has escrito en el fichero de configuración. Comprueba que las interfaces están configuradas utizando *ifconfig*
 
 4. Haz **ping** entre varias máquinas para comprobar que todo está funcionando
 
