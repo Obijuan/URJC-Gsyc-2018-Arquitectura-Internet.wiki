@@ -396,15 +396,12 @@ En **PC2** vemos que se ha **capturado** la trama. La máquina con dirección 52
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/tx-rx-03.png)
 
-Las capturas se ven mejor en esta **animación**:
+Se muestra en funcionamiento en esta **animación**:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/tx-rx-04.gif)
 
 
-
-(Ejecutar eth-sniffer.py en PC2)  
-(Ejecutar etherframe.py en PC1: Envía una trama a una dir fisica concreta, con "Hola" como datos  
-(Tal vez cambiar el título a enviando tramas a la ethernet). O enviando y escuchando la red
-
-## Enviando tramas desde PC2 a PC1
+(TODO)
 
 ## Capturando tramas
 
