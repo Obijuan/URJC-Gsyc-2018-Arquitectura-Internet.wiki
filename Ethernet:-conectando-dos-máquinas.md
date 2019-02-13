@@ -409,8 +409,8 @@ Aunque la trama que se envía no tiene la dirección destino PC2, es una trama q
 
 ## Enviando tramas de PC1 a PC2
 
-(en PC2 ejecutamos eth-rx.py)
-(Desde PC1 enviamos tramas a PC2 y a otras máquinas, ara ver que sólo las que tienen dirección PC2 las ve la máquina)
+(en PC2 ejecutamos eth-rx.py)  
+(Desde PC1 enviamos tramas a PC2 y a otras máquinas, ara ver que sólo las que tienen dirección PC2 las ve la máquina)  
 (TODO)
 
 ## Capturando con tcpdump
