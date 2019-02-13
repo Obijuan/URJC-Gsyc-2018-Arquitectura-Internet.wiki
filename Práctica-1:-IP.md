@@ -43,6 +43,20 @@ Partimos del mismo escenario anterior. Vamos a configurarlo para que la informac
 
 # Subredes
 
+* Arranca NetGUI y construye la siguiente red. Asegúrate de que los interfaces (eth) sean los mismos. **Es importate el orden en el que dibujas los cables de red de los routers a los hubs**. Recuerda que para que las interfaces se ordenen en tu dibujo de la misma forma que en la figura, en los routers tienes que dibujar primero el cable que en la figura aparece etiquetado como eth0, después el eth1, y así sucesivamente
+
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ip/escenario-p1-2.png)
+
+1. ¿Cuantas subredes distintas (grupos e interfaces que son vencinas o adyacentes entre sí) crees que hay en la figura?
+
+2. Edita el fichero /etc/network/interfaces de cada máquina y añade direcciones IP de la siguiente forma:
+    * Como netmask usa 255.255.0.0
+    * A todas las interfaces conectadas a una de las subredes asígnales una dirección que empiece por 220.1 (por ejemplo 220.1.0.1
+    * A todas las interfaces conectadas a otra subred asígnales una dirección que empiece por 220.2 (Por ejemplo 220.2.0.1)
+    * A todas las interfaces conectadas a otra subred asígnales una dirección que empiece por 220.3 (Por ejemplo 220.3.0.1)
+    * A todas las interfaces conectadas a otra subred asígnales una dirección que empiece por 220.4 (Por ejemplo 220.4.0.1)
+3. Ejecuta en todas las máquinas la orden para que se configuren las interfaces de red según lo que has descrito en la configuración
+
+4. Comprueba mediante comandos ping que hay conectividad entre todas las máquinas de la misma subred, pero NO con las máquinas de las otras subredes
 
 (TODO)
