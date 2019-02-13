@@ -28,11 +28,17 @@
 Partimos del mismo escenario anterior. Vamos a configurarlo para que la información de las IPs sea persistente, y al arrancar las máquinas ya estén configuradas. Esto lo hacemos editando el fichero /etc/network/interfaces
 
 1. Asegúrate que todas las máquinas están arrancadas
+
 2. Edita el fichero **/etc/network/interfaces** de cada máquina y añade las direcciones IP
+
 3. Ejecuta en cada máquina la orden necesaria para que se configuren las interfaces de red según lo que has escrito en el fichero de configuración. Comprueba que las interfaces están configuradas, utizando ifconfig
+
 4. Haz ping entre varias máquinas para comprobar que todo está funcionando
+
 5. Apaga todas las máquinas. Vuelve a arrancarlas. Comprueba que ahora está todo configurado, tal como lo habías dejado
+
 6. Ejecuta en r1 la orden necesaria para que se desconfiguren las interfaces de dicha máquina. Comprueba con ifconfig que se ha perdido la configuración de las interfaces de red en r1
+
 7. Modifica la dirección IP de r1(eth1) en el fichero /etc/networkinterfaces de r1 para asignarle otra dirección IP diferente a la que ya habías asignado. Utiliza el comando /etc/init.d/networking restart para que se reconfigure de nuevo la red. Este comando es equivalente a ejecutar primero /etc/init.d/networking stop y luego /etc/init.d/networking start. No olvides utilizar este comando cada vez que modifiques el fichero /etc/network/interfaces
 
 # Subredes
