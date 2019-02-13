@@ -21,7 +21,7 @@
 
 5. Repite el **ping** desde pc1 a todas las máquinas. ¿En cuáles hay respuesta y en cuáles no?
 
-6. Apaga el *router* **r1** completamente. Cuando termine arráncalo de nuevo. Comprueba que ha desaparecido su configuración IP. El comando ifconfig nos permite configurar las IPs, pero no de forma permanente. Al arrancar la máquina de nuevo esta información se pierde
+6. Apaga el *router* **r1** completamente. Cuando termine arráncalo de nuevo. Comprueba que ha desaparecido su configuración IP. El comando *ifconfig* nos permite configurar las IPs, pero no de forma permanente. Al arrancar la máquina de nuevo esta información se pierde
 
 # Configuración de direcciones IP mediante ficheros de configuración
 
