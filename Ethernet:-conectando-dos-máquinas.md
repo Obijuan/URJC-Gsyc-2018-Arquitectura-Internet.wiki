@@ -400,14 +400,19 @@ Se muestra en funcionamiento en esta **animación**:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/tx-rx-04.gif)
 
+Aunque la trama que se envía no tiene la dirección destino PC2, es una trama que está en el **medio comportido**, y por tanto, llega a **todas** las máquinas que estén conectadas a esa red. Sin embargo, el **sistema operativo** se encarga de que sólo se **transmita al nivel superior** los datos con destino a esa máquina, **ignorando** el resto de tramas, que son para otras máquinas diferentes
 
+## Enviando tramas de PC1 a PC2
+
+(en PC2 ejecutamos eth-rx.py)
+(Desde PC1 enviamos tramas a PC2 y a otras máquinas, ara ver que sólo las que tienen dirección PC2 las ve la máquina)
 (TODO)
 
-## Capturando tramas
+## Capturando con tcpdump
+
+TODO
 
 # Analizando las tramas con wireshark
-
-# Tramas recibidas por el nivel superior
 
 TODO
 
