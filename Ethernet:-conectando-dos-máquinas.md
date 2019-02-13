@@ -375,6 +375,8 @@ Escuchando la red por el interfaz eth0....
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/tx-rx-01.png)
 
+### Enviando tramas desde PC1
+
 En **PC1** nos vamos también a **/hosthome** y ejecutamos **./eth-send.py**. Este programa envía una **trama de prueba**, a la máquina con dirección física **aa:bb:cc:dd:ee:ff**
 
 ```
