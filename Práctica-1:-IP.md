@@ -15,8 +15,9 @@
     * A todas las interfaces conectadas al hub1 asígnales una dirección que empiece por 140.0.1, como por ejemplo la 140.0.1.1
     * A todas las interfaces conectadas al hub2 asígnales una dirección que empiece por 140.0.2, como por ejemplo la 140.0.2.1
 
-(TODO)
+3. Observa que las direcciones IP que has configurado se muestran en la interfaz de NetGUI. comprueba que cada interfaz tiene la dirección IP adecuada llamando a ifconfig sin argumentos, en cada máquina
 
+4. Apaga el router r1 completamente. Cuando termine arráncalo de nuevo. Comprueba que ha desaparecido su configuración IP. El comando ifconfig nos permite configurar las IPs, pero no de forma permanente. Al arrancar la máquina de nuevo esta información se pierde
 
 # Configuración de direcciones IP mediante ficheros de configuración
 
