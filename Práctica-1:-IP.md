@@ -35,7 +35,7 @@ Partimos del mismo escenario anterior. Vamos a configurarlo para que la informac
 
 4. Haz **ping** entre varias máquinas para comprobar que todo está funcionando
 
-5. Apaga todas las máquinas. Vuelve a arrancarlas. Comprueba que ahora está todo configurado, tal como lo habías dejado
+5. **Apaga** todas las máquinas. Vuelve a arrancarlas. Comprueba que ahora está todo configurado, tal como lo habías dejado
 
 6. Ejecuta en **r1** la orden necesaria para que se desconfiguren las interfaces de dicha máquina. Comprueba con ifconfig que se ha perdido la configuración de las interfaces de red en r1
 
