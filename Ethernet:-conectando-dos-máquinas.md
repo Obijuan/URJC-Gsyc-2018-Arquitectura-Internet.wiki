@@ -21,6 +21,7 @@
   * [Activando la ethernet en PC1](#activando-la-ethernet-en-pc1)
   * [Activando la ethernet en PC2](#activando-la-ethernet-en-pc2)
 * [Enviando tramas y escuchando la red](#enviando-tramas-y-escuchando-la-red)
+  * [Escuchando desde PC2](#escuchando-desde-pc2)
 
 # Introducción
 
