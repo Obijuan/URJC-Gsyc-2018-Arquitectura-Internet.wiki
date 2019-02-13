@@ -392,7 +392,11 @@ El **mensaje de texto** que se envía es "Testing--->" que tiene una longitud de
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/tx-rx-02.png)
 
-En **PC2** vemos que se ha **capturado** la trama:
+En **PC2** vemos que se ha **capturado** la trama. La máquina con dirección 52:C0:6E:45:34:97(que es PC1) ha enviado una trama a la máquina AA:BB:CC:DD:EE:FF, de 46 bytes
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/tx-rx-03.png)
+
+Las capturas se ven mejor en esta **animación**:
 
 
 
