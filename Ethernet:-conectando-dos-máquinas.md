@@ -355,11 +355,11 @@ Para trabajar directamente con **ethernet**, vamos a utilizar las siguientes uti
 * [eth-send.py](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-tools/eth-send.py): Enviar un mensaje de texto a una dirección física, usando ethernet
 * **eth-rx.py**: Mostrar las tramas recibidas por el nivel superior
 
-Para usarlas es necesario **descargarlas** y **guardarlas** en nuestra **carpeta personal** (HOME), para así poder ejecutarlas desde las máquinas virtuales en la ruta **/hosthome/*
+Para usarlas es necesario **descargarlas** y **guardarlas** en nuestra **carpeta personal** (HOME), para así poder ejecutarlas desde las máquinas virtuales en la ruta **/hosthome/**
 
 ### Escuchando desde PC2
 
-Desde la máquina **PC2**, vamos al directorio **/hosthome** y ejecutamos ./eth-sniffer.py. Este programa se queda **escuchando** todo el tiempo la red, e imprime en pantalla la información de TODAS las tramas que haya en la red
+Desde la máquina **PC2**, vamos al directorio **/hosthome** y ejecutamos **./eth-sniffer.py**. Este programa se queda **escuchando** todo el tiempo la red, e imprime en pantalla la información de TODAS las tramas que haya en la red
 
 Los **comandos** a ejecutar son:
 
