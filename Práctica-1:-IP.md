@@ -39,7 +39,7 @@ Partimos del mismo escenario anterior. Vamos a configurarlo para que la informac
 
 6. Ejecuta en **r1** la orden necesaria para que se desconfiguren las interfaces de dicha máquina. Comprueba con ifconfig que se ha perdido la configuración de las interfaces de red en r1
 
-7. **Modifica** la dirección IP de r1(eth1) en el fichero /etc/networkinterfaces de r1 para asignarle otra dirección IP diferente a la que ya habías asignado. Utiliza el comando /etc/init.d/networking restart para que se reconfigure de nuevo la red. Este comando es equivalente a ejecutar primero /etc/init.d/networking stop y luego /etc/init.d/networking start. No olvides utilizar este comando cada vez que modifiques el fichero /etc/network/interfaces
+7. **Modifica** la dirección IP de r1(eth1) en el fichero /etc/networkinterfaces de r1 para asignarle otra dirección IP diferente a la que ya habías asignado. Utiliza el comando **/etc/init.d/networking restart** para que se reconfigure de nuevo la red. Este comando es equivalente a ejecutar primero **/etc/init.d/networking stop** y luego **/etc/init.d/networking start**. No olvides utilizar este comando cada vez que modifiques el fichero /etc/network/interfaces
 
 # Subredes
 
