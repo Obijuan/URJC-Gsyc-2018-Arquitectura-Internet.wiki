@@ -43,5 +43,6 @@ Partimos del mismo escenario anterior. Vamos a configurarlo para que la informac
 
 # Subredes
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ip/escenario-p1-2.png)
 
 (TODO)
