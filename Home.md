@@ -14,6 +14,10 @@ Universidad Rey Juan Carlos de Madrid
 
   Empezaremos a estudiar las **redes de ordenadores**, y cómo funciona **internet**, desde lo más básico: un **ordenador aislado**.
 
+(TODO)
+
 * [Práctica 0: Ethernet](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Pr%C3%A1ctica-0:-Ethernet)
+
+* [Práctica 1: IP]()
 
  
