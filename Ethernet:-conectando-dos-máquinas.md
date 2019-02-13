@@ -356,7 +356,7 @@ Para trabajar directamente con **ethernet**, vamos a utilizar las siguientes uti
 
 * [eth-sniffer.py](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-tools/eth-sniffer.py): Escucha la red, y muestra **TODAS** las tramas que aparecen
 * [eth-send.py](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-tools/eth-send.py): Enviar un mensaje de texto a una dirección física, usando ethernet
-* **eth-rx.py**: Mostrar las tramas recibidas por el nivel superior
+* [eth-receive.py](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-tools/eth-receive.py)**: Mostrar las tramas recibidas por el nivel superior
 
 Para usarlas es necesario **descargarlas** y **guardarlas** en nuestra **carpeta personal** (HOME), para así poder ejecutarlas desde las máquinas virtuales en la ruta **/hosthome/**
 
