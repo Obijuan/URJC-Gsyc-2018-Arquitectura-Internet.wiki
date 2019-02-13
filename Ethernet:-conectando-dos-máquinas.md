@@ -20,9 +20,10 @@
   * [Creando el escenario](#creando-el-escenario)
   * [Activando la ethernet en PC1](#activando-la-ethernet-en-pc1)
   * [Activando la ethernet en PC2](#activando-la-ethernet-en-pc2)
-* [Enviando tramas y escuchando la red](#enviando-tramas-y-escuchando-la-red)
-  * [Escuchando desde PC2](#escuchando-desde-pc2)
-  * [Enviando tramas desde PC1](#enviando-tramas-desde-pc1)
+  * [Enviando tramas y escuchando la red](#enviando-tramas-y-escuchando-la-red)
+    * [Escuchando desde PC2](#escuchando-desde-pc2)
+    * [Enviando tramas desde PC1](#enviando-tramas-desde-pc1)
+  * [Enviando tramas de PC1 a PC2](#enviando-tramas-de-pc1-a-pc2)
 
 # Introducción
 
