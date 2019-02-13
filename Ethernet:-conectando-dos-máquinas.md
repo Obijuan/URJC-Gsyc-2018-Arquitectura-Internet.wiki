@@ -349,6 +349,53 @@ En esta **animación** se muestra todo el proceso. ¡Ya tenemos las **dos máqui
 
 ## Enviando tramas y escuchando la red
 
+Para trabajar directamente con **ethernet**, vamos a utilizar las siguientes utilidades en python:
+
+* [eth-sniffer.py](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-tools/eth-sniffer.py): Escucha la red, y muestra **TODAS** las tramas que aparecen
+* [eth-send.py](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-tools/eth-send.py): Enviar un mensaje de texto a una dirección física, usando ethernet
+* **eth-rx.py**: Mostrar las tramas recibidas por el nivel superior
+
+Para usarlas es necesario **descargarlas** y **guardarlas** en nuestra **carpeta personal** (HOME), para así poder ejecutarlas desde las máquinas virtuales en la ruta **/hosthome/*
+
+### Escuchando desde PC2
+
+Desde la máquina **PC2**, vamos al directorio **/hosthome** y ejecutamos ./eth-sniffer.py. Este programa se queda **escuchando** todo el tiempo la red, e imprime en pantalla la información de TODAS las tramas que haya en la red
+
+Los **comandos** a ejecutar son:
+
+```
+cd /hosthome/
+./eth-sniffer.py
+Mostrar todos los paquetes que hay en la Ethernet
+Mi direccion Ethernet es: 86:6A:35:CE:0A:DB
+
+Escuchando la red por el interfaz eth0....
+```
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/tx-rx-01.png)
+
+En **PC1** nos vamos también a **/hosthome** y ejecutamos **./eth-send.py**. Este programa envía una **trama de prueba**, a la máquina con dirección física **aa:bb:cc:dd:ee:ff**
+
+```
+cd /hosthome
+./eth-send.py
+
+Parametros: 
+ Dir: AA:BB:CC:DD:EE:FF 
+ Msg: Testing--->
+
+Longitud mensaje: 11
+Longitud padding: 35
+```
+
+El **mensaje de texto** que se envía es "Testing--->" que tiene una longitud de **11 bytes**, por lo que se agrega un **relleno** de 35 bytes para que los datos tengan la **longitud mínima** requerida por el estándar ethernet: 46 bytes
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/tx-rx-02.png)
+
+En **PC2** vemos que se ha **capturado** la trama:
+
+
+
 (Ejecutar eth-sniffer.py en PC2)  
 (Ejecutar etherframe.py en PC1: Envía una trama a una dir fisica concreta, con "Hola" como datos  
 (Tal vez cambiar el título a enviando tramas a la ethernet). O enviando y escuchando la red
