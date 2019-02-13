@@ -13,7 +13,7 @@
 2. Asigna las direcciones IP a las interfaces de red de las máquinas y el router, con el comando ifconfig, de la siguiente forma:  
     * Como netmask usa en todos los casos 255.255.255.0
     * A todas las interfaces conectadas al hub1 asígnales una dirección que empiece por 140.0.1, como por ejemplo la 140.0.1.1
-    * A todas las interfaces conectadas al hub2 asínales una dirección que empiece por 140.0.2, como por ejemplo la 140.0.2.1
+    * A todas las interfaces conectadas al hub2 asígnales una dirección que empiece por 140.0.2, como por ejemplo la 140.0.2.1
 
 (TODO)
 
