@@ -15,7 +15,7 @@
     * A todas las interfaces conectadas al *hub1* asígnales una dirección que empiece por **140.0.1**, como por ejemplo la 140.0.1.1
     * A todas las interfaces conectadas al *hub2* asígnales una dirección que empiece por **140.0.2**, como por ejemplo la 140.0.2.1
 
-3. Observa que las direcciones IP que has configurado se muestran en la **interfaz** de NetGUI. Comprueba que cada interfaz tiene la dirección IP adecuada llamando a ifconfig sin argumentos, en cada máquina
+3. Observa que las direcciones IP que has configurado se muestran en la **interfaz** de NetGUI. Comprueba que cada interfaz tiene la dirección IP adecuada llamando a *ifconfig* sin argumentos, en cada máquina
 
 4. Haz **ping** desde pc1 a pc2. ¿Hay respuesta?
 
