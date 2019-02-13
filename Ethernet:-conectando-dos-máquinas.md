@@ -347,7 +347,7 @@ En esta **animación** se muestra todo el proceso. ¡Ya tenemos las **dos máqui
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/escenario-2-maq-08.gif)
 
-## Enviando tramas desde PC1 a PC2
+## Escuchando la red
 
 (Ejecutar eth-sniffer.py en PC2)  
 (Ejecutar etherframe.py en PC1: Envía una trama a una dir fisica concreta, con "Hola" como datos  
