@@ -11,6 +11,15 @@
 
 (TODO)
 
+* Escenario con 4 máquinas en red local
+* PC2 y PC3 a la escucha con eth-receive
+* PC4 escucha todo: eth-sniffer
+* PC1 envío de tramas a otras máquinas, a PC2, a PC3 y broadcast (eth-
+* Captura de tramas con tcpdump desde PC4
+* tcpdump -i eth0 -w test.cap -s 0
+* Analisis de la trama con Wireshark
+
+
 # Autores
 
 * [Felipe Ortega](https://github.com/glimmerphoenix)
