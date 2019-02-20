@@ -20,6 +20,13 @@ Este es el **escenario** con el que vamos a trabajar ([red-local4.zip](https://g
 
 Para **enviar mensajes** entre ellas necesitamos conocer su **direcciones ehternet**, o bien enviar **mensajes de broadcast** (con la dirección destino FF:FF:FF:FF:FF:FF, que les llega a todos)
 
+Para entender el **funcionamiento** de esta red local haremos lo siguientes con las máquinas
+
+* **PC1** será la encargada de enviar mensajes a la red, usando el programa **eth-send.py**
+* **PC2** estará esperando a recibir las tramas para él, con el programa **eth-receive.py**
+* **PC3** igual que PC2: Esperando a recibir las tramas dirigidas a él, con elprograma **eth-receive.py**
+* **PC4** lo usaremos para escuchar la red, y ver todas las tramas que circulan por ella. Ejecutará el programa **eth-sniffer.py**
+
 (TODO)
 
 Escenario:
