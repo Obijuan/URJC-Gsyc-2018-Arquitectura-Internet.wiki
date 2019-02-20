@@ -486,10 +486,7 @@ Por último, si enviamos un mensaje a la **dirección de broadcast: FF:FF:FF:FF:
 
 En esta **animación** se muestra el funcionamiento
 
-
-
-(TODO)
-
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-receive-04.gif)
 
 ## Capturando con tcpdump
 
