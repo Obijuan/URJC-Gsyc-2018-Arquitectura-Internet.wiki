@@ -93,6 +93,8 @@ Y en esta **animación** se muestra el proceso de cómo ha sucedido:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/red-local-04.gif)
 
+# Capturando tramas con tcpdump
+
 (TODO)
 
 * Captura de tramas con tcpdump desde PC4
