@@ -489,3 +489,12 @@ En esta **animación** se muestra el funcionamiento
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-receive-04.gif)
 
 # Resumen de comandos
+
+| Comando       | Descripcion   |
+|---------------|  ---------------|
+| ifconfig      | Mostrar todas las interfaces de red activas | 
+| ifconfig -a   | Mostrar todas las interfaces de red disponibles, aunque no estén activadas |
+| ifconfig eth0 | Mostrar información sobre la interfaz de red eth0 |
+| ifconfig eth0 up | Activar la interfaz de red eth0 |
+| ifconfig eth0 down | Desactivar la interfaz de red eth0 |
+|
