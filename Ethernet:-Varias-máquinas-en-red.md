@@ -18,6 +18,8 @@ Este es el **escenario** con el que vamos a trabajar ([red-local4.zip](https://g
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/red-local-01.png)
 
+Para **enviar mensajes** entre ellas necesitamos conocer su **direcciones ehternet**, o bien enviar **mensajes de broadcast** (con la dirección destino FF:FF:FF:FF:FF:FF, que les llega a todos)
+
 (TODO)
 
 Escenario:
