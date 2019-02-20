@@ -490,13 +490,13 @@ En esta **animación** se muestra el funcionamiento
 
 # Resumen de comandos
 
-| Comando       | Descripcion   |
-|---------------|  ---------------|
-| ifconfig      | Mostrar todas las interfaces de red activas | 
-| ifconfig -a   | Mostrar todas las interfaces de red disponibles, aunque no estén activadas |
-| ifconfig eth0 | Mostrar información sobre la interfaz de red eth0 |
-| ifconfig eth0 up | Activar la interfaz de red eth0 |
-| ifconfig eth0 down | Desactivar la interfaz de red eth0 |
-| ./eth-sniffer.py  | Mostrar todos los paquetes que aparecen en la ethernet |
-| ./eth-receive.py  | Mostrar los paquetes cuyo destino son la máquina donde se ejecuta el comando |
-| ./eth-send.py dir msg | Enviar tramas ethernet a la dirección destino especefificada (dir) con el mensaje de texto msg |
+| Comando              | Descripcion   |
+|----------------------|  ---------------|
+| **ifconfig**         | Mostrar todas las interfaces de red activas | 
+| **ifconfig -a**      | Mostrar todas las interfaces de red disponibles, aunque no estén activadas |
+| **ifconfig eth0**    | Mostrar información sobre la interfaz de red eth0 |
+| **ifconfig eth0 up** | Activar la interfaz de red eth0 |
+| **ifconfig eth0 down** | Desactivar la interfaz de red eth0 |
+| **./eth-sniffer.py**  | Mostrar todos los paquetes que aparecen en la ethernet |
+| **./eth-receive.py**  | Mostrar los paquetes cuyo destino son la máquina donde se ejecuta el comando |
+| **./eth-send.py dir msg** | Enviar tramas ethernet a la dirección destino especefificada (dir) con el mensaje de texto msg |
