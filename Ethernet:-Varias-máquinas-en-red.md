@@ -14,10 +14,12 @@
 
 # Red local de cuatro máquinas
 
+Este es el **escenario** con el que vamos a trabajar ([red-local4.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/downloads/red-local4.zip)) : Una **red local** formada por **cuatro máquinas**. Cuando las máquinas están en la misma red local, se dice que son **máquinas vecinas**, ya que se pueden enviar mensajes directamente entre ellas (comparten el mismo medio físico)
+
 (TODO)
 
 Escenario:
-[red-local4.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/downloads/red-local4.zip)
+
 
 * Escenario con 4 máquinas en red local
 * PC2 y PC3 a la escucha con eth-receive
