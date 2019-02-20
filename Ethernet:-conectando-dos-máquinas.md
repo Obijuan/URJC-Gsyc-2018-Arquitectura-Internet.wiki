@@ -26,6 +26,10 @@
     * [Enviando tramas desde PC1](#enviando-tramas-desde-pc1)
   * [Enviando tramas de PC1 a PC2](#enviando-tramas-de-pc1-a-pc2)
 * [Resumen de comandos](#resumen-de-comandos)
+* [Autores](#autor)
+* [Créditos](#creditos)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
 
 # Introducción
 
