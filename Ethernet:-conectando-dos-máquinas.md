@@ -24,6 +24,7 @@
     * [Escuchando desde PC2](#escuchando-desde-pc2)
     * [Enviando tramas desde PC1](#enviando-tramas-desde-pc1)
   * [Enviando tramas de PC1 a PC2](#enviando-tramas-de-pc1-a-pc2)
+* [Resumen de comandos](#resumen-de-comandos)
 
 # Introducción
 
