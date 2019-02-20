@@ -502,3 +502,24 @@ En esta **animación** se muestra el funcionamiento
 | **./eth-sniffer.py**  | Mostrar todos los paquetes que aparecen en la ethernet |
 | **./eth-receive.py**  | Mostrar los paquetes cuyo destino son la máquina donde se ejecuta el comando |
 | **./eth-send.py dir msg** | Enviar tramas ethernet a la dirección destino especefificada (dir) con el mensaje de texto msg |
+
+# Autores
+
+* [Felipe Ortega](https://github.com/glimmerphoenix)
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Creditos
+
+* Creado a partir del contenido generado por profesores del departamento GSYC para la asignatura de Arquitectura de Internet: [Jose Centeno González](https://gsyc.urjc.es/personal/jose-centeno-gonzalez.1.html), [Pedro de las Heras](https://gsyc.urjc.es/personal/pedro-de-la-heras-quiros.1.html)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+
