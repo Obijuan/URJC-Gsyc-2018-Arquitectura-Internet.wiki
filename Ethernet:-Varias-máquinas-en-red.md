@@ -29,7 +29,7 @@ Para entender el **funcionamiento** de esta red local haremos lo siguientes con 
 * **PC3** igual que PC2: Esperando a recibir las tramas dirigidas a él, con elprograma **eth-receive.py**
 * **PC4** lo usaremos para escuchar la red, y ver todas las tramas que circulan por ella. Ejecutará el programa **eth-sniffer.py**
 
-## Arrancando las máquinas
+## Enviando mensajes
 
 Los primero que hacemos es arrancar las máquinas para que se nos abran los 4 terminales. En cada máquina activaremos la ethernet con el comando:
 
