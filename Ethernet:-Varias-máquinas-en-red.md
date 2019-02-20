@@ -37,8 +37,14 @@ ifconfig eth0 up
 
 y nos situaremos en el directorio **/hosthome** para ejecutar los comandos
 
-```cd /hosthome
 ```
+cd /hosthome
+```
+
+Así es como estaría la **máquina PC4** una vez ejecutados esos comandos
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/red-local-02.png)
+
 
 (TODO)
 
