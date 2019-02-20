@@ -28,7 +28,7 @@
 
 # Introducción
 
-TODO
+Partimos de un escenario con **dos máquinas aisladas** y aprenderemos sobre sus **interfaz de red**, y cómo funcionan las **redes ethernet**. Luego conectaremos las máquinas y las configuraremos para que puedan **enviarse mensajes** entre ellas, a **nivel de ethernet** (Nivel de enlace)
 
 # Dos máquinas sin conectar
 
