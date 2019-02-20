@@ -49,7 +49,7 @@ Así es como estaría la **máquina PC4** una vez ejecutados esos comandos
 
 ## Preparando la red
 
-**Lanzamos** los programas para escuchar la red, cada uno el suyo, como se ha descrito al comienzo del apartado
+**Lanzamos** los programas para recibir las tramas como se ha descrito al comienzo del apartado
 
 (TODO)
 
