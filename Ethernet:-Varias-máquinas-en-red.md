@@ -49,15 +49,52 @@ Así es como estaría la **máquina PC4** una vez ejecutados esos comandos
 
 ## Preparando la red
 
-**Lanzamos** los programas para recibir las tramas como se ha descrito al comienzo del apartado
+**Lanzamos** los programas para recibir las tramas como se ha descrito al comienzo del apartado: PC4 escucha todo lo que hay en la red, PC2 y PC3 sólo lo que les llega a ellos
+
+Desde **PC1** enviamos los siguientes 5 mensajes, uno a continuación del otro:
+
+```
+pc1:/hosthome# ./eth-send
+```
+
+Este comando envía por defecto el mensaje "Testing--->" a la máquina **AA:BB:CC:DD:EE:FF** (que no está en est red local). Se ejecuta 2 veces, para enviar dos mensajes iguales.
+
+Ni PC2 ni PC3 reciben nada. Sin embargo, sí lo vemos en PC4, ya que está escuchando todo lo que hay en la red.
+
+Luego enviamos un **mensaje para PC2**:
+
+```
+pc1:/hosthome# ./eth-send.py DE:d9:b9:Ea:B8:01 "Hola PC2"
+```
+
+Y efectivamente **lo recibe PC2**. Pero NO PC3. Desde PC4 también lo vemos, aunque el mensaje no es para él.
+
+Enviamos otros mensaje a **PC3**
+
+```
+pc1:/hosthome# ./eth-send.py CE:17:29:69:4F:25 "Hola PC3"
+```
+
+Ahora lo recibe PC3, pero NO PC2. Desde PC4 también lo vemos
+
+Y finalmente se envía un mensaje de broadcast, a todas las máquinas:
+
+```
+pc1:/hosthome# ./eth-send.py FF:FF:FF:FF:FF:FF "Hola a todos"
+```
+
+Y **todos** reciben el mensaje
+
+En esta **captura** se pueden ver los **terminales** una vez enviados los **5 mensajes**:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/red-local-03.png)
+
+Y en esta **animación** se muestra el proceso de cómo ha sucedido:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/red-local-04.gif)
 
 (TODO)
 
-Escenario:
-
-* PC2 y PC3 a la escucha con eth-receive
-* PC4 escucha todo: eth-sniffer
-* PC1 envío de tramas a otras máquinas, a PC2, a PC3 y broadcast (eth-
 * Captura de tramas con tcpdump desde PC4
 * tcpdump -i eth0 -w test.cap -s 0
 * Analisis de la trama con Wireshark
