@@ -22,6 +22,10 @@ Universidad Rey Juan Carlos de Madrid
 
 * [Ethernet: Varias máquinas en red](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Ethernet:-Varias-m%C3%A1quinas-en-red)
 
+* Red local IP: Una única red local, pero desde el nivel IP. Ping. Configuración de las IPs (en caliente y en fichero). Captura de tramas
+
+* Dos redes interconectadas
+
 * [Práctica 0: Ethernet](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Pr%C3%A1ctica-0:-Ethernet)
 
 * [Práctica 1: IP]()
