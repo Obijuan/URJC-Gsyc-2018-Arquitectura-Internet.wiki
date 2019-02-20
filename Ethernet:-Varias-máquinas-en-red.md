@@ -3,7 +3,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Red local de cuatro máquinas](#red-local-de-cuatro-m%C3%A1quinas)
   * [Arrancando las máquinas](#arrancando-las-m%C3%A1quinas)
-  * [Preparando la red]()
+  * [Preparando la red](#preparando-la-red)
 * (TODO)
 * [Autores](#autores)
 * [Créditos](#creditos)
