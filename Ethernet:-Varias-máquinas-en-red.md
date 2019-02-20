@@ -100,10 +100,13 @@ Y en esta **animación** se muestra el proceso de cómo ha sucedido:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/red-local-05.png)
 
+Fichero con la captura:
+[captura-1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/downloads/captura-1.cap)
+
 * Captura de tramas con tcpdump desde PC4
 * tcpdump -i eth0 -w test.cap -s 0
 * Analisis de la trama con Wireshark
-
+* Mensajes recibidos por el nivel superior
 
 # Autores
 
