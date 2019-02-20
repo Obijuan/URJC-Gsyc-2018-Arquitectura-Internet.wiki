@@ -421,7 +421,7 @@ Esperando tramas por el interfaz eth0....
 ```
 El programa se queda esperando a **recibir tramas** dirigidas sólo a **PC2**
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-receive-01.png)
 
 Desde PC1 nos vamos al directorio /hosthome y ejecutamos **.eth-send.py** para enviar tramas, como hicimos en el ejemplo anterior. Pero ahora sólo se recibirán si colocamos la dirección físicia de PC2 (o la de broadcast)
  
