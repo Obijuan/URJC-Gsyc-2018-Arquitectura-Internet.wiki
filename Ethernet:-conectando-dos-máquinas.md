@@ -424,8 +424,72 @@ El programa se queda esperando a **recibir tramas** dirigidas sólo a **PC2**
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-receive-01.png)
 
 Desde PC1 nos vamos al directorio /hosthome y ejecutamos **.eth-send.py** para enviar tramas, como hicimos en el ejemplo anterior. Pero ahora sólo se recibirán si colocamos la dirección físicia de PC2 (o la de broadcast)
+
+Al ejecutar el comando eth-send.py se envía una trama con dirección destino AA:BB:CC:DD:EE:FF, que NO es la dirección de PC2, por lo que no recibe nada (en su terminal no cambiará nada)
+
+```
+cd /hosthome
+pc1:/hosthome# ./eth-send.py
+
+Parametros: 
+ Dir: AA:BB:CC:DD:EE:FF 
+ Msg: Testing--->
+
+Longitud mensaje: 11
+Longitud padding: 35
+pc1:/hosthome# 
+```
+
+Sin embargo, si ahora, desde **PC1** ejecutamos el comando:
+
+```
+./eth-send.py FA:2C:C1:E1:F6:46
+```
+
+Se envía la trama **sólo a PC2**, y en su terminal veremos el siguiente mensaje:
+
+```
+-----------------------------------------------------
+Desde               bytes   data
+46:EF:D6:05:D5:6D     46    Testing--->.........
+```
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-receive-02.png)
+
+Con el programa eth-send.py también podemos escribir el mensaje que queremos enviar. El primer parámetro es la **dirección ethernet destino**, y el segundo el **mensaje de texto** a enviar:
+
+```
+./eth-send.py FA:2C:C1:E1:F6:46 Probando
+```
+
+Se pueden enviar **mensajes más largos** si se incluyen entrecomillados:
+
+```
+./eth-send.py FA:2C:C1:E1:F6:46 "Mensaje para PC2"
+```
+
+Sin embargo, si cambiamos la dirección destino, en mensaje sale por la red, pero **nunca** llegará a PC2
+
+```
+./eth-send.py AA:BB:CC:DD:EE:FF "Mensaje para PC2? llega?"
+```
+
+Lo que vemos hasta ahora en la **consola de PC2** son los **tres mensajes recibidos**:
  
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-receive-03.png)
+
+Por último, si enviamos un mensaje a la **dirección de broadcast: FF:FF:FF:FF:FF:FF**, lo recibirán todas las máquinas conectadas a la red, incluido PC2:
+
+```
+ ./eth-send.py FF:FF:FF:FF:FF:FF "Mensaje para todos"
+```
+
+En esta **animación** se muestra el funcionamiento
+
+
+
 (TODO)
+
 
 ## Capturando con tcpdump
 
