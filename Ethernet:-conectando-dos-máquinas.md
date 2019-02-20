@@ -409,10 +409,22 @@ Aunque la trama que se envía no tiene la dirección destino PC2, es una trama q
 
 ## Enviando tramas de PC1 a PC2
 
-Ahora ejecutamos desde PC2 el programa **eth-rx.py**, que emula el **software de recepción de tramas** del sistema operativa. Ahora sólo recibirá las tramas que van para **PC2** (que tienen su dirección MAC) o bien las tramas de **broadcast**, destinadas a todas las máquinas de la red (Dirección FF:FF:FF:FF:FF:FF). El resto de tramas se ignoran. Así es como funcionan todas las máquinas conectadas a una red local
+Ahora ejecutamos desde PC2 el programa **eth-receive.py**, que emula el **software de recepción de tramas** del sistema operativa. Ahora sólo recibirá las tramas que van para **PC2** (que tienen su dirección MAC) o bien las tramas de **broadcast**, destinadas a todas las máquinas de la red (Dirección FF:FF:FF:FF:FF:FF). El resto de tramas se ignoran. Así es como funcionan todas las máquinas conectadas a una red local
 
-(en PC2 ejecutamos eth-rx.py)  
-(Desde PC1 enviamos tramas a PC2 y a otras máquinas, ara ver que sólo las que tienen dirección PC2 las ve la máquina)  
+```
+pc2:~# cd /hosthome/
+pc2:/hosthome# ./eth-receive.py 
+Paquetes recibidos en esta maquina
+Direccion Ethernet local: FA:2C:C1:E1:F6:46
+
+Esperando tramas por el interfaz eth0....
+```
+El programa se queda esperando a **recibir tramas** dirigidas sólo a **PC2**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet)
+
+Desde PC1 nos vamos al directorio /hosthome y ejecutamos **.eth-send.py** para enviar tramas, como hicimos en el ejemplo anterior. Pero ahora sólo se recibirán si colocamos la dirección físicia de PC2 (o la de broadcast)
+ 
 (TODO)
 
 ## Capturando con tcpdump
