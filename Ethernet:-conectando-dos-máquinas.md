@@ -358,7 +358,7 @@ Para trabajar directamente con **ethernet**, vamos a utilizar las siguientes uti
 * [eth-send.py](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-tools/eth-send.py): Enviar un mensaje de texto a una dirección física, usando ethernet
 * [eth-receive.py](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-tools/eth-receive.py): Mostrar las tramas recibidas por el nivel superior
 
-Para usarlas es necesario **descargarlas** y **guardarlas** en nuestra **carpeta personal** (HOME), para así poder ejecutarlas desde las máquinas virtuales en la ruta **/hosthome/**
+Para usarlas es necesario **descargarlas** y **guardarlas** en nuestra **carpeta personal** (HOME), para así poder ejecutarlas desde las máquinas virtuales en la ruta **/hosthome/**. No olvidar dar **permisos de ejecución** a estos ficheros
 
 ### Escuchando desde PC2
 
@@ -408,6 +408,8 @@ Se muestra en funcionamiento en esta **animación**:
 Aunque la trama que se envía no tiene la dirección destino PC2, es una trama que está en el **medio comportido**, y por tanto, llega a **todas** las máquinas que estén conectadas a esa red. Sin embargo, el **sistema operativo** se encarga de que sólo se **transmita al nivel superior** los datos con destino a esa máquina, **ignorando** el resto de tramas, que son para otras máquinas diferentes
 
 ## Enviando tramas de PC1 a PC2
+
+Ahora ejecutamos desde PC2 el programa **eth-rx.py**, que emula el **software de recepción de tramas** del sistema operativa. Ahora sólo recibirá las tramas que van para **PC2** (que tienen su dirección MAC) o bien las tramas de **broadcast**, destinadas a todas las máquinas de la red (Dirección FF:FF:FF:FF:FF:FF). El resto de tramas se ignoran. Así es como funcionan todas las máquinas conectadas a una red local
 
 (en PC2 ejecutamos eth-rx.py)  
 (Desde PC1 enviamos tramas a PC2 y a otras máquinas, ara ver que sólo las que tienen dirección PC2 las ve la máquina)  
