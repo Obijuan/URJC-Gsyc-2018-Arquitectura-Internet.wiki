@@ -1,6 +1,7 @@
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Red local de cuatro máquinas](#red-local-de-cuatro-m%C3%A1quinas)
 * (TODO)
 * [Autores](#autores)
 * [Créditos](#creditos)
