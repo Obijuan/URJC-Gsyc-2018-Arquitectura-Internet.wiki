@@ -488,15 +488,4 @@ En esta **animación** se muestra el funcionamiento
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s3-ethernet-dos-maquinas/eth-receive-04.gif)
 
-## Capturando con tcpdump
-
-TODO
-
-# Analizando las tramas con wireshark
-
-TODO
-
-Programa python de recepcion de tramas. Solo las que van con la direccion para mi se procesan (o broadcast)
-
-
-Titulo siguiente: Ethernet: varias máquinas en red local
+# Resumen de comandos
