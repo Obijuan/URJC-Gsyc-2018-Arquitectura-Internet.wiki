@@ -11,6 +11,8 @@
 
 (TODO)
 
+# Red local de cuatro máquinas
+
 * Escenario con 4 máquinas en red local
 * PC2 y PC3 a la escucha con eth-receive
 * PC4 escucha todo: eth-sniffer
