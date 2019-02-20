@@ -14,9 +14,11 @@ Universidad Rey Juan Carlos de Madrid
 
   Empezaremos a estudiar las **redes de ordenadores**, y cómo funciona **internet**, desde lo más básico: un **ordenador aislado**.
 
-(TODO)
-
 * [Ethernet: conectando dos máquinas](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Ethernet:-conectando-dos-m%C3%A1quinas)
+
+Partimos de un escenario con dos máquinas aisladas y aprenderemos sobre sus interfaz de red, y cómo funcionan las redes ethernet. Luego conectaremos las máquinas y las configuraremos para que puedan enviarse mensajes entre ellas, a nivel de ethernet (Nivel de enlace)
+
+(TODO)
 
 * [Práctica 0: Ethernet](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Pr%C3%A1ctica-0:-Ethernet)
 
