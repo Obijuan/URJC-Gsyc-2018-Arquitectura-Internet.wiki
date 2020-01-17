@@ -94,7 +94,39 @@ Y en esta **animación** se muestra el proceso de cómo ha sucedido:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/red-local-04.gif)
 
-# Capturando tramas con tcpdump
+# Analizando tramas ethernet con tcpdump
+
+Vamos a **estudiar** de forma práctica las **tramas ethernet**. Para ello vamos a enviar un **mensaje de prueba** desde PC1 a PC2 y lo visualizaremos desde PC4 usando la herramienta **tcpdump**
+
+Es similar a lo que hemos hecho con eth-snifer, pero tcpdmp es **mucho más potente** y nos permite hacer más cosas
+
+En **PC4** lanzamos **tcpdump** para capturar todo lo que hay en la red y mostrarlo en la consola. Lo ejecutamos pasando el parámetro -i y el nombre de la interfaz (eth0 en este ejemplo):
+
+```
+tcpdump -i eth0
+```
+
+El **PC4** se queda **esperando** a que lleguen tramas:
+
+```
+pc4:~# tcpdump -i eth0 
+tcpdump: WARNING: eth0: no IPv4 address assigned
+tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
+listening on eth0, link-type EN10MB (Ethernet), capture size 96 bytes
+```
+
+Desde PC1 enviamos el mensaje "Hola" a PC2:
+
+(poner comando de mensaje)
+
+y en la consola de PC4 veremos la trama que ha llegado. Vamos a analizarla
+
+(TODO)
+
+
+# Capturando tramas en un fichero, con tcpdump
+
+
 
 (TODO)
 
