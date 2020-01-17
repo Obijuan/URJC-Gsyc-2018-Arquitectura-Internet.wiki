@@ -18,9 +18,7 @@ Universidad Rey Juan Carlos de Madrid
 
   Partimos de un escenario con **dos máquinas aisladas** y aprenderemos sobre sus **interfaces de red**, y cómo funcionan las **redes ethernet**. Luego **conectaremos las máquinas** y las configuraremos para que puedan enviarse **mensajes entre ellas**, a nivel de **ethernet** (Nivel de enlace)
 
-(TODO)
-
-* [Ethernet: Varias máquinas en red](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Ethernet:-Varias-m%C3%A1quinas-en-red)
+* [Ethernet: Varias máquinas en red](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Ethernet:-Varias-m%C3%A1quinas-en-red) (En construcción...)
 
 * Red local IP: Una única red local, pero desde el nivel IP. Ping. Configuración de las IPs (en caliente y en fichero). Captura de tramas
 
