@@ -154,7 +154,7 @@ listening on eth0, link-type EN10MB (Ethernet), capture size 96 bytes
 
 Se muestra primera la **dirección origen**: 6e:4b:68:85:f6:40 (6 bytes) y luego la **destino** (3a:f6:9b:4b:fa:46) y después los 2 bytes del **protocolo** (0x7a05). Por último se muestra el **campo de datos**, en hexadecimal en la izquierda y en ASCII a la derecha. El campo de datos tiene los **4 bytes** de la **cadena Hola** y el resto es el relleno
 
-# Capturando tramas en un fichero, con tcpdump
+# Capturando tramas en un fichero
 
 
 
