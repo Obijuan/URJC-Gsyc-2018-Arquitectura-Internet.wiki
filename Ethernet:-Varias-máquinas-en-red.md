@@ -188,6 +188,16 @@ Desde el ordenador hacemos **doble click** en el archivo **ethernet-1.cap**, y s
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/wireshark-01.png)
 
+Hay tres paneles horizontales. En el panel superior vemos las tramas capturadas. Se coloca una línea por cada trama. En nuestro ejemplo, **sólo hay una trama** (ya que sólo hemos capturado una trama)
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/wireshark-02.png)
+
+En la izquierda vemos el **número de trama**. La nuestra es la primera: 1. Y es la que se usa como referencia de tiempos, por lo que pone time: 0. A continuación vemos los campos que ya conocemos: **dirección destino**, **dirección origen** y **tipo de protocolo**. En la derecha nos indica el tipo de trama que es: **Ethernet**. También nos indica su longitud total: 60 bytes. Es la longitud total, incluyendo la **cabecera** y los **datos**, pero **excluyendo el CRC**, que se queda en el nivel físico
+
+
+
+TODO
+
 # Autores
 
 * [Felipe Ortega](https://github.com/glimmerphoenix)
