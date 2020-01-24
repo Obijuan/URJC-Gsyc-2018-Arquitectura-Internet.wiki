@@ -156,19 +156,29 @@ Se muestra primera la **dirección origen**: 6e:4b:68:85:f6:40 (6 bytes) y luego
 
 # Capturando tramas en un fichero
 
+La herramienta **tcpdump** nos permite **almacenar** la información de las tramas capturadas en **un fichero**, que luego podemos analizar usando **wireshark**. Vamos a repetir el experimento anterior, pero ahora grabando en un la trama en el fichero **ethernet-1.cap**
 
+En **PC4** ejecutamos el siguiente **comando**:
 
-(TODO)
+```
+pc4:/hosthome# tcpdump -i eth0 -w ethernet-1.cap -s 0
+```
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/red-local-05.png)
+En PC1 volvemos a enviar la trama. Pulsamos control-c en PC para que la captura termine
 
-Fichero con la captura:
-[captura-1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/downloads/captura-1.cap)
+```
+pc4:/hosthome# tcpdump -i eth0 -w ethernet-1.cap -s 0
+tcpdump: WARNING: eth0: no IPv4 address assigned
+tcpdump: listening on eth0, link-type EN10MB (Ethernet), capture size 65535 bytes
+1 packets captured
+1 packets received by filter
+0 packets dropped by kernel
+```
 
-* Captura de tramas con tcpdump desde PC4
-* tcpdump -i eth0 -w test.cap -s 0
-* Analisis de la trama con Wireshark
-* Mensajes recibidos por el nivel superior
+Nos indica que ha recibido un paquete. Ahora, desde nuestra máquina Linux vemos que ha aparecido el fichero [ethernet-1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/downloads/ethernet-1.cap): Contiene la captura
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/red-local-06.png)
+
 
 # Autores
 
