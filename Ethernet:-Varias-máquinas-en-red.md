@@ -200,6 +200,10 @@ El panel inferior contiene la **trama cruda al completo**. Ahí podemos ver los 
 
 En la izquierda vemos los **valores hexadecimales**, y en la derecha los mismos pero en **ASCII**
 
+El **panel central** nos da información de los **diferentes niveles de la trama**. Si pinchamos en el primero, lo que obtenemos es información física: **la trama cruda completa**. Nos informa de que es una **trama de 60 bytes**, y en el panel inferior nos resalta todos los bytes que la componen
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/wireshark-04.png)
+
 TODO
 
 # Autores
