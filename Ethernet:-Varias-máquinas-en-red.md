@@ -214,6 +214,8 @@ Y en el último nivel tenemos los **datos**: un total de **46**. Cuando trabajem
 
 # Ejercicios para practicar
 
+* Dos tramas: PC1 -> PC2 y PC2 -> PC1
+* 4 tramas: Pc1 -> Pc2 * 2, PC3 broadcast, PC2 -> PC3
 TODO
 
 # Autores
