@@ -6,7 +6,7 @@
   * [Preparando la red](#preparando-la-red)
   * [Enviando mensajes](#enviando-mensajes)  
 * [Analizando tramas Ethernet con tcpdump](#analizando-tramas-ethernet-con-tcpdump)  
-* [Capturando tramas con TCPdump](#capturando-tramas-con-tcpdump)
+* [Capturando tramas en un fichero](#capturando-tramas-en-un-fichero)
 * (TODO)
 * [Autores](#autores)
 * [Créditos](#creditos)
