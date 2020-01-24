@@ -117,14 +117,42 @@ tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
 listening on eth0, link-type EN10MB (Ethernet), capture size 96 bytes
 ```
 
-Desde PC1 enviamos el mensaje "Hola" a PC2:
+Desde **PC1** enviamos el mensaje "Hola" a **PC2**:
 
-(poner comando de mensaje)
+```
+pc1:/hosthome# ./eth-send.py 3a:f6:9b:4b:fa:46 "Hola"
+```
+
+En PC2 se recibe correctamente:
+
+```
+pc2:/hosthome# ./eth-receive.py 
+Paquetes recibidos en esta maquina
+Direccion Ethernet local: 3A:F6:9B:4B:FA:46
+
+Esperando tramas por el interfaz eth0....
+
+-----------------------------------------------------
+Desde               bytes   data
+6E:4B:68:85:F6:40     46    Hola................
+```
 
 y en la consola de PC4 veremos la trama que ha llegado. Vamos a analizarla
 
-(TODO)
+```
+pc4:/hosthome# tcpdump -i eth0
+tcpdump: WARNING: eth0: no IPv4 address assigned
+tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
+listening on eth0, link-type EN10MB (Ethernet), capture size 96 bytes
+13:16:38.586273 6e:4b:68:85:f6:40 (oui Unknown) > 3a:f6:9b:4b:fa:46 (oui Unknown), ethertype Unknown (0x7a05), length 60: 
+        0x0000:  486f 6c61 0000 0000 0000 0000 0000 0000  Hola............
+        0x0010:  0000 0000 0000 0000 0000 0000 0000 0000  ................
+        0x0020:  0000 0000 0000 0000 0000 0000 0000       ..............
+```
 
+**TCPdump** nos informa de que ha recibido una trama de **60 bytes** (el CRC no cuenta, lo ha consumido el hardware), que justamente es la trama mínima
+
+Se muestra primera la **dirección origen**: 6e:4b:68:85:f6:40 (6 bytes) y luego la **destino** (3a:f6:9b:4b:fa:46) y después los 2 bytes del **protocolo** (0x7a05). Por último se muestra el **campo de datos**, en hexadecimal en la izquierda y en ASCII a la derecha. El campo de datos tiene los **4 bytes** de la **cadena Hola** y el resto es el relleno
 
 # Capturando tramas en un fichero, con tcpdump
 
