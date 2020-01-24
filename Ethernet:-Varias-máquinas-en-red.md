@@ -7,6 +7,7 @@
   * [Enviando mensajes](#enviando-mensajes)  
 * [Analizando tramas Ethernet con tcpdump](#analizando-tramas-ethernet-con-tcpdump)  
 * [Capturando tramas en un fichero](#capturando-tramas-en-un-fichero)
+* [Analizando la captura con Wireshark]()
 * (TODO)
 * [Autores](#autores)
 * [Créditos](#creditos)
@@ -178,6 +179,9 @@ tcpdump: listening on eth0, link-type EN10MB (Ethernet), capture size 65535 byte
 Nos indica que ha recibido un paquete. Ahora, desde nuestra máquina Linux vemos que ha aparecido el fichero [ethernet-1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/downloads/ethernet-1.cap): Contiene la captura
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/red-local-06.png)
+
+# Analizando la captura con Wireshark
+
 
 
 # Autores
