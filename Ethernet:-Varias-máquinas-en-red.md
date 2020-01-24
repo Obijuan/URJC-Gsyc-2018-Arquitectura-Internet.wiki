@@ -182,8 +182,11 @@ Nos indica que ha recibido un paquete. Ahora, desde nuestra máquina Linux vemos
 
 # Analizando la captura con Wireshark
 
-Desde el ordenador hacemos **doble click** en el archivo ethernet-1.cap, y se nos abre **wireshark**
+Wireshark es una herramienta que nos permite **analizar** las tramas almacenadas en un fichero, de una forma muy fácil
 
+Desde el ordenador hacemos **doble click** en el archivo **ethernet-1.cap**, y se nos abre **wireshark**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/wireshark-01.png)
 
 # Autores
 
