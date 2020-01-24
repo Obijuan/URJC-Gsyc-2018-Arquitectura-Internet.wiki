@@ -182,6 +182,7 @@ Nos indica que ha recibido un paquete. Ahora, desde nuestra máquina Linux vemos
 
 # Analizando la captura con Wireshark
 
+Desde el ordenador hacemos **doble click** en el archivo ethernet-1.cap, y se nos abre **wireshark**
 
 
 # Autores
