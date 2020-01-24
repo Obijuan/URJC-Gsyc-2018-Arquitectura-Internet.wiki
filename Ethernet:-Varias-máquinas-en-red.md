@@ -204,6 +204,16 @@ El **panel central** nos da información de los **diferentes niveles de la trama
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/wireshark-04.png)
 
+Si pinchamos en el siguiente nivel, nos informa que se trata de una trama **Ethernet** y nos da la información de la **direción origen**,  **destino y el **protocolo**. En el panel inferior se resaltan los **14 bytes** de la cabecera Ethernet
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/wireshark-05.png)
+
+Y en el último nivel tenemos los **datos**: un total de **46**. Cuando trabajemos con tramas más complejas, dentro de este campo de datos, a su vez, estará la información de los otros **protocolos de nivel superior**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/wireshark-06.png)
+
+# Ejercicios para practicar
+
 TODO
 
 # Autores
