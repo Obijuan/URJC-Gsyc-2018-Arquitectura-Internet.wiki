@@ -31,7 +31,7 @@ Para entender el **funcionamiento** de esta red local haremos lo siguientes con 
 * **PC3** igual que PC2: Esperando a recibir las tramas dirigidas a él, con elprograma **eth-receive.py**
 * **PC4** lo usaremos para escuchar la red, y ver todas las tramas que circulan por ella. Ejecutará el programa **eth-sniffer.py**
 
-## Enviando mensajes
+## Preparando la red
 
 Los primero que hacemos es arrancar las máquinas para que se nos abran los 4 terminales. En cada máquina activaremos la ethernet con el comando:
 
@@ -49,7 +49,7 @@ Así es como estaría la **máquina PC4** una vez ejecutados esos comandos
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/red-local-02.png)
 
-## Preparando la red
+## Enviando mensajes
 
 **Lanzamos** los programas para recibir las tramas como se ha descrito al comienzo del apartado: PC4 escucha todo lo que hay en la red, PC2 y PC3 sólo lo que les llega a ellos
 
