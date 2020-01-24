@@ -8,7 +8,7 @@
 * [Analizando tramas Ethernet con tcpdump](#analizando-tramas-ethernet-con-tcpdump)  
 * [Capturando tramas en un fichero](#capturando-tramas-en-un-fichero)
 * [Analizando la captura con Wireshark](#analizando-la-captura-con-wireshark)
-* (TODO)
+* [Ejercicios para practicar](#ejercicios-para-practicar)
 * [Autores](#autores)
 * [Créditos](#creditos)
 * [Licencia](#licencia)
