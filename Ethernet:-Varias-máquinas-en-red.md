@@ -194,7 +194,11 @@ Hay tres paneles horizontales. En el panel superior vemos las tramas capturadas.
 
 En la izquierda vemos el **número de trama**. La nuestra es la primera: 1. Y es la que se usa como referencia de tiempos, por lo que pone time: 0. A continuación vemos los campos que ya conocemos: **dirección destino**, **dirección origen** y **tipo de protocolo**. En la derecha nos indica el tipo de trama que es: **Ethernet**. También nos indica su longitud total: 60 bytes. Es la longitud total, incluyendo la **cabecera** y los **datos**, pero **excluyendo el CRC**, que se queda en el nivel físico
 
+El panel inferior contiene la **trama cruda al completo**. Ahí podemos ver los **60 bytes** que componen la **trama completa**. El primero es 3A y el último 00. Es TODO lo que se ha transmitido por el cable
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/wireshark-03.png)
+
+En la izquierda vemos los **valores hexadecimales**, y en la derecha los mismos pero en **ASCII**
 
 TODO
 
