@@ -58,27 +58,26 @@ Con la **primera trama seleccionada**, observa en el panel central de **wireshar
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/wireshark-02.png)
 
-4. También en el panel, debajo de Frame, vemos las cabeceras de los protocolos reconocidos, empezando por el de menor nivel: Ethernet y siguiendo con los de niveles superiores. ¿Cuántos bytes tiene la cabecera del protocolo Ethernet de la trama 1? ¿y los del protocolo IP? ¿Y los de TCP?
+4. En el panel central, debajo de **Frame** vemos las **cabeceras** de los **protocolos reconocidos**, empezando por el de **menor nivel**: Ethernet y siguiendo con los de **niveles superiores**. ¿Cuántos bytes tiene la cabecera del protocolo **Ethernet** de la trama 1? ¿y los del protocolo **IP**? ¿Y los de **TCP**?
 
-5. Con la trama 1 seleccionada, despliga la pestaña del protocolo Ethernet. Indica qué campos observas en la cabecera de Ethernet y comprueba si la longitud de estos campos se corresponde con lo que hemos visto en la parte de teoría. Apunta los valores de los campos  
+5. Con la **trama 1** seleccionada, despliga la pestaña del **protocolo Ethernet**. Indica qué campos observas en la **cabecera de Ethernet** y comprueba si la longitud de estos campos se corresponde con lo que hemos visto en la parte de teoría. Apunta los valores de los campos  
 
 
-6. Pulsa sobre el campo *Type* de la cabecera Ethernet y observa cómo en la zona del Panel inferior se colorea dicho valor. Observa que wireshark interpreta el valor de
-**Type** 0x0800 como el código asociado al protocolo IP. ¿Qué significa que el valor del campo Type se corresponda con el código asociado al protocolo IP?
+6. Pulsa sobre el campo *Type* de la **cabecera Ethernet** y observa cómo en la zona del Panel inferior se colorea dicho valor. Observa que wireshark interpreta el valor de **Type** 0x0800 como el código asociado al **protocolo IP**. ¿Qué significa que el valor del campo Type se corresponda con el código asociado al protocolo IP?
 
-7. Observa que en las capturas no aparece ni el preámbulo, ni el comienzo de trama. El hardware de la tarjeta Ethernet elimina estos campos, pues no forman parte propiamente de la trama Etherent. Fı́jate en que tampoco aparece el CRC: el hardware de la tarjeta Ethernet comprueba que es correcto y lo elimina también de la trama. Si no fuera correcto descartarı́a la trama y no aparecerı́a en la captura.
+7. Observa que en las capturas **NO** aparece ni el **preámbulo**, ni el **comienzo de trama**. El hardware de la tarjeta Ethernet elimina estos campos, pues no forman parte propiamente de la trama Ethernet. Fı́jate en que tampoco aparece el **CRC**: el hardware de la tarjeta Ethernet comprueba que es correcto y lo elimina también de la trama. Si no fuera correcto descartarı́a la trama y no aparecerı́a en la captura.
 
-8. Selecciona el segundo paquete y observa en el Panel central de *wireshark* los detalles de los protocolos para ese paquete. Indica qué protocolos se usan en ese segundo paquete y a qué nivel de la arquitectura TCP/IP corresponden dichos protocolos
+8. Selecciona el **segundo paquete** y observa en el **Panel central** de *wireshark* los detalles de los **protocolos** para ese paquete. Indica qué protocolos se usan en ese segundo paquete y a **qué nivel** de la **arquitectura TCP/IP** corresponden dichos protocolos
 
-9. Con el segundo paquete seleccionado, despliega la pestaña que se corresponde con el protocolo Ethernet. Indica qué campos observas en la cabecera de Ethernet. A la vista de los valores de estos campos indica si crees que este segundo paquete lo envı́a la misma máquina que envı́a el primer paquete
+9. Con el **segundo paquete** seleccionado, despliega la pestaña que se corresponde con el **protocolo Ethernet**. Indica qué **campos** observas en la **cabecera de Ethernet**. A la vista de los valores de estos campos indica si crees que este segundo paquete lo envı́a la misma máquina que envı́a el primer paquete
 
-10. Fı́jate en la longitud del primer paquete que aparece en su columna Length del Panel 1. Dicha longitud hace referencia a la longitud de toda la trama Ethernet sin el CRC. Para calcular la longitud de toda la trama Ethernet habrı́a que sumar a la columna Length de una trama los 4 bytes del CRC que no aparecen en la trama capturada. ¿Crees que la primera trama lleva bits de relleno en Ethernet?
+10. Fı́jate en la **longitud** del primer paquete que aparece en su columna Length del Panel 1. Dicha longitud hace referencia a la **longitud de toda la trama Ethernet** SIN el CRC. Para calcular la **longitud** de toda la trama Ethernet habrı́a que **sumar** a la columna Length de una trama los **4 bytes del CRC** que no aparecen en la trama capturada. ¿Crees que la primera trama lleva **bits de relleno** en Ethernet?
 
-11. Si la columna Length de la trama tuviera un valor igual a 60 bytes (longitud total de la trama igual a 64 bytes: 60 más 4 bytes del CRC) ¿podrı́as decir si dicha trama tiene o no relleno?
+11. Si la columna **Length** de la trama tuviera un valor igual a **60 bytes** (longitud total de la trama igual a 64 bytes: 60 más 4 bytes del CRC) ¿podrı́as decir si dicha trama tiene o no relleno?
 
-12. Observa el paquete número 42. Indica qué protocolos se usan en ese paquete y a qué nivel de la arquitectura. TCP/IP corresponden dichos protocolos
+12. Observa el paquete **número 42**. Indica qué **protocolos** se usan en ese paquete y a qué **nivel** de la **arquitectura TCP/IP** corresponden
 
-13. Observa el campo longitud de la trama Ethernet asociada al paquete número 18. Si la máquina que está enviando esa información hubiese tenido más datos para enviar dentro de la trama 18, explica si hubiera podido incluirlos también en el campo de datos de dicha trama.
+13. Observa el campo **longitud** de la **trama Ethernet** asociada al paquete número **18**. Si la máquina que está enviando esa información hubiese tenido más datos para enviar dentro de la trama 18, explica si hubiera podido incluirlos también en el **campo de datos** de dicha trama.
 
 ### 1.2. Captura-2
 
