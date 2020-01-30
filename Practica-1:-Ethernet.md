@@ -42,18 +42,17 @@ Ficheros que debes **descargar** para realizar la práctica:
 
   * **Time**:  Tiempo en **segundos** que ha pasado desde que se capturó el primer paquete. Como es el primer paquete, su valor es **0** segundos. El segundo paquete muestra 0.004014 segundos. Significa que la trama 2 se ha capturado 4.014ms después de la primera
 
-  * **Source**: Dirección origen del paquete. Esta dirección depende del nivel. En este caso muestra la dirección origen a nivel de red (Dirección IP). Pero en los ejemplos de la sesión anterior vimos cómo aquí se mostraba la dirección física (Ethernet)
+  * **Source**: Dirección origen del paquete. Esta dirección **depende del nivel**. En este caso muestra la dirección origen a **nivel de red** (Dirección IP). Pero en los ejemplos de la sesión anterior vimos cómo aquí se mostraba la **dirección física** (Ethernet)
 
-  * **Destination**: Dirección destino del paquete. Esta dirección depende del nivel. En este caso muestra la dirección destino a nivel de rel (Dirección IP)
+  * **Destination**: Dirección destino del paquete. Esta dirección depende del nivel. En este caso muestra la dirección destino a **nivel de red** (Dirección IP)
 
-  * **Protocol**: Protocolo de más alto nivel reconocido dentro del paquete
+  * **Protocol**: Protocolo de **más alto nivel** reconocido dentro del paquete
 
-  * **Length**: Longitud total de la trama capturada, en bytes, **sin contar** el campo CRC (4 bytes). El campo CRC se queda a nivel físico. La tarjeta de red sólo devuelve al nivel superior las tramas recibidas correctamente, cuyo CRC es ok. Si fuese incorrecto, se descartan
+  * **Length**: Longitud total de la trama capturada, en **bytes**, **sin contar** el campo CRC (4 bytes). El campo CRC se queda a nivel físico. La tarjeta de red sólo devuelve al nivel superior las tramas recibidas correctamente, cuyo CRC es ok. Si fuese incorrecto, se descartan
 
-  * **Info**: Resumen de la información más importante contenida en los protocolos reconocidos en el paquete
+  * **Info**: Resumen de la información más importante contenida en los **protocolos** reconocidos en el paquete
 
-
-Con el primer paquete seleccionado, observa en el panel central de **wireshark** los detalles de los protocolos para ese paquete. Indica qué protocolos se usan en ese primer paquete y a qué nivel de la arquitectura TCP/IP corresponden dichos protocolos
+Con la **primera trama seleccionada**, observa en el panel central de **wireshark** los detalles de los protocolos para ese paquete. Indica qué protocolos se usan y a qué **nivel** de la **arquitectura TCP/IP** corresponden
 
 3. Con la trama 1 seleccionada, en el panel central, donde pone Frame, veremos información sobre la trama cruda. No tiene información sobre ningún protocolo. En el panel inferior veremos que se seleccionan todos los bytes. ¿Cuantos bytes tiene la trama 1?
 
