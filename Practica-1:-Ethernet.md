@@ -82,7 +82,7 @@ Con la **primera trama seleccionada**, observa en el panel central de **wireshar
 
 ### 1.2. Captura-2
 
-Cierra el fichero de captura cap1.cap y abre el fichero de captura cap2.cap con wireshark y responde a las siguientes preguntas:
+**Cierra** el fichero de captura *cap1.cap* y **abre** el fichero de captura [cap2.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap2.cap) con **Wireshark** y **responde** a las siguientes preguntas:
 
 1. Teniendo seleccionado el primer paquete de la captura, despliega la pestaña que se corresponde con el protocolo Ethernet. Indica qué campos observas en Ethernet. Apunta los valores de estos campos
 
