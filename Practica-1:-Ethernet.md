@@ -29,7 +29,7 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 ### 1.1. Captura-1
 
-Abre el fichero captura cap1.cap con *wireshark* y responde a las siguientes preguntas:
+Abre el fichero de captura [cap1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap1.cap) con [wireshark](https://www.wireshark.org/) y responde a las siguientes preguntas:
 
 1. ¿Cuantas tramas se han capturado en total?
 
