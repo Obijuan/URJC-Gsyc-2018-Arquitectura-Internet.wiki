@@ -25,6 +25,7 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 * **Captura 1**: [cap1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap1.cap)  
 * **Captura 2**: [cap2.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap2.cap)
+* **Escenario de red**: [lab-p1.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/lab-p1.zip)
 
 ## 1. Analisis de ficheros de captura de tráfico
 
