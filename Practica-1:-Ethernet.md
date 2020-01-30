@@ -99,8 +99,7 @@ Con la **primera trama seleccionada**, observa en el panel central de **wireshar
 
 ## 2. Generación de tráfico Ethernet y análisis de la captura de tráfico
 
-
-Arranca NetGUI y dibuja el siguiente diagrama:
+**Arranca NetGUI** y dibuja el siguiente **diagrama**:
 
 (Dibujo)
 
