@@ -84,19 +84,17 @@ Con la **primera trama seleccionada**, observa en el panel central de **wireshar
 
 **Cierra** el fichero de captura *cap1.cap* y **abre** el fichero de captura [cap2.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap2.cap) con **Wireshark** y **responde** a las siguientes preguntas:
 
-1. Teniendo seleccionado el primer paquete de la captura, despliega la pestaña que se corresponde con el protocolo Ethernet. Indica qué campos observas en Ethernet. Apunta los valores de estos campos
+1. Teniendo seleccionado el **primer paquete** de la captura, despliega la pestaña que se corresponde con el **protocolo Ethernet**. Indica qué **campos** observas en Ethernet. Apunta los valores de estos campos
 
 2. Fı́jate en el campo *Type*. El valor es diferente al que viste en el fichero de captura anterior. ¿A qué protocolo se refiere este valor?
 
-3. ¿Qué significa el valor del campo dirección destino Ethernet que aparece en ese primer paquete?
+3. ¿Qué significa el valor del campo **dirección destino Ethernet** que aparece en ese primer paquete?
 
-4. Fı́jate en el campo longitud de la primera trama. ¿Cuánto es la longitud total de la trama contando el CRC?
+4. Fı́jate en el campo **longitud** de la primera trama. ¿Cuánto es la **longitud total** de la trama contando el **CRC**?
 
-5. En este caso, el paquete es un mensaje del protocolo ARP que va encapsulado dentro de Ethernet. Todos los mensajes del protocolo ARP tienen la misma longitud, 28 bytes. La cabecera de Ethernet ocupa 14 bytes y el CRC 4 bytes. Por tanto la longitud total de la trama serı́a 46 bytes y será necesario introducir relleno para alcanzar la longitud de trama mı́nima en Ethernet (64 bytes). El relleno deberı́a ser 18 bytes.
+5. En este caso, el paquete es un mensaje del **protocolo ARP** que va encapsulado dentro de **Ethernet**. Todos los mensajes del protocolo ARP tienen la misma longitud, **28 bytes**. La cabecera de Ethernet ocupa **14 bytes** y el **CRC** 4 bytes. Por tanto la longitud total de la trama serı́a **46 bytes** y será necesario introducir **relleno** para alcanzar la longitud de **trama mı́nima** en Ethernet (64 bytes). El relleno deberı́a ser **18 bytes**
 
-6. Observa para este paquete el campo Padding. ¿Qué longitud tiene? ¿Qué crees que significa este campo?
-
-
+6. Observa para este paquete el **campo Padding**. ¿Qué longitud tiene? ¿Qué crees que significa este campo?
 
 
 ## 2. Generación de tráfico Ethernet y análisis de la captura de tráfico
