@@ -102,66 +102,67 @@ Con la **primera trama seleccionada**, observa en el panel central de **wireshar
 
 Descarga este **escenario de red** para **NetGUI**: [lab-p1.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/lab-p1.zip). Descomprímelo dentro de la **carpeta AI/P1**. Se te creará un nuevo directorio llamado **lab-p1**
 
-**Arranca NetGUI** y desde al opción File/Open abre la carpeta **lab-p1**. Se te cargará un escenario que tiene sólo un ordenador: pc1. **Añade** el resto de elementos que se muestran en este **diagrama**:
+**Arranca NetGUI** y desde al opción **File/Open** abre la carpeta **lab-p1**. Se te cargará un **escenario** que tiene sólo un ordenador: pc1. **Añade** el resto de elementos que se muestran en este **diagrama** (usando exactamente los mismos nombres)
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/netgui-01.png)
 
-Antes de arrancar las máquinas guarda este escenario de red en una carpeta nueva denominada p0-lab. Para
-ello utiliza la opción del menú File->Save. No arranques aún las máquinas.
-Para poder realizar esta parte de la práctica es necesario efectuar una configuración inicial en las máquinas
-cuando éstas arranquen. Esta configuración es el objetivo de estudio de los siguientes temas, por eso, para realizar
-esta práctica te damos la configuración dentro del fichero p0-config.tgz. Descarga dicho fichero de la página de la
-asignatura, guárdalo, por ejemplo, dentro de la carpeta Descargas. Desde un terminal de la máquina real ejecuta los
-siguientes comandos, por ejemplo, suponiendo que estás en zeta25:
+**No arranques** ninguna máquina hasta que no termines de hacer el dibujo. **Guárdalo** (File/Save)
 
+Este escenario **ya está configurado**, de forma que al arrancar las máquinas, se podrán comunicar entre ellas. En las siguientes prácticas aprenderemos a realizar esta configuración nosotros, pero para esta práctica partiremos de uno ya configurado
 
-usuario@zeta25:~$ cd p0-lab
-usuario@zeta25:~/p0-lab$ tar xzvf ../Descargas/p0-config.tgz
+**Arranca** cada uno de los PCs y el **router**, de uno en uno, esperando que termine de arrancar una máquina para arrancar la siguiente. Observarás que el icono de las máquinas aparece ahora con **dos triángulos azules**, que indican que las máquinas están **ejecutándose**. Al arrancar las máquinas se **configuran** con una **dirección de nivel de red**, una **dirección IP**. El protocolo IP será objeto de estudio del tema siguiente.
 
+1. Consulta las **direcciones Ethernet** que hay configuradas en cada una de las **interfaces** de las máquinas. Para ello ejecuta el comando **ifconfig**. Ten en cuenta que en **r1** tiene dos interfaces: **eth0** y **eth1**. Apunta las **direcciones Ethernet** de cada **interfaz** y dispositivo.
 
-Arranca cada uno de los PCs y el router, de uno en uno, esperando que termine de arrancar una máquina para
-arrancar la siguiente. Observarás que el icono de las máquinas aparece ahora con dos triángulos azules, que indican
-que las máquinas están ejecutándose. Al arrancar las máquinas se configuran con una dirección de nivel de red, una
-dirección IP. El protocolo IP será objeto de estudio del tema siguiente.
+2. **Inicia** una captura en pc3 y otra en pc4. Para ello ejecuta los siguientes comandos
 
-Consulta las direcciones Ethernet que hay configuradas en cada una de las interfaces de las máquinas, para
-ello ejecuta por ejemplo en pc1:
-pc1:~# ifconfig eth0
-Ten en cuenta que en r1 deberás ejecutarlo tanto para eth0 como para eth1.
-Apunta las direcciones Ethernet de cada interfaz y dispositivo.
-2. Inicia una captura en pc3 y otra en pc4. Para ello ejecuta los siguientes comandos.
-En pc3:
+En **pc3**:
+
+```
 pc3:~# tcpdump -i eth0 -s 0 -w /hosthome/pc3.cap
-En pc4:
+```
+
+En **pc4:**
+
+```
 pc4:~# tcpdump -i eth0 -s 0 -w /hosthome/pc4.cap
-Ahora vas a generar tráfico de la siguiente forma: pc1 va a enviar una trama Ethernet a pc2 y pc2 va a respon-
-der. Para ello ejecuta en pc1:
+```
+
+Ahora vas a **generar tráfico** de la siguiente forma: **pc1** va a enviar una **trama Ethernet** a **pc2** y pc2 va a responder. Para ello **ejecuta en pc1**:
+
+```
 pc1:~# arping -c 1 00:07:e9:22:22:22
+```
+
 Donde:
-La dirección Ethernet que estamos utilizando (00:07:e9:22:22:22) es la dirección Ethernet destinataria de
-las tramas, en este caso la de pc2.
 
+* La **dirección Ethernet** que estamos utilizando (00:07:e9:22:22:22) es la **dirección Ethernet** destinataria de las tramas, en este caso la de **pc2**.
 
-La opción -c 1 hace que arping envı́e un único paquete a la máquina pc2 y que ésta le responda.
-Interrumpe las capturas pulsando Ctrl+C en cada una de las ventanas de pc3 y pc4.
-Analiza las tramas Ethernet que aparecen en ambas capturas. Para cada paquete indica:
-(a)
-(b)
-(c)
-(d)
-Dirección Ethernet origen.
-Dirección Ethernet destino.
-¿Qué ocurre en la captura de pc4?
-¿Qué crees que se hubiera capturado en las interfaces de pc1(eth0), pc2(eth0), r1(eth0), r1(eth1) y
-pc5(eth0) si hubiéramos arrancado también tcpdump en dichas interfaces? ¿Por qué?
+* La opción -c 1 hace que *arping* envı́e un **único paquete** a la máquina pc2 y que ésta le responda
+
+Interrumpe las capturas pulsando *Ctrl+C* en cada una de las ventanas de **pc3** y **pc4**
+
+**Analiza** las **tramas Ethernet** que aparecen en ambas capturas. Para cada paquete indica:
+(a) Dirección Ethernet origen  
+
+(b) Dirección Ethernet destino  
+
+(c) ¿Qué ocurre en la captura de pc4?  
+
+(d) ¿Qué crees que se hubiera capturado en las interfaces de pc1(eth0), pc2(eth0), r1(eth0), r1(eth1) y
+pc5(eth0) si hubiéramos arrancado también tcpdump en dichas interfaces? ¿Por qué?  
+
 (e) Indica qué máquinas reciben la primera trama capturada y qué máquinas la procesan y se la entregan al
-protocolo de nivel superior.
+protocolo de nivel superior
+
 (f) Indica qué máquinas reciben la segunda trama capturada y qué máquinas la procesan y se la entregan al
-protocolo de nivel superior.
-(g) Si la primera trama llevara como dirección destino ff:ff:ff:ff:ff:ff indica qué máquinas recibirı́an dicha trama
-y qué máquinas se la entregarı́an al protocolo de nivel superior.
+protocolo de nivel superior
+
+(g) Si la primera trama llevara como dirección destino **ff:ff:ff:ff:ff:ff** indica qué máquinas recibirı́an dicha trama y qué máquinas se la entregarı́an al protocolo de nivel superior
+
 3. Supón qué ocurrirı́a si se enviara una trama Ethernet de pc4 a pc5 y se capturara el tráfico en las siguientes
-interfaces: pc1(eth0) y r1(eth1). Realiza la prueba y comprueba si tus suposiciones son ciertas.
+interfaces: pc1(eth0) y r1(eth1). Realiza la prueba y comprueba si tus suposiciones son ciertas
+
 4. Supón qué ocurrirı́a si se enviara una trama Ethernet de pc1 a pc4 y se capturara el tráfico en pc2(eth0) y en
 pc5(eth0). Realiza la prueba y comprueba si tus suposiciones son ciertas
 
