@@ -23,6 +23,7 @@ En esta práctica se mostrará el **encapsulamiento** entre unidades de datos de
 
 Ficheros que debes **descargar** para realizar la práctica:
 
+* **Guión de la práctica en PDF**: [P1.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/blob/master/wiki/p1-ethernet/Download/P1.pdf) (opcional)
 * **Captura 1**: [cap1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap1.cap)  
 * **Captura 2**: [cap2.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap2.cap)
 * **Escenario de red**: [lab-p1.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/lab-p1.zip)
