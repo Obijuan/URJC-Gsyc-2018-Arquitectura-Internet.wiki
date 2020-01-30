@@ -38,9 +38,9 @@ Ficheros que debes **descargar** para realizar la práctica:
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/wireshark-01.png)
 
 
-  * **No**: Número de trama según orden de captura. El 1 indica que este ha sido la primera trama capturada
+  * **No**: Número de trama según orden de captura. El **1** indica que esta ha sido la **primera trama** capturada
 
-  * **Time**:  Tiempo en segundos que ha pasado desde que se capturó el primer paquete. Como es el primer paquete, su valor es 0 segundos. El segundo paquete muestra0.004014 segundos. Significa que la trama 2 se ha capturado 4.014ms después de la primera
+  * **Time**:  Tiempo en **segundos** que ha pasado desde que se capturó el primer paquete. Como es el primer paquete, su valor es **0** segundos. El segundo paquete muestra 0.004014 segundos. Significa que la trama 2 se ha capturado 4.014ms después de la primera
 
   * **Source**: Dirección origen del paquete. Esta dirección depende del nivel. En este caso muestra la dirección origen a nivel de red (Dirección IP). Pero en los ejemplos de la sesión anterior vimos cómo aquí se mostraba la dirección física (Ethernet)
 
