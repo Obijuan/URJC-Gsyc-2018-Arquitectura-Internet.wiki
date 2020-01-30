@@ -29,11 +29,11 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 ### 1.1. Captura-1
 
-Abre el fichero de captura [cap1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap1.cap) con [wireshark](https://www.wireshark.org/) y responde a las siguientes preguntas:
+Abre el fichero de captura [cap1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap1.cap) con [wireshark](https://www.wireshark.org/) y **responde** a las siguientes preguntas:
 
 1. ¿Cuantas tramas se han capturado en total?
 
-2. Pincha en la trama 1. Vamos a hacer un recordatorio de lo que significa cada campo, de izquierda a derecha:
+2. Pincha en la **trama 1**. Vamos a hacer un recordatorio de lo que significa cada campo, de izquierda a derecha:
   * **No**: Número de trama según orden de captura. El 1 indica que este ha sido la primera trama capturada
 
   * **Time**:  Tiempo en segundos que ha pasado desde que se capturó el primer paquete. Como es el primer paquete, su valor es 0 segundos. El segundo paquete muestra0.004014 segundos. Significa que la trama 2 se ha capturado 4.014ms después de la primera
