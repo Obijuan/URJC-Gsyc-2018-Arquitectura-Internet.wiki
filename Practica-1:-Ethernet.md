@@ -100,7 +100,9 @@ Con la **primera trama seleccionada**, observa en el panel central de **wireshar
 
 ## 2. Generación de tráfico Ethernet y análisis de la captura de tráfico
 
-**Arranca NetGUI** y dibuja el siguiente **diagrama**:
+Descarga este **escenario de red** para **NetGUI**: [lab-p1.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/lab-p1.zip). Descomprímelo dentro de la **carpeta AI/P1**. Se te creará un nuevo directorio llamado **lab-p1**
+
+**Arranca NetGUI** y desde al opción File/Open abre la carpeta **lab-p1**. Se te cargará un escenario que tiene sólo un ordenador: pc1. **Añade** el resto de elementos que se muestran en este **diagrama**:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/netgui-01.png)
 
