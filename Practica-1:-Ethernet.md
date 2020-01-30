@@ -54,7 +54,9 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 Con la **primera trama seleccionada**, observa en el panel central de **wireshark** los detalles de los protocolos para ese paquete. Indica qué protocolos se usan y a qué **nivel** de la **arquitectura TCP/IP** corresponden
 
-3. Con la trama 1 seleccionada, en el panel central, donde pone Frame, veremos información sobre la trama cruda. No tiene información sobre ningún protocolo. En el panel inferior veremos que se seleccionan todos los bytes. ¿Cuantos bytes tiene la trama 1?
+3. En el **panel central** de wireshark se muestra información sobre los protocolos. En el **panel inferior** se puede ver la información de la **trama en crudo**: esos son todos los bytes que han pasado por el cable. Con la trama 1 seleccionada, pinchar en **Frame** en el panel central. En el panel inferio se selecciona todos los bytes que componen la trama. En este nivel no se muestra información sobre ningún protocolo, sólo de la trama en crudo ¿Cuantos bytes tiene la trama 1?
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/wireshark-02.png)
 
 4. También en el panel, debajo de Frame, vemos las cabeceras de los protocolos reconocidos, empezando por el de menor nivel: Ethernet y siguiendo con los de niveles superiores. ¿Cuántos bytes tiene la cabecera del protocolo Ethernet de la trama 1? ¿y los del protocolo IP? ¿Y los de TCP?
 
