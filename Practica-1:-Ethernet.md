@@ -20,10 +20,10 @@ En esta práctica se mostrará el **encapsulamiento** entre unidades de datos de
 
 ### Descargas
 
-Ficheros que debes descargar para realizar la práctica:
+Ficheros que debes **descargar** para realizar la práctica:
 
-* cap1.cap
-* cap2.cap
+* Captura 1: [cap1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap1.cap)  
+* Captura 2: [cap2.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap2.cap)
 
 ## 1. Analisis de ficheros de captura de tráfico
 
