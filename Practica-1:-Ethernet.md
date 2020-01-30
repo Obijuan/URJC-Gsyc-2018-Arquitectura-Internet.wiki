@@ -102,7 +102,7 @@ Con la **primera trama seleccionada**, observa en el panel central de **wireshar
 
 **Arranca NetGUI** y dibuja el siguiente **diagrama**:
 
-(Dibujo)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/netgui-01.png)
 
 Antes de arrancar las máquinas guarda este escenario de red en una carpeta nueva denominada p0-lab. Para
 ello utiliza la opción del menú File->Save. No arranques aún las máquinas.
