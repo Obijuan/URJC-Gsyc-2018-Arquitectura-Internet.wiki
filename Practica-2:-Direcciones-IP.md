@@ -13,7 +13,7 @@
 
 ## Resumen
 
-TODO
+El **nivel de red** se encarga de que máquinas que están en **subredes diferentes**, y que por tanto **NO** comparten el mismo medio físico, se puedan comunicar entre sí. En esta práctica aprenderemos a configurar las **interfaces de red** de las máquinas para trabajar a nivel de red y comprobaremos la interconexión entre ellas usando comandos *ping*
 
 **IMPORTANTE**: Toma nota de todo lo que hagas en un cuaderno de laboratorio, ya sea en papel o en formato electrónico. En él deberı́a constar lo que vas aprendiendo en cada apartado de la práctica, los pasos que has tenido que ir dando para obtener los resultados pedidos, los comandos que has empleado, las respuestas a las preguntas que se realizan en el enunciado, y cualquier otra información que consideres oportuna. Este cuaderno de laboratorio te será muy útil para repasar lo aprendido
 
