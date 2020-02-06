@@ -26,8 +26,8 @@ Universidad Rey Juan Carlos de Madrid
 
 * Dos redes interconectadas
 
-* [Práctica 0: Ethernet](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Pr%C3%A1ctica-0:-Ethernet)
+* [Práctica 1: Ethernet](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Practica-1:-Ethernet)
 
-* [Práctica 1: IP]()
+* Práctica 2: IP
 
  
