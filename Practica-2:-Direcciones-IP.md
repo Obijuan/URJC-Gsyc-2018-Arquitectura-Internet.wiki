@@ -25,6 +25,8 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 * Fich 1
 
-## 1. TODO
+## 1. Configuración de direcciones IP: comando ifconfig
+
+
 
 
