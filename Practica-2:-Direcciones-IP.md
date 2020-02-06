@@ -5,7 +5,7 @@
 
 ## Contenido
 
-1. TODO
+1. [Configuración de direcciones IP: comando ifconfig](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Practica-2:-Direcciones-IP#1-configuraci%C3%B3n-de-direcciones-ip-comando-ifconfig)
 2. TODO
 
 
