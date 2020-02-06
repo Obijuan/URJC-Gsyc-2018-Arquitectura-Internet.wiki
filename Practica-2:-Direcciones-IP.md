@@ -27,6 +27,7 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 ## 1. Configuración de direcciones IP: comando ifconfig
 
+ifconfig eth0 11.0.0.1 netmask 255.255.255.0
 
 
 
