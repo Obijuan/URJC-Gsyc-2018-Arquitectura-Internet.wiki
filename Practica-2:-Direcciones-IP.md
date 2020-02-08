@@ -164,3 +164,12 @@ Finalizamos la captura en pc3 y abrimos el fichero **captura1.cap** con **wiresh
 * A parte de las direcciones IP origen y destino, busca el campo del protocolo ICMP que permite diferenciar los mensajes de solicitud de los mensajes de respuesta. ¿Qué valor tiene para los mensajes de solicitud? ¿Y para los de respuesta?
 
 ## 3. Configuración de direcciones IP mediante ficheros de configuración
+
+Aprenderemos a **configurar** un escenario de red de manera que las **direcciones IP** se queden de forma **permanente**. Con el comando *ifconfig* hacemos configuraciones en caliente, para realizar pruebas. Pero si reiniciamos las máquinas, esta configuración **se pierde**. Para que sea **permanente** debemos modificar algunos **archivos del sistema**
+
+* Partimos del escenario anterior. **Apaga** todas las máquinas, una a continuación de la otra, y vuelve a **encenderlas**
+* Haz un ping de pc1 a pc2. ¿Qué sucede?
+* Comprobamos que la configuración de las direcciones IP se ha **perdido**. Para establecer la configuración de forma **permanente** hay que modificar el archivo **/etc/network/interfaces** de cada máquina. Es ahí donde pondremos los datos de la **IP** y la **máscara de red**
+* 
+
+
