@@ -35,7 +35,7 @@ Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten 
 
 * Cada máquina tiene una **interfaz de red** por donde se comunica con el resto de máquina. Esta interfaz tiene una **dirección física**, que ya conocemos, que le permite intercambiar información con las máquinas que comparten **su mismo medio físico** (las máquinas de su propia subred). Ya hemos trabajado con las direcciones físicas en las prácticas anteriores
 
-* Además, cada interfaz de red tiene una **dirección IP**, que le permitirá comunicarse con **cualquier máquina** de toda la red, situada en cualquiera de las **subredes** que la componente. Por supuesto, con las direcciones IP tambień se comunica con las máquinas de su propia subred (mismo medio físico)
+* Además, cada interfaz de red tiene una **dirección IP**, que le permitirá comunicarse con **cualquier máquina** de toda la red, situada en cualquiera de las **subredes** que la componen. Por supuesto, con las direcciones IP tambień se comunican las máquinas de su propia subred (mismo medio físico)
 
 * En la subred que hemos creado, asignaremos a cada **interfaz de red** de cada máquina su propia **dirección IP**. Utilizaremos las siguientes:
 
