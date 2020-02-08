@@ -258,7 +258,7 @@ done.
 * Comprueba que desde **pc1** hay **conectividad con el rúter**, en ambos sentidos
 * Lo mismo desde **pc2** y **pc3**. Tienen **conectividad con el rúter**. Compruébalo
 
-5. Ahora configuramos la otra interfaz del rúter: **eth1**, que está conectada a la **subred 20.0.100.0**. Basta con que **añadaamos** la siguiente información en el fichero **/etc/network/interfaces**:
+5. Ahora configuramos la otra interfaz del rúter: **eth1**, que está conectada a la **subred 20.0.100.0**. Basta con que **añadamos** la siguiente información en el fichero **/etc/network/interfaces**:
 
 ```
 auto eth1
