@@ -6,7 +6,8 @@
 ## Contenido
 
 1. [Configuración de direcciones IP: comando ifconfig](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Practica-2:-Direcciones-IP#1-configuraci%C3%B3n-de-direcciones-ip-comando-ifconfig)
-2. TODO
+2. Capturando y analizando tráfico
+3. [Configuración de direcciones IP mediante ficheros de configuración](#2-configuraci%C3%B3n-de-direcciones-ip-mediante-ficheros-de-configuraci%C3%B3n)
 
 
 # Práctica 2: Direcciones IP
@@ -60,6 +61,7 @@ ifconfig eth0 10.0.100.1 netmask 255.255.255.0
 * Ejecuta de nuevo el **comando ifconfig sin parámetros**. ¿Cuantas interfaces de red están activas?
 * Localiza en la salida del comando ifconfig la **interfaz eth0** y mira su **dirección física**, su **dirección IP** y su **máscara de red**
 * Siempre que necesites saber si una interfaz está o no configurada, y qué dirección IP y máscara de red se le han asignado, deberás usar *ifconfig*
+* Observa que en la **interfaz gráfica de netgui**, cuando una máquina está **correctamente configurada** podremos ver en azúl su **dirección IP**, y en verde su **interfaz de red**
 
 3. El **comando ping** lo usamos para comprobar si hay conectividad entres máquinas. También lo podemos usar con la propia máquina, para saber si está bien configurada. Desde el terminal de pc1 ejecutamos el siguiente comando:
 
@@ -122,4 +124,13 @@ pc2:~# ifconfig eth0 10.0.100.2 netmask 255.255.255.0
 * Comprueba lo mismo a la inversa: desde pc1 haz ping a pc3. ¿Hay conectividad?
 * Comprueba la conectividad de pc2 a pc3
 
-## 2. Configuración de direcciones IP mediante ficheros de configuración
+## 2. Capturando y analizando tráfico
+
+Ya sabemos cómo **configurar** las **direcciones IP** de las interfaces de red de las máquina de una subred, y también sabemos **cómo generar tráfico** con el **comando ping** para comprobar la conectividad entre las máquinas
+
+También sabemos cómo capturar el tráfico de una subred con el **comando tcpdump**
+
+1. Usaremos la misma subred del aparatado anterior, configurada con las mismas direcciones IP.
+
+
+## 3. Configuración de direcciones IP mediante ficheros de configuración
