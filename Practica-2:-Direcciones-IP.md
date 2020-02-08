@@ -190,9 +190,9 @@ Ahora **guardamos** el fichero (F2) y salimos del mcedit (F10)
 pc1:~# /etc/init.d/networking restart
 ```
 
-Al cabo de unos segundos veremos cómo aparece la dirección IP en la **interfaz de Netgui**. Y podemos comprobar que nos podemos hacer un ping de pc1 a pc1: hay conectividad. Todo está bien configurado
+Al cabo de unos segundos veremos cómo aparece la dirección IP en la **interfaz de Netgui**. Y podemos comprobar que ya sí hay conectividad entre de pc1 a pc1. Todo está bien configurado
 
-En caso de no hayamos escrito bien la configuración en el fichero /etc/network/interfaces, al ejecutar el comando networking nos aparecerá algún **mensaje de error** parecido a este:
+En caso de que no hayamos escrito bien la configuración en el fichero /etc/network/interfaces, al ejecutar el comando networking nos aparecerá algún **mensaje de error** parecido a este:
 
 ```
 pc1:~# /etc/init.d/networking restart
