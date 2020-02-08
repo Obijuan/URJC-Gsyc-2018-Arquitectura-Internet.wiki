@@ -150,7 +150,8 @@ pc1:~# ping 10.0.100.2 -c 2
 
 y otros dos de pc1 a pc3:
 
-```pc1:~# ping 10.0.100.3 -c 2
+```
+pc1:~# ping 10.0.100.3 -c 2
 ```
 
 Finalizamos la captura en pc3 y abrimos el fichero **captura1.cap** con **wireshark**, desde el ordenador del laboratorio
