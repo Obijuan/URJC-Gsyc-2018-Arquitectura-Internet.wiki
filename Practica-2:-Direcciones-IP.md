@@ -61,4 +61,36 @@ ifconfig eth0 10.0.100.1 netmask 255.255.255.0
 * Localiza en la salida del comando ifconfig la **interfaz eth0** y mira su **dirección física**, su **dirección IP** y su **máscara de red**
 * Siempre que necesites saber si una interfaz está o no configurada, y qué dirección IP y máscara de red se le han asignado, deberás usar *ifconfig*
 
+3. El **comando ping** lo usamos para comprobar si hay conectividad entres máquinas. También lo podemos usar con la propia máquina, para saber si está bien configurada. Desde el terminal de pc1 ejecutamos el siguiente comando:
+
+```
+ping 10.0.100.1
+```
+Nos deberá aparecer algo como esto:
+
+```
+pc1:~# ping 10.0.100.1 
+PING 10.0.100.1 (10.0.100.1) 56(84) bytes of data.
+64 bytes from 10.0.100.1: icmp_seq=1 ttl=64 time=0.024 ms
+64 bytes from 10.0.100.1: icmp_seq=2 ttl=64 time=0.024 ms
+64 bytes from 10.0.100.1: icmp_seq=3 ttl=64 time=0.024 ms
+64 bytes from 10.0.100.1: icmp_seq=4 ttl=64 time=0.029 ms
+64 bytes from 10.0.100.1: icmp_seq=5 ttl=64 time=0.027 ms
+64 bytes from 10.0.100.1: icmp_seq=6 ttl=64 time=0.025 ms
+64 bytes from 10.0.100.1: icmp_seq=7 ttl=64 time=0.024 ms
+64 bytes from 10.0.100.1: icmp_seq=8 ttl=64 time=0.025 ms
+...
+```
+
+Pulsamos **Ctrl-c** para terminar. Lo que hace el comando ping es enviar un mensaje a la dirección IP indicada y esperar la respuesta. En este caso estamos haciendo ping "a nosotros mismos". Desde pc1 enviamos un mensaje a pc1. En cada línea vemos el tiempo de respuesta: el tiempo en milisegundos que ha tardado el mensaje en ir y volver
+
+* Desde **pc1**, ejecuta el comando ping usando la **dirección IP de pc2**:
+
+```
+ping 10.0.100.2
+```
+
+¿Qué sucede? ¿Por qué crees que pasa eso?
+
+
 
