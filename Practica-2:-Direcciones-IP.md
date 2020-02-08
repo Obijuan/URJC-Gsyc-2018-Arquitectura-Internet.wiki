@@ -7,7 +7,8 @@
 
 1. [Configuración de direcciones IP: comando ifconfig](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Practica-2:-Direcciones-IP#1-configuraci%C3%B3n-de-direcciones-ip-comando-ifconfig)
 2. [Capturando y analizando tráfico](#2-capturando-y-analizando-tr%C3%A1fico)  
-3. [Configuración de direcciones IP mediante ficheros de configuración](#3-configuraci%C3%B3n-de-direcciones-ip-mediante-ficheros-de-configuraci%C3%B3n)
+3. [Configuración de direcciones IP mediante ficheros de configuración](#3-configuraci%C3%B3n-de-direcciones-ip-mediante-ficheros-de-configuraci%C3%B3n)  
+4. [Configurando un rúter](#4-configurando-un-r%C3%BAter)  
 
 
 # Práctica 2: Direcciones IP
