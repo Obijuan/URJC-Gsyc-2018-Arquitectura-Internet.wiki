@@ -216,5 +216,6 @@ done.
 
 * Comprueba que hay conectividad entre las máquinas, usando el comando ping
 
+## 4. Configurando un rúter
 
 
