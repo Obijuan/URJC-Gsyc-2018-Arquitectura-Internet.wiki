@@ -278,4 +278,4 @@ iface eth1 inet static
 
 6. El rúter, al estar conectado a ambas subredes, **comparte medio físico** con todos los ordenadores. Por tanto tiene conectividad con todos ellos. Desde **r1**, comprueba que puedes hacer **ping** a **pc1**, **pc2**, **pc3**, **pc4** y **pc5**
 
-
+7. Desde el terminal **pc1**, haz un **ping** a **pc4**. ¿Qué ocurre?
