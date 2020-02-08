@@ -276,3 +276,6 @@ iface eth1 inet static
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/red-03.png)
 
+6. El rúter, al estar conectado a ambas subredes, **comparte medio físico** con todos los ordenadores. Por tanto tiene conectividad con todos ellos. Desde **r1**, comprueba que puedes hacer **ping** a **pc1**, **pc2**, **pc3**, **pc4** y **pc5**
+
+
