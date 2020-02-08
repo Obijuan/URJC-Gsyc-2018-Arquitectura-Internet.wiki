@@ -52,18 +52,13 @@ Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten 
 2. **Arrancar** las tres máquinas, una a una. Empezamos configurando la **dirección IP** de la **pc1**
 
 * Desde la **terminal** de pc1, ejecuta el **comando ifconfig**. ¿Cuántas interfaces de red están activas?
+* Para configurar su dirección IP, debemos indicar la propia dirección IP de su interfaz eth0 y la máscara de red. Ejecutamos el comando ifconfig con estos parámetros:
 
-Para conectar las subredes debemos **identificarlas**. Cada una tiene una **dirección de subred**, y todas las **máquina**s de esa subred tienen su propia **dirección IP**. Esta es la dirección que nos permite comunicarnos con cualquier otra máquina que se encuentre en cualqueir otra subred de internet
-
-Las **direcciones IP** de las máquinas se dividen en **dos partes**: la primera es la **dirección de la subred**, y la segunda es la **dirección de la máquina**. Para cada subred utilizamos un parámetro llamado **máscara de subred** que nos permite extraer a partir de la dirección IP de una máquina, cuál es la dirección de la subred 
-
-* Red de 3 ordenadores, sin configurar nada
-
-
-
-
-
+```
 ifconfig eth0 11.0.0.1 netmask 255.255.255.0
-
+```
+* Ejecuta de nuevo el **comando ifconfig sin parámetros**. ¿Cuantas interfaces de red están activas?
+* Localiza en la salida del comando ifconfig la **interfaz eth0** y mira su **dirección física**, su **dirección IP** y su **máscara de red**
+* Siempre que necesites saber si una interfaz está o no configurada, y qué dirección IP y máscara de red se le han asignado, deberás usar *ifconfig*
 
 
