@@ -25,7 +25,7 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 * Fich 1
 
-## Red local IP
+## 1. Configuración de direcciones IP: comando ifconfig
 
 Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten un mismo **medio físico**. Es lo que conocemos como una **red de área local** o una **subred**. Internet se construye mediante la **interconexión** de muchas subredes a través de unos elementos llamados **rúters** (que son también ordenadores)
 
@@ -61,7 +61,7 @@ Las **direcciones IP** de las máquinas se dividen en **dos partes**: la primera
 
 
 
-## 1. Configuración de direcciones IP: comando ifconfig
+
 
 ifconfig eth0 11.0.0.1 netmask 255.255.255.0
 
