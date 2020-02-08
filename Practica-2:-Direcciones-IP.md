@@ -223,4 +223,28 @@ done.
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/red-01.png)
 
-* 
+* Tenemos la **subred** anterior, formada por los ordenadores pc1, pc2 y pc3. Hay una **subred nueva**, compuesta por los ordenadores **pc4** y **pc5**. Ambas subredes están **interconectadas** mediante el **rúter r1**
+* Nos fijamos que el rúter tiene **2 interfaces** de red: **eth0** y **eth1**. Con eth0 se conectar a la primera subred, y con eth1 a la segunda
+* El rúter tiene **2 direcciones IP**, una para cada una de sus interfaces. en esta tabla se ha resumido toda la información:
+
+#### Subred 10.0.100.0
+
+* **Máscara de red**: 255.255.255.0
+
+| Máquina | Interfaz de red | Dirección IP |
+|---------|-----------------|--------------|
+|  pc1    | eth0            | 10.0.100.1   |
+|  pc2    | eth0            | 10.0.100.2   |
+|  pc3    | eth0            | 10.0.100.3   |
+|  r1     | eth0            | 10.0.100.100 |
+
+#### Subred 20.0.100.0
+
+* **Máscara de red**: 255.255.255.0
+
+| Máquina | Interfaz de red | Dirección IP |
+|---------|-----------------|--------------|
+|  pc4    | eth0            | 20.0.100.1   |
+|  pc4    | eth0            | 20.0.100.2   |
+|  r1     | eth1            | 20.0.100.100 |
+
