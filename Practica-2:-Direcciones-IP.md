@@ -21,7 +21,7 @@ El **nivel de red** se encarga de que máquinas que están en **subredes diferen
 
 ### Descargas
 
-* **Guión de la práctica en PDF**: [TODO]() (opcional) (es lo mismo de esta wiki)
+* **Guión de la práctica en PDF**: [P2-direcciones-IP.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/Download/P2-direcciones-IP.pdf) (opcional) (es lo mismo de esta wiki)
 
 ## 1. Configuración de direcciones IP: comando ifconfig
 
