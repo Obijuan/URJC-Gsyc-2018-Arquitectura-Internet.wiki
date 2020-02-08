@@ -255,4 +255,22 @@ done.
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/red-02.png)
 
+4. Vamos a **configurar el rúter**. Como tiene **2 interfaces de red**, habrá que crear **dos configuraciones** en el fichero **/etc/network/interfaces**, una para **eth0** y otra para **eth1**
+
+* Configura primero el **interfaz eth0** de **r1**, que está conectado a la subred 10.0.100.0. Hazlo como si se tratase de un ordenador cualquier, exactamente igual que has configurado los otros pcs
+
+* Comprueba que desde pc1 hay conectividad con el rúter, en ambos sentidos
+* Lo mismo desde pc2 y pc3. Tienen conectividad con el rúter. Compruébalo
+
+5. Ahora configuramos la otra interfaz del rúter: **eth1**, que está conectada a la **subred 20.0.100.0**. Basta con que **añadaamos** la siguiente información en el fichero **/etc/network/interfaces**:
+
+```
+auto eth1
+iface eth1 inet static
+    address 20.0.100.100
+    netmask 255.255.255.0
+```
+
+* Ejecutamos el comando /etc/init.d/networking restart. Y comprobamos que hay conectividad entre r1 y pc4, así como entre r1 y pc5
+* En nuestro **escenario de Netgui** veremos las **dos direcciones** IP del rúter
 
