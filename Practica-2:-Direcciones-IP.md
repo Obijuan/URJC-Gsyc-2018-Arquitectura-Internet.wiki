@@ -132,11 +132,34 @@ Desde la **interfaz gráfica de Netgui** podemos comprobar los ordenadores que e
 
 ## 2. Capturando y analizando tráfico
 
-Ya sabemos cómo **configurar** las **direcciones IP** de las interfaces de red de las máquina de una subred, y también sabemos **cómo generar tráfico** con el **comando ping** para comprobar la conectividad entre las máquinas
+Ya sabemos cómo **configurar** las **direcciones IP** de las interfaces de red de las máquina de una **subred**, y también sabemos **cómo generar tráfico** con el **comando ping** para comprobar la **conectividad** entre las máquinas
 
-También sabemos cómo capturar el tráfico de una subred con el **comando tcpdump**
+También sabemos cómo **capturar el tráfico** de una subred con el **comando tcpdump**
 
-1. Usaremos la misma subred del aparatado anterior, configurada con las mismas direcciones IP.
+1. Usaremos la **misma subred** del aparatado anterior, configurada con las mismas direcciones IP. Vamos a **capturar el tráfico** de la subred desde **pc3**. Nos vamos al terminal de pc3 y lanzamos el **comando tcpdump** para iniciar una captura en el fichero **captura1.cap**:
 
+```
+pc3:~# tcpdump -i eth0 -s 0 -w /hosthome/captura1.cap
+```
+
+Ahora nos vamos a **pc1** y hacemos un **ping a pc2** y otro a pc3. El **parámetro -c** nos permite indicar el número de pings a realizar. Por defecto, si no se especifica este parámetro se hacen pings indefinidamente hasta que pulsemos Control-C. Lanzamos 2 pings de pc1 a pc2:
+
+```
+pc1:~# ping 10.0.100.2 -c 2
+```
+
+y otros dos de pc1 a pc3:
+
+```pc1:~# ping 10.0.100.3 -c 2
+```
+
+Finalizamos la captura en pc3 y abrimos el fichero **captura1.cap** con **wireshark**, desde el ordenador del laboratorio
+
+* ¿Cuantos paquetes se han capturado en total? (Ignora los que ponga protocolo ARP, si hubiese alguno)
+* Fíjate en la trama 1. ¿Cuántos protocolos se han detectado y a qué nivel pertenecen?
+* ¿Cuál es la dirección IP origen y la IP destino de este paquete?
+* Localiza en la trama el campo con la IP origen. ¿En qué protocolo está?
+* Localiza el primer paquete de respuesta de pc2 a pc1
+* A parte de las direcciones IP origen y destino, busca el campo del protocolo ICMP que permite diferenciar los mensajes de solicitud de los mensajes de respuesta. ¿Qué valor tiene para los mensajes de solicitud? ¿Y para los de respuesta?
 
 ## 3. Configuración de direcciones IP mediante ficheros de configuración
