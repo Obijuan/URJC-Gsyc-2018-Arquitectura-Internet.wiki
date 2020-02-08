@@ -200,18 +200,18 @@ Reconfiguring network interfaces...Don't seem to be have all the variables for e
 Failed to bring up eth0.
 done.
 ```
-2. Repetimos el proceso para el ordenador pc2, pero usando su dirección IP. Editamos le fichero /etc/network/interfaces y luego ejecutamos el programa /etc/init.d/networking restart
+2. Repetimos el proceso para el ordenador **pc2**, pero usando su dirección IP. Editamos le fichero /etc/network/interfaces y luego ejecutamos el programa /etc/init.d/networking restart
 
-* Haz un ping de pc2 a pc2 para comprobar que está todo bien configurado
-* Comprueba la conectividad entre pc1 y pc2. El ping debería funcionar en ambos sentidos
+* Haz un ping de **pc2 a pc2** para comprobar que está todo bien configurado
+* Comprueba la conectividad entre **pc1 y pc2**. El ping debería funcionar en ambos sentidos
 
-3. Repite el proceso para pc3, usando su dirección IP
+3. Repite el proceso para **pc3**, usando su dirección IP
 
-* Comprueba que hay conectividad con pc1 y pc2, mediante el comando ping
+* Comprueba que hay conectividad con **pc1 y pc2**, mediante el comando ping
 
 4. **¡Nuestra subred está configurada!**. Ahora **apagamos** las máquinas. Y las volvemos a **arrancar de nuevo**. Al cabo de unos segundos, tras el arranque, vemos que aparecen las **direcciones IP** que habíamos previamente configurado. Nuestros equipos ya **recuerdan** la configuración, y se configuran automáticamente al arrancar
 
-* Comprueba que hay conectividad entre las máquinas, usando el comando ping
+* Comprueba que hay **conectividad** entre las máquinas, usando el comando **ping**
 
 ## 4. Configurando un rúter
 
