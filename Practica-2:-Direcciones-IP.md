@@ -251,6 +251,8 @@ done.
 
 3. **Arranca** todas las máquinas, incluido el rúter (el rúter es un ordenador más cualquiera). Configura las **direcciones** IP de los ordenadores **pc4** y **pc5**, usando **ficheros de configuración**. Comprueba que hay comunicación entre pc4 y pc5
 
-* En el **escenario de netgui** deberías ver todas las IPs, salvo la del rúter que todavía no hemos configurado
+* En el **escenario de netgui** deberías ver todas las IPs, salvo la del rúter, ya que todavía no lo hemos configurado
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/red-02.png)
 
 
