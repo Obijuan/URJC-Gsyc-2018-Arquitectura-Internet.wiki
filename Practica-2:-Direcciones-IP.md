@@ -29,7 +29,9 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten un mismo **medio físico**. Es lo que conocemos como una **red de área local** o una **subred**. Internet se construye mediante la **interconexión** de muchas subredes a través de unos elementos llamados **rúters** (que son también ordenadores)
 
-Para conectar las subredes debemos **identificarlas**. Cada una tiene una **dirección IP de subred**
+Para conectar las subredes debemos **identificarlas**. Cada una tiene una **dirección de subred**, y todas las **máquina**s de esa subred tienen su propia **dirección IP**. Esta es la dirección que nos permite comunicarnos con cualquier otra máquina que se encuentre en cualqueir otra subred de internet
+
+Las **direcciones IP** de las máquinas se dividen en **dos partes**: la primera es la **dirección de la subred**, y la segunda es la **dirección de la máquina**. Para cada subred utilizamos un parámetro llamado **máscara de subred** que nos permite extraer a partir de la dirección IP de una máquina, cuál es la dirección de la subred 
 
 * Red de 3 ordenadores, sin configurar nada
 
