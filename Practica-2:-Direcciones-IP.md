@@ -92,5 +92,25 @@ ping 10.0.100.2
 
 ¿Qué sucede? ¿Por qué crees que pasa eso?
 
+4. Sitúate en la terminal de pc2. Ejecuta un ping a la propia dirección de pc2
+
+```
+pc2:~# ping 10.0.100.2
+```
+¿Qué sucede?
+
+Prueba también con un **ping a pc1**, desde el terminal de pc2
+
+```
+pc2:~# ping 10.0.100.2
+```
+
+¿Qué sucede?
+
+5. Los **errores** que han sucedido en los apartados anteriores son debidos que **no hemos configurado** la dirección IP de pc2, todavía. Antes de poder comunicar las máquinas es necesario que estén bien configuradas. Ve al **terminal de pc2** y configura su **dirección IP** y **máscara de red** con el comando ifconfig que ya conocemos:
+
+```
+pc2:~# ifconfig eth0 10.0.100.2 netmask 255.255.255.0
+```
 
 
