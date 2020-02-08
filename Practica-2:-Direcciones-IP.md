@@ -255,8 +255,8 @@ done.
 
 * Configura primero el **interfaz eth0** de **r1**, que está conectado a la subred 10.0.100.0. Hazlo como si se tratase de un ordenador cualquier, exactamente igual que has configurado los otros pcs
 
-* Comprueba que desde pc1 hay conectividad con el rúter, en ambos sentidos
-* Lo mismo desde pc2 y pc3. Tienen conectividad con el rúter. Compruébalo
+* Comprueba que desde **pc1** hay **conectividad con el rúter**, en ambos sentidos
+* Lo mismo desde **pc2** y **pc3**. Tienen **conectividad con el rúter**. Compruébalo
 
 5. Ahora configuramos la otra interfaz del rúter: **eth1**, que está conectada a la **subred 20.0.100.0**. Basta con que **añadaamos** la siguiente información en el fichero **/etc/network/interfaces**:
 
