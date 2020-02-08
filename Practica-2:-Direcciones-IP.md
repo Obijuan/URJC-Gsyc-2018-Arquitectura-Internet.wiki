@@ -219,4 +219,8 @@ done.
 
 ## 4. Configurando un rúter
 
+1. Crear el siguiente **escenario de red**, que es una ampliación del anterior
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/red-01.png)
+
+* 
