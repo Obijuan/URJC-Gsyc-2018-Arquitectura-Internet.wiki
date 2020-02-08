@@ -49,11 +49,16 @@ Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten 
 
 * Para configurar la dirección IP de la interfaz de una máquina necesitamos dos parámetros: La **dirección IP** completa y la **máscara de red**. La máscara de red nos sirve para obtener la dirección de la propia Subred. En la subred que hemos creado, la **máscara de red** será **255.255.255.0**
 
+2. **Arrancar** las tres máquinas, una a una. Empezamos configurando la **dirección IP** de la **pc1**
+
+* Desde la **terminal** de pc1, ejecuta el **comando ifconfig**. ¿Cuántas interfaces de red están activas?
+
 Para conectar las subredes debemos **identificarlas**. Cada una tiene una **dirección de subred**, y todas las **máquina**s de esa subred tienen su propia **dirección IP**. Esta es la dirección que nos permite comunicarnos con cualquier otra máquina que se encuentre en cualqueir otra subred de internet
 
 Las **direcciones IP** de las máquinas se dividen en **dos partes**: la primera es la **dirección de la subred**, y la segunda es la **dirección de la máquina**. Para cada subred utilizamos un parámetro llamado **máscara de subred** que nos permite extraer a partir de la dirección IP de una máquina, cuál es la dirección de la subred 
 
 * Red de 3 ordenadores, sin configurar nada
+
 
 
 ## 1. Configuración de direcciones IP: comando ifconfig
