@@ -126,6 +126,10 @@ pc2:~# ifconfig eth0 10.0.100.2 netmask 255.255.255.0
 * Comprueba lo mismo a la inversa: desde pc1 haz ping a pc3. ¿Hay conectividad?
 * Comprueba la conectividad de pc2 a pc3
 
+Desde la **interfaz gráfica de Netgui** podemos comprobar los ordenadores que están configurados, viendo sus **direcciones IP**:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/red-local-03.png)
+
 ## 2. Capturando y analizando tráfico
 
 Ya sabemos cómo **configurar** las **direcciones IP** de las interfaces de red de las máquina de una subred, y también sabemos **cómo generar tráfico** con el **comando ping** para comprobar la conectividad entre las máquinas
