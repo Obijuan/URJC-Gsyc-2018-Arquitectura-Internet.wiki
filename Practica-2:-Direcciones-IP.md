@@ -274,5 +274,5 @@ iface eth1 inet static
 * Ejecutamos el comando /etc/init.d/networking restart. Y comprobamos que hay conectividad entre r1 y pc4, así como entre r1 y pc5
 * En nuestro **escenario de Netgui** veremos las **dos direcciones** IP del rúter
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/red-local-03.png)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/red-03.png)
 
