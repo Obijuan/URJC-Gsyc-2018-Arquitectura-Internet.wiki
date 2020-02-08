@@ -225,7 +225,8 @@ done.
 
 * Tenemos la **subred** anterior, formada por los ordenadores pc1, pc2 y pc3. Hay una **subred nueva**, compuesta por los ordenadores **pc4** y **pc5**. Ambas subredes están **interconectadas** mediante el **rúter r1**
 * Nos fijamos que el rúter tiene **2 interfaces** de red: **eth0** y **eth1**. Con eth0 se conectar a la primera subred, y con eth1 a la segunda
-* El rúter tiene **2 direcciones IP**, una para cada una de sus interfaces. en esta tabla se ha resumido toda la información:
+
+2. El rúter tiene **2 direcciones IP**, una para cada una de sus interfaces. En estas tablas se ha resumido toda la información de cada una de las subredes
 
 #### Subred 10.0.100.0
 
@@ -247,4 +248,9 @@ done.
 |  pc4    | eth0            | 20.0.100.1   |
 |  pc4    | eth0            | 20.0.100.2   |
 |  r1     | eth1            | 20.0.100.100 |
+
+3. **Arranca** todas las máquinas, incluido el rúter (el rúter es un ordenador más cualquiera). Configura las **direcciones** IP de los ordenadores **pc4** y **pc5**, usando **ficheros de configuración**. Comprueba que hay comunicación entre pc4 y pc5
+
+* En el **escenario de netgui** deberías ver todas las IPs, salvo la del rúter que todavía no hemos configurado
+
 
