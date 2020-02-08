@@ -45,7 +45,9 @@ Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten 
 |  pc2    | eth0            | 10.0.100.2   |
 |  pc3    | eth0            | 10.0.100.3   |
 
+* Las direcciones IP se dividen en **dos partes**: la primera es la **dirección de la subred**. Cada subred tiene su propio identificador. La segunda es la dirección de la propia interfaz de red de la máquina en cuestión
 
+* Para configurar la dirección IP de la interfaz de una máquina necesitamos dos parámetros: La **dirección IP** completa y la **máscara de red**. La máscara de red nos sirve para obtener la dirección de la propia Subred. En la subred que hemos creado, la **máscara de red** será **255.255.255.0**
 
 Para conectar las subredes debemos **identificarlas**. Cada una tiene una **dirección de subred**, y todas las **máquina**s de esa subred tienen su propia **dirección IP**. Esta es la dirección que nos permite comunicarnos con cualquier otra máquina que se encuentre en cualqueir otra subred de internet
 
