@@ -170,6 +170,39 @@ Aprenderemos a **configurar** un escenario de red de manera que las **direccione
 * Partimos del escenario anterior. **Apaga** todas las máquinas, una a continuación de la otra, y vuelve a **encenderlas**
 * Haz un ping de pc1 a pc2. ¿Qué sucede?
 * Comprobamos que la configuración de las direcciones IP se ha **perdido**. Para establecer la configuración de forma **permanente** hay que modificar el archivo **/etc/network/interfaces** de cada máquina. Es ahí donde pondremos los datos de la **IP** y la **máscara de red**
-* 
+* Desde pc1 editamos el fichero /etc/network/interfaces con el programa mcedit:
+
+```
+ mcedit /etc/network/interfaces
+```
+Añadimos las siguientes líneas:
+
+```
+auto eth0
+iface eth0 inet static
+    address 10.0.100.1
+    netmask 255.255.255.0
+```
+Con ellas establecemos la **dirección IP**, la **máscara de red** y configuramos **eth0** para que arranque **automáticamente** al iniciarse el ordenador
+
+Ahora **guardamos** el fichero (F2) y salimos del mcedit (F10)
+
+* Ya lo tenemos configurado, pero todavía NO ha tenido efecto. Para que se active debemos bien iniciar la máquina o bien ejecutar este comando:
+
+```
+pc1:~# /etc/init.d/networking restart
+```
+
+Al cabo de unos segundos veremos cómo aparece la dirección IP en la **interfaz de Netgui**. Y podemos comprobar que nos podemos hacer un ping de pc1 a pc1: hay conectividad. Todo está bien configurado
+
+En caso de no hayamos escrito bien la configuración en el fichero /etc/network/interfaces, al ejecutar el comando networking nos aparecerá algún **mensaje de error** parecido a este:
+
+```
+pc1:~# /etc/init.d/networking restart
+Reconfiguring network interfaces...Don't seem to be have all the variables for eth0/inet.
+Failed to bring up eth0.
+done.
+```
+
 
 
