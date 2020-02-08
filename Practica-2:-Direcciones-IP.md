@@ -27,6 +27,10 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 ## Red local IP
 
+Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten un mismo **medio físico**. Es lo que conocemos como una **red de área local** o una **subred**. Internet se construye mediante la **interconexión** de muchas subredes a través de unos elementos llamados **rúters** (que son también ordenadores)
+
+Para conectar las subredes debemos **identificarlas**. Cada una tiene una **dirección IP de subred**
+
 * Red de 3 ordenadores, sin configurar nada
 
 
