@@ -55,7 +55,7 @@ Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten 
 ```
 ifconfig eth0 10.0.100.1 netmask 255.255.255.0
 ```
-* Ejecuta de nuevo el **comando ifconfig sin parámetros**. ¿Cuantas interfaces de red están activas?
+* Ejecuta de nuevo el **comando ifconfig sin parámetros**. ¿Cuantas interfaces de red están ahora activas?
 * Localiza en la salida del comando ifconfig la **interfaz eth0** y mira su **dirección física**, su **dirección IP** y su **máscara de red**
 * Siempre que necesites saber si una interfaz está o no configurada, y qué dirección IP y máscara de red se le han asignado, deberás usar *ifconfig*
 * Observa que en la **interfaz gráfica de netgui**, cuando una máquina está **correctamente configurada** podremos ver en azúl su **dirección IP**, y en verde su **interfaz de red**
