@@ -167,7 +167,7 @@ Aprenderemos a **configurar** un escenario de red de manera que las **direccione
 * Partimos del escenario anterior. **Apaga** todas las máquinas, una a continuación de la otra, y vuelve a **encenderlas**
 * Haz un ping de pc1 a pc2. ¿Qué sucede?
 * Comprobamos que la configuración de las direcciones IP se ha **perdido**. Para establecer la configuración de forma **permanente** hay que modificar el archivo **/etc/network/interfaces** de cada máquina. Es ahí donde pondremos los datos de la **IP** y la **máscara de red**
-* Desde pc1 editamos el fichero /etc/network/interfaces con el programa mcedit:
+* Desde **pc1** editamos el fichero /etc/network/interfaces con el programa mcedit:
 
 ```
  mcedit /etc/network/interfaces
