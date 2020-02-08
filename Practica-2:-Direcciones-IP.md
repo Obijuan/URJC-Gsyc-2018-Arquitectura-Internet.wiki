@@ -122,4 +122,4 @@ pc2:~# ifconfig eth0 10.0.100.2 netmask 255.255.255.0
 * Comprueba lo mismo a la inversa: desde pc1 haz ping a pc3. ¿Hay conectividad?
 * Comprueba la conectividad de pc2 a pc3
 
-
+## 2. Configuración de direcciones IP mediante ficheros de configuración
