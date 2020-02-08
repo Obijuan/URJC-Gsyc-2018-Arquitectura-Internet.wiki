@@ -281,3 +281,5 @@ iface eth1 inet static
 7. Desde el terminal **pc1**, haz un **ping** a **pc4**. ¿Qué ocurre? ¿Qué mensaje te sale?
 
 8. Esto lo resolveremos en las prácticas siguientes. La razón por la que pc1 no llega a pc4 es porque **pc1 no conoce la red 20.0.100.0**. Y no sabe a **quién** debe enviar el paquete para alcanzar el destino (No sabe que existe r1, que está conectado a ambas redes)
+
+9. Desde **r1**, ejecuta el comando **ifconfig** para ver todas sus interfaces activas
