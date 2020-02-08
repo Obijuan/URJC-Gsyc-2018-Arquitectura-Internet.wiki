@@ -47,7 +47,7 @@ Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten 
 
 * Para configurar la dirección IP de la interfaz de una máquina necesitamos dos parámetros: La **dirección IP** completa y la **máscara de red**. La máscara de red nos sirve para obtener la dirección de la propia Subred. En la subred que hemos creado, la **máscara de red** será **255.255.255.0**
 
-2. **Arrancar** las tres máquinas, una a una. Empezamos configurando la **dirección IP** de la **pc1**
+2. **Arrancar** las tres máquinas, una a una. Empezamos configurando la **dirección IP** de **pc1**
 
 * Desde la **terminal** de pc1, ejecuta el **comando ifconfig**. ¿Cuántas interfaces de red están activas?
 * Para configurar su **dirección IP**, debemos indicar la propia dirección IP de su interfaz eth0 y la **máscara de red**. Ejecutamos el comando ifconfig con estos parámetros:
