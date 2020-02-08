@@ -31,6 +31,12 @@ Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten 
 
 1. Arranca **Netgui** y construye esta **subred**, formada por los tres odenadores pc1, pc2 y pc3
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/red-local-01.png)
+
+* Cada máquina tiene una **interfaz de red** por donde se comunica con el resto de máquina. Esta interfaz tiene una **dirección física**, que ya conocemos, que le permite intercambiar información con las máquinas que comparten su mismo medio físico (las máquinas de su propia subred)
+
+* Además, cada interfaz de red tiene una **dirección IP**, que le permitirá comunicarse con cualquier máquina de toda la red, situadad en cualquiera de las subredes que la componente. Por supuesto, con las direcciones IP tambień se comunica con las máquinas de su propia subred
+
 Para conectar las subredes debemos **identificarlas**. Cada una tiene una **dirección de subred**, y todas las **máquina**s de esa subred tienen su propia **dirección IP**. Esta es la dirección que nos permite comunicarnos con cualquier otra máquina que se encuentre en cualqueir otra subred de internet
 
 Las **direcciones IP** de las máquinas se dividen en **dos partes**: la primera es la **dirección de la subred**, y la segunda es la **dirección de la máquina**. Para cada subred utilizamos un parámetro llamado **máscara de subred** que nos permite extraer a partir de la dirección IP de una máquina, cuál es la dirección de la subred 
