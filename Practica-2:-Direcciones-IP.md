@@ -63,6 +63,8 @@ ifconfig eth0 10.0.100.1 netmask 255.255.255.0
 * Siempre que necesites saber si una interfaz está o no configurada, y qué dirección IP y máscara de red se le han asignado, deberás usar *ifconfig*
 * Observa que en la **interfaz gráfica de netgui**, cuando una máquina está **correctamente configurada** podremos ver en azúl su **dirección IP**, y en verde su **interfaz de red**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/red-local-02.png)
+
 3. El **comando ping** lo usamos para comprobar si hay conectividad entres máquinas. También lo podemos usar con la propia máquina, para saber si está bien configurada. Desde el terminal de pc1 ejecutamos el siguiente comando:
 
 ```
