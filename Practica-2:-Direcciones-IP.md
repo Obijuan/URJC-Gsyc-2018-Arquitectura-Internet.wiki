@@ -23,10 +23,6 @@ El **nivel de red** se encarga de que máquinas que están en **subredes diferen
 
 * **Guión de la práctica en PDF**: [TODO]() (opcional) (es lo mismo de esta wiki)
 
-Ficheros que debes **descargar** para realizar la práctica:
-
-* Fich 1
-
 ## 1. Configuración de direcciones IP: comando ifconfig
 
 Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten un mismo **medio físico**. Es lo que conocemos como una **red de área local** o una **subred**. Internet se construye mediante la **interconexión** de muchas subredes a través de unos elementos llamados **rúters** (que son también ordenadores)
