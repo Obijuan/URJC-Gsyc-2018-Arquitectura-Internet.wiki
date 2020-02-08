@@ -112,5 +112,14 @@ pc2:~# ping 10.0.100.2
 ```
 pc2:~# ifconfig eth0 10.0.100.2 netmask 255.255.255.0
 ```
+* Haz un ping desde pc2 al propio pc2. ¿Qué sucede ahora?
+* Haz un ping desde pc2 a pc2. ¿Hay conectividad?
+* Ve al terminal de pc1, y haz un ping desde pc1 a pc2. Antes no había conectividad. ¿Qué ocurre ahora?
+
+6. Seguimos experimentando. ¿Qué debería ocurrir si desde pc2 hacemos un ping a pc3?. Ejecuta el comando para comprobarlo
+* Ve al terminal de pc3 y configura su dirección IP y su máscara de red
+* Ejecuta comandos pings hacia pc1 y pc2. ¿Hay conectividad?
+* Comprueba lo mismo a la inversa: desde pc1 haz ping a pc3. ¿Hay conectividad?
+* Comprueba la conectividad de pc2 a pc3
 
 
