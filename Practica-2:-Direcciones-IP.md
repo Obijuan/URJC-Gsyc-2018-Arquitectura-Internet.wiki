@@ -52,10 +52,10 @@ Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten 
 2. **Arrancar** las tres máquinas, una a una. Empezamos configurando la **dirección IP** de la **pc1**
 
 * Desde la **terminal** de pc1, ejecuta el **comando ifconfig**. ¿Cuántas interfaces de red están activas?
-* Para configurar su dirección IP, debemos indicar la propia dirección IP de su interfaz eth0 y la máscara de red. Ejecutamos el comando ifconfig con estos parámetros:
+* Para configurar su **dirección IP**, debemos indicar la propia dirección IP de su interfaz eth0 y la **máscara de red**. Ejecutamos el comando ifconfig con estos parámetros:
 
 ```
-ifconfig eth0 11.0.0.1 netmask 255.255.255.0
+ifconfig eth0 10.0.100.1 netmask 255.255.255.0
 ```
 * Ejecuta de nuevo el **comando ifconfig sin parámetros**. ¿Cuantas interfaces de red están activas?
 * Localiza en la salida del comando ifconfig la **interfaz eth0** y mira su **dirección física**, su **dirección IP** y su **máscara de red**
