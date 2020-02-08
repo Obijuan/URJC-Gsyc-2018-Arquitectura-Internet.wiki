@@ -245,8 +245,8 @@ done.
 
 | Máquina | Interfaz de red | Dirección IP |
 |---------|-----------------|--------------|
-|  pc4    | eth0            | 20.0.100.1   |
-|  pc4    | eth0            | 20.0.100.2   |
+|  pc4    | eth0            | 20.0.100.4   |
+|  pc4    | eth0            | 20.0.100.5   |
 |  r1     | eth1            | 20.0.100.100 |
 
 3. **Arranca** todas las máquinas, incluido el rúter (el rúter es un ordenador más cualquiera). Configura las **direcciones** IP de los ordenadores **pc4** y **pc5**, usando **ficheros de configuración**. Comprueba que hay comunicación entre pc4 y pc5
