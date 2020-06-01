@@ -32,4 +32,9 @@ Universidad Rey Juan Carlos de Madrid
 
 * [Práctica 2: Direcciones IP](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Practica-2:-Direcciones-IP)  
 
- 
+## Curso 2019-2020: Ejercicios de evaluación
+
+### Bloque II
+
+### Bloque III 
+
