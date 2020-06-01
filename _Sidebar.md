@@ -13,6 +13,6 @@
 
 ## Ejercicios de evaluación
 
-* Bloque II
+* Bloque II: protocolos, Ethernet, IP y Enrutamiento  
 * Bloque III
 
