@@ -1,6 +1,6 @@
 # Introducción
 
-* Ejercicios de evaluación y sus soluciones correspondientes al **bloque II de prácticas**: Protocolos, Ethernet, Direcciones IP y enrutamiento
+* Ejercicios de evaluación y sus **soluciones** correspondientes al **bloque II de prácticas**: Protocolos, Ethernet, Direcciones IP y enrutamiento
 
 ## Enunciado en PDF
 
