@@ -161,7 +161,7 @@ todos los paquetes que han circulado por la subred
 
 1. Arranca **Netgui** y crea un **escenario** como el que se muestra en esta imagen, usando la nomenclatura  definida en la parte anterior: añade a **cada PC** un **sufijo con tus iniciales**, y lo mismo para los **rúters**.  En el caso de nuestro estudiante Antonio González Márquez, el escenario quedaría así:
 
-![https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/ruter-01.png](ruter-01.png)  
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/ruter-01.png)  
 
 **IMPORTANTE**: Respeta la numeración tanto en los PCs como en los Rúters (en indiferenet en los hubs)
 
