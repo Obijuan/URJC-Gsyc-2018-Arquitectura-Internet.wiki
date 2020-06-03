@@ -12,7 +12,8 @@
 **Abre** el fichero de captura [captura1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/captura1.cap) con [wireshark](https://www.wireshark.org/) y **responde** a las siguientes preguntas:
 
 1. ¿Cuantas tramas se han capturado en total?  
-54
+
+**Sol**: 54
 
 2. Accede a la trama capturada a los **184.088902** segundos. Indica qué **protocolos**
 se usan y a **qué nivel** de la **arquitectura TCP/IP** corresponden
