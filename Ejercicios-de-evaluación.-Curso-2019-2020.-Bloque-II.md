@@ -6,14 +6,15 @@
 
 * [Bloque-II-Practica.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/Bloque-II-Practica.pdf)
 
+## Soluciones
 
-## Parte I: Protocolos y Ethernet
+### Parte I: Protocolos y Ethernet
 
 **Abre** el fichero de captura [captura1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/captura1.cap) con [wireshark](https://www.wireshark.org/) y **responde** a las siguientes preguntas:
 
 1. ¿Cuantas tramas se han capturado en total?  
 
-**Sol**: 54
+  * **Sol**: 54
 
 2. Accede a la trama capturada a los **184.088902** segundos. Indica qué **protocolos**
 se usan y a **qué nivel** de la **arquitectura TCP/IP** corresponden
@@ -67,7 +68,7 @@ de último nivel?
 hola\n  
 
 
-## Parte II: Direcciones IP
+### Parte II: Direcciones IP
 
 1. Arranca **Netgui** y construye esta **subred** formada por 3 PC. **IMPORTANTE**:  
 El **nombre de los PCs** debe debe terminar con un **guión** seguido de **tus iniciales**.  
@@ -137,7 +138,7 @@ tcpdump -i eth0 -s 0 -w /hosthome/captura1-agm.cap
 7. Abre con **wireshark** la captura que has realizado y saca un **pantallazo** donde se vean claramente  
 todos los paquetes que han circulado por la subred
 
-## Parte III: Enrutamiento
+### Parte III: Enrutamiento
 
 1. Arranca **Netgui** y crea un **escenario** como el que se muestra en esta imagen, usando la nomenclatura  definida en la parte anterior: añade a **cada PC** un **sufijo con tus iniciales**, y lo mismo para los **rúters**.  En el caso de nuestro estudiante Antonio González Márquez, el escenario quedaría así:
 
