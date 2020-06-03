@@ -73,12 +73,14 @@ de último nivel?
 
 ### Parte II: Direcciones IP
 
-1. Arranca **Netgui** y construye esta **subred** formada por 3 PC. **IMPORTANTE**:  
+1. Arranca **Netgui** y construye esta **subred** formada por 3 PC. 
+
+**IMPORTANTE**:  
 El **nombre de los PCs** debe debe terminar con un **guión** seguido de **tus iniciales**.  
 Así, un estudiante que se llame *Antonio González Márquez* deberá añadir el sufijo *-agm*  
 a los nombres de los PCs:
 
-![](ip-01.png)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/ip-01.png)
 
 Toma un pantallazo del escenario y adjúntalo como respuesta a esta pregunta
 
