@@ -248,6 +248,20 @@ de configuración hay que usar?
   tanto de los PCs como de los rúters. Escribe para cada máquina el **contenido  
   del fichero de configuración** (el indicado en la pregunta 5)
 
+* **NOTA**: Aquí se muestra una posible solución, pero se puede implementar de múltiples formas
+* **Sol**: (Para el caso del estudiante ficticio Antonio González Márquez, con DNI 12345678W)
+
+```
+#-- pc1-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.2.1
+    netmask 255.255.255.0
+    up route add -net 12.34.1.0 netmask 255.255.255.0 gw 12.34.2.11
+    up route add -net 12.34.5.0 netmask 255.255.255.0 gw 12.34.2.11
+    gateway 12.34.2.13
+```
+
 8. Una vez configuradas sólo las direcciones IP (todavía no están las tablas
   de enrutamiento), contesta a las siguientes preguntas:  
   * 8.1: ¿Existe conectividad entre pc1 y pc2?  
