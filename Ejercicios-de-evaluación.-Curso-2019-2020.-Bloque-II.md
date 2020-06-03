@@ -168,11 +168,11 @@ todos los paquetes que han circulado por la subred
 Obtén un **pantallazo** de tu escenario
 
 2. ¿Cuantas subredes hay en este escenario?  
-6
+
+  * **Sol**: 6
 
 3. Crea una **tabla** las **direcciones IP de las subredes** y sus **máscaras**. Define las que tu quieras, PERO  
-deben cumplir con la misma **restricción** que en la parte II: debes usar los **4 primeros dígitos** de tu **DNI**
-para los 2 primeros bytes de las IP. Así, para el caso del estudiante Antonio González Márquez, todas
+deben cumplir con la misma **restricción** que en la parte II: debes usar los **4 primeros dígitos** de tu **DNI** para los 2 primeros bytes de las IP. Así, para el caso del estudiante Antonio González Márquez, todas
 las IP comienzan por 12.34.x.x
 
 | Dirección de subred | Máscara de subred |
@@ -180,6 +180,7 @@ las IP comienzan por 12.34.x.x
 |    ...              |  ...              |
 |    ....             |  .....            |  
 
+* **Sol**: (Para el caso del estudiante ficticio Antonio González Márquez, con DNI 12345678W)
 
 | Dirección de subred | Máscara de subred |
 |---------------------|-------------------|
@@ -213,6 +214,7 @@ en la siguiente tabla:
 | r4-xxx         |     | eth1     |
 | r4-xxx         |     | eth2     |
 
+* **Sol**: (Para el caso del estudiante ficticio Antonio González Márquez, con DNI 12345678W)
 
 | Nombre máquina | IP  | Interfaz |
 |----------------|-----|----------|
@@ -236,18 +238,22 @@ en la siguiente tabla:
 5. Para configurar las direcciones IP de forma persistente, ¿Qué fichero  
 de configuración hay que usar?  
 
+  * **Sol**: /etc/networking/interfaces
+
 6. ¿Qué comando hay que utilizar para hacer que los cambios sean efectivos?
+
+  * **Sol**:  /etc/init.d/networking restart
 
 7. **Configura** de forma **persistente** las IPs de **TODAS** las máquinas,  
   tanto de los PCs como de los rúters. Escribe para cada máquina el **contenido  
   del fichero de configuración** (el indicado en la pregunta 5)
 
 8. Una vez configuradas sólo las direcciones IP (todavía no están las tablas
-  de enrutamiento), contesta a las siguientes preguntas:
-  * 8.1: ¿Existe conectividad entre pc1 y pc2?
-  si
+  de enrutamiento), contesta a las siguientes preguntas:  
+  * 8.1: ¿Existe conectividad entre pc1 y pc2?  
+    * si
   * 8.2: ¿Existe conectividad entre pc1 y pc6?
-  no
+    * no
 
 9. **Configura** de forma **persistente** la **tabla de enrutamiento** de **pc1** para que se  
 pueda conectar con **pc3** y que los paquetes destinados a máquinas de otras subredes  
