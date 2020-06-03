@@ -19,10 +19,11 @@
 2. Accede a la trama capturada a los **184.088902** segundos. Indica qué **protocolos**
 se usan y a **qué nivel** de la **arquitectura TCP/IP** corresponden
 
-* HTTP: Nivel de aplicación  
-* TCP: Nivel de transporte  
-* IP: Nivel de Internet  
-*  Ethernet: Nivel físico  
+* **Sol**:
+  * **HTTP**: Nivel de aplicación  
+  * **TCP**: Nivel de transporte  
+  * **IP**: Nivel de Internet  
+  * **Ethernet**: Nivel físico  
 
 3. Seguimos con la misma trama anterior, capturada a los **184.088902** segundos y
 responde a las siguientes preguntas:   
