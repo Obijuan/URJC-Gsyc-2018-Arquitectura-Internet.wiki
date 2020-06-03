@@ -142,15 +142,17 @@ estudiante Antonio González Márquez, la información de configuración del PC1
   * **Sol**: ping  
 
 * Crea un **pantallazo** de la terminal mostrando que efectivamente hay conectividad
-  * **Sol**: Hay que situarse en cualquier de las dos máquinas (PC1 ó PC2), ejecutar ping y tomar un pantallazo
+  * **Sol**: Hay que situarse en cualquier de las dos máquinas (PC1 ó PC2), ejecutar ping pasando como argumento la dirección ip destino y tomar un pantallazo
 
 5. Sitúate en **PC3** e inicia la **captura el tráfico** que hay en la red. El resultado se almacenará en un
 fichero llamado **captura1-xxx.cap** donde xxx es el sufijo que has usado anteriormente con tus  
 iniciales. Escribe el **comando completo** que has usado para realizar la captura:
 
-  **Sol**: tcpdump -i eth0 -s 0 -w /hosthome/captura1-agm.cap
+  * **Sol**: tcpdump -i eth0 -s 0 -w /hosthome/captura1-agm.cap
 
 6. Desde PC1 usa el comando ping contra PC2, para que le envíe 3 mensajes, y termina la captura del tráfico. Muestra un pantallazo del terminal de PC1 con los resultados del comando ping
+
+  * **Sol**: Para enviar sólo 3 mensajes de ping usamos el comando ping con el argumento -c 3. Hay que situarse sobre PC1, ejecutar el comando *ping ip-pc2 -c 3* y tomar el pantallazo
 
 7. Abre con **wireshark** la captura que has realizado y saca un **pantallazo** donde se vean claramente  
 todos los paquetes que han circulado por la subred
@@ -159,7 +161,7 @@ todos los paquetes que han circulado por la subred
 
 1. Arranca **Netgui** y crea un **escenario** como el que se muestra en esta imagen, usando la nomenclatura  definida en la parte anterior: añade a **cada PC** un **sufijo con tus iniciales**, y lo mismo para los **rúters**.  En el caso de nuestro estudiante Antonio González Márquez, el escenario quedaría así:
 
-![](ruter-01.png)
+![https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/ruter-01.png](ruter-01.png)  
 
 **IMPORTANTE**: Respeta la numeración tanto en los PCs como en los Rúters (en indiferenet en los hubs)
 
