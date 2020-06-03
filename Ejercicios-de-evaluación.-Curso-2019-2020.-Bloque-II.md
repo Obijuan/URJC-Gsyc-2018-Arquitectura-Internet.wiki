@@ -46,7 +46,7 @@ responde a las siguientes preguntas:
 
 4. Usando la misma trama anterior, responde las siguientes preguntas:  
 
-  *  4.1: ¿Cuál es la dirección física de la máquina que recibe la trama?  
+  * 4.1: ¿Cuál es la dirección física de la máquina que recibe la trama?  
     * **Sol**: c2:84:5a:5a:13:55   
   * 4.2: ¿Cuá es la dirección física de la máquina que envía la trama?  
     * **Sol**: 3e:ec:48:f5:60:02   
