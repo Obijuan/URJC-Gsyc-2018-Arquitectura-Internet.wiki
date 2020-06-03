@@ -130,7 +130,7 @@ aparezca en el terminal la **informaión de la configuracińo** de cada PC. Adju
 **un pantallazo** de **cada terminal**, con esa información. Para el ejemplo de nuestro  
 estudiante Antonio González Márquez, la información de configuración del PC1 sería así:  
 
-![](ip-02.png)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/ip-02.png)
 
 (Se ha eliminado la información importante)
 
