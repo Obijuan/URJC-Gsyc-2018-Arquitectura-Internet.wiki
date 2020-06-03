@@ -134,15 +134,21 @@ estudiante Antonio González Márquez, la información de configuración del PC1
 
 (Se ha eliminado la información importante)
 
-4. Comprueba efectivamente que hay conectividad entre la máquina PC1 y PC2
+* **Sol**: Para obtener la información pedida hay que ejecutar el comando **ifconfig** en cada uno de los terminales de las máquinas
+
+4. Comprueba efectivamente que hay conectividad entre la máquina PC1 y PC2  
+
 * ¿Qué comando usas para ello?  
-ping
+  * **Sol**: ping  
+
 * Crea un **pantallazo** de la terminal mostrando que efectivamente hay conectividad
+  * **Sol**: Hay que situarse en cualquier de las dos máquinas (PC1 ó PC2), ejecutar ping y tomar un pantallazo
 
 5. Sitúate en **PC3** e inicia la **captura el tráfico** que hay en la red. El resultado se almacenará en un
 fichero llamado **captura1-xxx.cap** donde xxx es el sufijo que has usado anteriormente con tus  
-iniciales. Escribe el **comando completo** que has usado para realizar la captura:  
-tcpdump -i eth0 -s 0 -w /hosthome/captura1-agm.cap
+iniciales. Escribe el **comando completo** que has usado para realizar la captura:
+
+  **Sol**: tcpdump -i eth0 -s 0 -w /hosthome/captura1-agm.cap
 
 6. Desde PC1 usa el comando ping contra PC2, para que le envíe 3 mensajes, y termina la captura del tráfico. Muestra un pantallazo del terminal de PC1 con los resultados del comando ping
 
