@@ -27,8 +27,8 @@ se usan y a **qué nivel** de la **arquitectura TCP/IP** corresponden
 
 3. Seguimos con la misma trama anterior, capturada a los **184.088902** segundos y
 responde a las siguientes preguntas:   
-* 3.1: ¿Cuantos bytes se envía por el cable físico? (Sin contar el preámbulo y el CRC)  
-  171  
+  * 3.1: ¿Cuantos bytes se envía por el cable físico? (Sin contar el preámbulo y el CRC)  
+    * **Sol**: 171  
 * 3.2. ¿Y contando el CRC?  
 171 + 4  
 * 3.3. ¿Cuantos bytes tiene la cabecera del protocolo Ethernet?  
