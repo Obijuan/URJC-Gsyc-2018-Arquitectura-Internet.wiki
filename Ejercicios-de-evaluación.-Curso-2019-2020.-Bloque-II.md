@@ -47,12 +47,11 @@ responde a las siguientes preguntas:
 4. Usando la misma trama anterior, responde las siguientes preguntas:  
 
   *  4.1: ¿Cuál es la dirección física de la máquina que recibe la trama?  
-c2:84:5a:5a:13:55   
+    * **Sol**: c2:84:5a:5a:13:55   
   * 4.2: ¿Cuá es la dirección física de la máquina que envía la trama?  
-3e:ec:48:f5:60:02   
-
-* 4.3: ¿Cuál es el valor del campo *Type* de esta trama ethernet?  
-0x8000  
+    * **Sol**: 3e:ec:48:f5:60:02   
+  * 4.3: ¿Cuál es el valor del campo *Type* de esta trama ethernet?  
+    * **Sol**: 0x8000  
 
 5. Analiza todas las tramas y escribe todos los protocolos diferentes que veas que se  
 están usando, y clasifícalos segun  niveles según la **arquitectura TCP/IP**  
