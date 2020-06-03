@@ -248,7 +248,6 @@ de configuración hay que usar?
   tanto de los PCs como de los rúters. Escribe para cada máquina el **contenido  
   del fichero de configuración** (el indicado en la pregunta 5)
 
-* **NOTA**: Aquí se muestra una posible solución, pero se puede implementar de múltiples formas
 * **Sol**: (Para el caso del estudiante ficticio Antonio González Márquez, con DNI 12345678W)
 
 ```
@@ -257,10 +256,110 @@ auto eth0
 iface eth0 inet static
     address 12.34.2.1
     netmask 255.255.255.0
-    up route add -net 12.34.1.0 netmask 255.255.255.0 gw 12.34.2.11
-    up route add -net 12.34.5.0 netmask 255.255.255.0 gw 12.34.2.11
-    gateway 12.34.2.13
 ```
+
+```
+#--pc2-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.2.2
+    netmask 255.255.255.0
+```
+
+```
+#-- pc3-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.1.3
+    netmask 255.255.255.0
+```
+
+```
+#-- pc4-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.4.4
+    netmask 255.255.255.0
+```
+
+```
+#-- pc5-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.6.5
+    netmask 255.255.255.0
+```
+
+```
+#-- pc6-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.5.6
+    netmask 255.255.255.0
+```
+
+```
+#-- r1-agm
+auto eth0 
+iface eth0 inet static
+  address 12.34.1.11
+  netmask 255.255.255.0
+
+auto eth1
+iface eth1 inet static
+  address 12.34.2.11  
+  netmask 255.255.255.0
+```
+
+```
+#-- r2-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.1.12
+    netmask 255.255.255.0
+
+auto eth1
+iface eth1 inet static
+    address 12.34.3.12
+    netmask 255.255.255.0
+
+auto eth2
+iface eth2 inet static
+    address 12.34.4.12
+    netmask 255.255.255.0
+```
+
+```
+#-- r3-agm
+auto eth0
+iface eth0 inet static
+  address 12.34.2.13
+  netmask 255.255.255.0
+
+auto eth1
+iface eth1 inet static
+    address 12.34.3.13
+    netmask 255.255.255.0
+```
+
+```
+#-- r4-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.3.14
+    netmask 255.255.255.0
+
+auto eth1
+iface eth1 inet static
+    address 12.34.6.14
+    netmask 255.255.255.0
+
+auto eth2
+iface eth2 inet static
+    address 12.34.5.14
+    netmask 255.255.255.0
+```
+
 
 8. Una vez configuradas sólo las direcciones IP (todavía no están las tablas
   de enrutamiento), contesta a las siguientes preguntas:  
@@ -273,30 +372,156 @@ iface eth0 inet static
 pueda conectar con **pc3** y que los paquetes destinados a máquinas de otras subredes  
 vayan a través del **ruter r3**. Escribe el fichero de configuración
 
+* **Sol**:
+
+```
+#-- pc1-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.2.1
+    netmask 255.255.255.0
+    up route add -net 12.34.1.0 netmask 255.255.255.0 gw 12.34.2.11
+    gateway 12.34.2.13
+```
+
 10. **Configura** de forma **persistente** la tabla de enrutamiento de **pc3** para que exista  
 conectividad con pc1. Escribe el fichero de configuración
+
+* **Sol**: 
+
+```
+#-- pc3-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.1.3
+    netmask 255.255.255.0
+    gateway 12.34.1.11
+```
+
 
 11. **Configura** las tablas de encaminamiento necesarias para que haya conectividad entre  
 pc1 y pc6. Los paquetes de pc1 a pc6 deben seguir la ruta pc1 -> r1 -> r2 -> r4 -> p6  Y los
 paquetes de pc6 a pc1 deben seguir esta otra: pc6 -> r4 -> r3 -> pc1. Escribe los ficheros de  
 configuración de las máquinas que hayas modificado para lograrlo
 
+* **Sol**:
+
+```
+#-- pc1-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.2.1
+    netmask 255.255.255.0
+    up route add -net 12.34.1.0 netmask 255.255.255.0 gw 12.34.2.11
+    up route add -net 12.34.5.0 netmask 255.255.255.0 gw 12.34.2.11
+    gateway 12.34.2.13
+```
+```
+#-- r1-agm
+auto eth0 
+iface eth0 inet static
+  address 12.34.1.11
+  netmask 255.255.255.0
+  gateway 12.34.1.12
+
+auto eth1
+iface eth1 inet static
+  address 12.34.2.11  
+  netmask 255.255.255.0
+```
+```
+#-- r2-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.1.12
+    netmask 255.255.255.0
+
+auto eth1
+iface eth1 inet static
+    address 12.34.3.12
+    netmask 255.255.255.0
+    gateway 12.34.3.14
+
+auto eth2
+iface eth2 inet static
+    address 12.34.4.12
+    netmask 255.255.255.0
+```
+
+```
+#-- r4-agm
+auto eth0
+iface eth0 inet static
+    address 12.34.3.14
+    netmask 255.255.255.0
+    gateway 12.34.3.13
+
+auto eth1
+iface eth1 inet static
+    address 12.34.6.14
+    netmask 255.255.255.0
+
+auto eth2
+iface eth2 inet static
+    address 12.34.5.14
+    netmask 255.255.255.0
+```
+
 12. Ejecuta el comando traceroute en pc1 con destino pc6. Toma un pantallazo del resultado
+
+* **Sol**: 
+
+```
+pc1-agm:~# traceroute 12.34.5.6
+traceroute to 12.34.5.6 (12.34.5.6), 64 hops max, 40 byte packets
+ 1  12.34.2.11 (12.34.2.11)  10 ms  0 ms  0 ms
+ 2  12.34.3.12 (12.34.3.12)  23 ms  0 ms  0 ms
+ 3  12.34.3.14 (12.34.3.14)  0 ms  0 ms  0 ms
+ 4  12.34.5.6 (12.34.5.6)  9 ms  0 ms  0 ms
+pc1-agm:~#
+```
 
 13. Ejecuta el comando traceroute en pc6 con destino pc1. Toma un pantallazo del resultado
 
+* **Sol**:
+
+```
+pc6-agm:~# traceroute 12.34.2.1
+traceroute to 12.34.2.1 (12.34.2.1), 64 hops max, 40 byte packets
+ 1  12.34.5.14 (12.34.5.14)  7 ms  0 ms  0 ms
+ 2  * * *
+ 3  12.34.2.1 (12.34.2.1)  41 ms  1 ms  0 ms
+pc6-agm:~#
+```
+
 14. Al ejecutar el traceroute anterior, ¿Se obtienen las IPs de los dos ruters intermdios?  
-  En caso de que no sea así, ¿Qué modificación debes realizar para que sí aparezcan?
+  En caso de que no sea así, ¿Qué modificación debes realizar para que sí aparezcan?  
+
+  * **Sol**: No se obtiene la ip de r3, ya que no está configurada su tabla de enrutamiento para comunicarse con pc6. Se debe configurar así:
+
+```
+#-- r3-agm
+auto eth0
+iface eth0 inet static
+  address 12.34.2.13
+  netmask 255.255.255.0
+
+auto eth1
+iface eth1 inet static
+    address 12.34.3.13
+    netmask 255.255.255.0
+    gateway 12.34.3.14
+```
 
 15. Lanza una captura de tráfico desde r2(eth1) en el fichero **captura2-xxx.cap** donde xxx es el  
 sufijo con tus iniciales. Ejecuta el comando traceroute desde pc1 a pc6. Abre la captura con  
 **wireshark** y responde a las siguientes preguntas:
 
   * 15.1: ¿Cuantos paquetes se han capturado?  
-  9
-  * 15.2: Indica cuál es el TTL de cada uno de ellos
-  Tres con TTL=1, tres con TTL=2 y tres con TTL=3
+    * **Sol**: 9  
 
+  * 15.2: Indica cuál es el TTL de cada uno de ellos  
+    * **Sol**:  Tres con TTL=1, tres con TTL=2 y tres con TTL=3
 
 ## Recursos
 
