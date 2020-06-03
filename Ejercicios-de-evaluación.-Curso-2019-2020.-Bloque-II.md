@@ -65,9 +65,10 @@ están usando, y clasifícalos segun  niveles según la **arquitectura TCP/IP**
 6. Analiza la trama número 32.
 
 * 6.1: ¿Cuántos dato útiles (bytes) se transportan en el protocolo  
-de último nivel?
+de último nivel?  
+  * **Sol**: 5
 * 6.2: ¿Qué mensaje se está enviando?  
-hola\n  
+  * **Sol**: hola\n  
 
 
 ### Parte II: Direcciones IP
