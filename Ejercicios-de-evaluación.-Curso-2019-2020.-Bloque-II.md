@@ -85,7 +85,9 @@ a los nombres de los PCs:
 Toma un pantallazo del escenario y adjúntalo como respuesta a esta pregunta
 
 2. **Configura** las direcciones IP de las **tres máquinas** para que pertecezcan a la  
-misma subred. **IMPORTANTE**: El primer byte de todas las IP debe estar formado  
+misma subred  
+
+**IMPORTANTE**: El primer byte de todas las IP debe estar formado  
 por los **dos primeros dígitos de tu DNI**, y el segundo byte por los dos siguientes.  El resto  
 de bytes y la máscara de subred puede ser las que tú elijas, pero compatibles con que los
 ordenadores pertenezcan a la misma subred. Por ejemplo, si el DNI de Antonio González Márquez es  
@@ -98,6 +100,8 @@ Rellena esta tabla con la información, y configura los pcs para que tengan esas
 |  pc1-xxx   |                |
 |  pc2-xxx   |                |
 |  pc3-xxx   |                |
+
+* **Sol**: (Para el caso del estudiante ficticio Antonio González Márquez, con DNI 12345678W)
 
 | Nombre PC  |  Dirección IP  |
 |------------|----------------|
