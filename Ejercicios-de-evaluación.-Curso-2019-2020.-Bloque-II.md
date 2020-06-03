@@ -4,7 +4,8 @@
 
 ## Enunciado en PDF
 
-* TODO
+* [Bloque-II-Practica.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/Bloque-II-Practica.pdf)
+
 
 ## Parte I: Protocolos y Ethernet
 
