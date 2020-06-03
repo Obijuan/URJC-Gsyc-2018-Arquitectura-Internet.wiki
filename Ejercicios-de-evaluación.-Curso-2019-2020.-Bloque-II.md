@@ -117,11 +117,13 @@ Rellena esta tabla con la información, y configura los pcs para que tengan esas
 |  pc2-xxx   |          |
 |  pc3-xxx   |          |
 
+* **Sol**: (Para el caso del estudiante ficticio Antonio González Márquez, con DNI 12345678W)
+
 |  PC        |  Comando |
 |------------|----------|
-|  pc1-xxx   | ifconfig eth0 12.34.0.1 netmask 255.255.255.0         |
-|  pc2-xxx   | ifconfig eth0 12.34.0.2 netmask 255.255.255.0         |
-|  pc3-xxx   | ifconfig eth0 12.34.0.3 netmask 255.255.255.0        |
+|  pc1-agm   | ifconfig eth0 12.34.0.1 netmask 255.255.255.0        |
+|  pc2-agm   | ifconfig eth0 12.34.0.2 netmask 255.255.255.0        |
+|  pc3-agm   | ifconfig eth0 12.34.0.3 netmask 255.255.255.0        |
 
 3. Comprobación de las direcciones IP: Deberás usar el comando necesario para que  
 aparezca en el terminal la **informaión de la configuracińo** de cada PC. Adjunta  
