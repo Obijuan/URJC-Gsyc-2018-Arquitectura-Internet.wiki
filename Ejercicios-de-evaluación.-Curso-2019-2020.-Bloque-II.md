@@ -29,19 +29,20 @@ se usan y a **qué nivel** de la **arquitectura TCP/IP** corresponden
 responde a las siguientes preguntas:   
   * 3.1: ¿Cuantos bytes se envía por el cable físico? (Sin contar el preámbulo y el CRC)  
     * **Sol**: 171  
-* 3.2. ¿Y contando el CRC?  
-171 + 4  
+* 3.2. ¿Y contando el CRC?
+    * **Sol**: 171 + 4  
+
 * 3.3. ¿Cuantos bytes tiene la cabecera del protocolo Ethernet?  
-14  
+   * **Sol**: 14  
 
 * 3.4. ¿Cuántos bytes tiene la cabecera del protocolo IP? (si lo usa)  
-20  
+   * **Sol**: 20  
 
 * 3.5. ¿Cuántos bytes tiene la cabecera del protocolo TCP? (si lo usa)  
-32
+   * **Sol**: 32
 
 * 3.6. ¿Cuántos bytes tiene la parte del protocolo HTTP? (si lo usa)  
-105
+   * **Sol**: 105
 
 4. Usando la misma trama anterior, responde las siguientes preguntas:  
 
