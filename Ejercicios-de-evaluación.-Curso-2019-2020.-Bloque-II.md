@@ -56,10 +56,11 @@ responde a las siguientes preguntas:
 5. Analiza todas las tramas y escribe todos los protocolos diferentes que veas que se  
 están usando, y clasifícalos segun  niveles según la **arquitectura TCP/IP**  
 
-* Nivel físico: A nivel físico todas las tramas son Ethernet II  
-* Nivel de internet: ARP, ICMP, IP,   
-* Transporte: UDP, TCP  
-* Aplicación: HTTP  
+  * **Sol**:
+    * Nivel físico: A nivel físico todas las tramas son Ethernet II  
+    * Nivel de internet: ARP, ICMP, IP,   
+    * Transporte: UDP, TCP  
+    * Aplicación: HTTP  
 
 6. Analiza la trama número 32.
 
