@@ -513,15 +513,14 @@ iface eth1 inet static
     gateway 12.34.3.14
 ```
 
-15. Lanza una captura de tráfico desde r2(eth1) en el fichero **captura2-xxx.cap** donde xxx es el  
-sufijo con tus iniciales. Ejecuta el comando traceroute desde pc1 a pc6. Abre la captura con  
+15. Lanza una captura de tráfico desde r2(eth1) en el fichero **captura2-xxx.cap** donde xxx es el sufijo con tus iniciales. Ejecuta el comando traceroute desde pc1 a pc6. Abre la captura con  
 **wireshark** y responde a las siguientes preguntas:
 
   * 15.1: ¿Cuantos paquetes se han capturado?  
-    * **Sol**: 9  
+    * **Sol**: 18 (Sin contar los ARP)   
 
   * 15.2: Indica cuál es el TTL de cada uno de ellos  
-    * **Sol**:  Tres con TTL=1, tres con TTL=2 y tres con TTL=3
+    * **Sol**:  3 con TTL=2, 3 con TTL=1, y el resto con TTL >=63
 
 ## Recursos
 
