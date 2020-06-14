@@ -455,18 +455,46 @@ El motivo por el que NO lo recibe es porque se envía a un puerto destino donde 
 
 * Sol: 
 
-(TODO)
-
+```
+r5:~# tcpdump -i eth0 -s 0 -w /hosthome/tcp-agm.cap
+tcpdump: listening on eth0, link-type EN10MB (Ethernet), capture size 65535 bytes
+```
 
 22. Lanza nc en PC4 en modo escucha, desde un puerto que comience por el número 40 y termine con los dos primeros dígitos de tu DNI (igual que en el apartado de UDP). Desde pc2 lanza el comando nc en modo cliente un puerto origen que comience por 20 y termine con los primeros dígitos de tu DNI. Como puerto destino usa el mismo que has empleado en el comando usado en pc4. Una vez lanzamos ambos comandos, toma una captura de pantalla de los dos termines y adjúntalos como respuesta a esta pregunta. Todavía no hemos enviado el mensaje de texto
 
+```
+pc4:~# nc -l -p 4002
+
+```
+
+```
+pc2:~# nc -p 2002 40.40.40.204 4002
+```
+
 23. Desde pc2 escribe el mensaje "Hola, soy xxx", donde xxx son tus iniciales. Interrumpe el comando nc del ordenador pc2. Interrumpte la captura en r5, y adjunta pantallazos de los terminales de pc2 y pc4. ¿Se ha recibido en pc4 el mensaje enviado?
+
+* Sol: Si. En pc4 se ha recibido el mensaje y el nc ha terminado
+
+```
+pc4:~# nc -l -p 4002
+Hola, soy agm
+pc4:~#
+```
 
 24. Abre la captura con Wireshark. Saca un pantallazo de todas las tramas recibidas y adjúntalo como respuesta a esta pregunta
 
+* Sol: En total se han capturado 14 tramas
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-iii/udp2-agm.png)
+
 25. Indica de entre todas las tramas capturadas cuáles son de apertura de la conexión, y cuáles de cierre
 
+* Sol: Descartando las tramas ARP, hay un total de 8 paquetes TCP. Como TCP es un protocolo orientado a la conexión, antes de empezar el intercambio de datos la conexión se debe abrir, y cerrarse al finalizar. Las tres tamas de apertaruda de conexión son la 1,2 y 3. Las tres para cerrar la transmisión son 12, 13 y 14
+
 26. Explica cada una de las tramas, y qué es lo que ha sucedido
+
+* Sol: PC2 envía la trama 1 con destino PC4 para abrir la conexión. PC4 respondo con una trama de asentimiento ACK y PC2 responde nuevamente con un asentimiento de la recepción. La conexión está abierta. Ahora ya puede empezar el intercambio de datos. La trama 6 contiene el mensaje "Hola, Soy agm", que se envía de PC2 a PC4, y a continuación PC4 asiente los datos recibidos. Finalmente en la trama 12 PC2 envía un mensaje para cerrar la conexión. PC4 lo asiente y PC2 responde que lo ha recibido. La comunicación finaliza
+
 
 
 
