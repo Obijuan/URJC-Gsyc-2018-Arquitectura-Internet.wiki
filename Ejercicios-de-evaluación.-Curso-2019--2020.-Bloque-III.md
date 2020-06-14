@@ -240,4 +240,41 @@ traceroute to 40.40.40.204 (40.40.40.204), 64 hops max, 40 byte packets
 pc1:~#
 ```
 
+## Parte II: ARP
+
+7. Partimos del escenario que ya tenías configurado en el apartado 6. Asegúrate que hay conectividad entre PC2 y PC4 a través de r5. Cierra todas las máquinas y arranca sólo PC2, PC4 y r5. Completa la siguiente tabla:
+
+| Máquina  |  Direccion Ethernet | Dirección IP |
+|----------|---------------------|--------------|
+|   PC2    |                     |              |
+|   PC4    |                     |              |
+|   R5     |                     |              |
+
+* Sol: Nos situamos en cada una de las máquinas y usamos el comando ifconfig para obtener la información. NOTA: Las direcciones físicas (ethernet) en las máquinas virtuales se asignan aleatoriamente cada vez que arrancan las máquinas, por ello a cada uno os saldrán unas direcciones diferentes
+
+| Máquina  |  Direccion Ethernet | Dirección IP |
+|----------|---------------------|--------------|
+|   PC2    |  d2:94:92:a9:76:4a  | 20.20.20.202 |
+|   PC4    |  0e:52:61:de:85:bb  | 40.40.40.204 |
+|   R5     |  ea:b4:47:97:ea:76  | 30.30.30.215 |
+
+8. Partiendo de estado inicial, antes de haber ejecutado ningún comando ping, comprueba el estado de las cachés de arp. Saca una captura de la terminal de cada máquina (pc2, pc4 y r5) con el comando que has usado y el resultado
+
+* Sol: Para comprobar la caché usamos el comando arp. Nada más arrancar las máquinas, puesto que no ha habido ninguna comunicación entre las máquinas, todas las cachés arp estará vacías, y así al ejecutar el comando arp no obtendremos nada:
+
+```
+pc2:~# arp
+pc2:~#
+```
+
+```
+pc4:~# arp
+pc4:~#
+```
+
+```
+r5:~# arp
+r5:~#
+```
+
 (TODO)
