@@ -347,6 +347,10 @@ R5 tiene almacenada en su caché las direcciones físicas de PC2 y PC4
 
 12. Explica cada una de las tramas que aparecen en la captura tomada en r5, indicando el protocolo, quién la envía, quien la recibe y el propósito
 
+* Sol:  La primera trama se corresponde con el ping que envía pc2 a pc4. Protocolo ICMP. A continuación R5 necesita conocer la dirección física de PC2 para enviarle la trama, por ello envía un mensaje ARP a la red donde está PC2 preguntando por la dirección física correspondiente a la IP 20.20.20.202 (que es la de PC2). PC2 responde con un mensaje en el que le envía a R5 su dirección física. La última trama es la respuesta al ping original: que va desde PC4 a PC2
 
+## Parte III: UDP
+
+13. Partimos del mismo escenario anterior, en el que hay conectividad entre PC2 y PC4 a través de r5. Arranca sólo PC2, PC4 y r5. Queremos enviar el mensaje "Hola, soy xxx", donde xxx son tus iniciales (iguales que en los ejercicios previos) desde PC2 a PC4, mediante el protocolo UDP. Para ello usaremos el comando nc. Como primer paso arranca el comando tcpdump en r5 para que se realice una captura del tráfico que pasa por su interfaz eth0. Guárdalo en el fichero udp-xxx.cap, donde xxx son tus iniciales. Lanza tcpump y toma una captura del terminal y adjúntala como respuesta a esta pregunta
 
 (TODO)
