@@ -255,8 +255,11 @@ pc1:~#
 | Máquina  |  Direccion Ethernet | Dirección IP |
 |----------|---------------------|--------------|
 |   PC2    |  d2:94:92:a9:76:4a  | 20.20.20.202 |
-|   PC4    |  0e:52:61:de:85:bb  | 40.40.40.204 |
-|   R5     |  ea:b4:47:97:ea:76  | 30.30.30.215 |
+|   PC4    |  0e:52:61:de :85:bb | 40.40.40.204 |
+|  R5/eth0 |  6e:19:19:7e:31:29  | 40.40.40.215 |
+|  R5/eth1 |  52:1c:b9:32:6e:7e  | 10.10.10.215 |
+|  R5/eth2 |  5a:61:50:05:7a:3a  | 20.20.20.215 |
+|  R5/eth3 |  ea:b4:47:97:ea:76  | 30.30.30.215 |
 
 8. Partiendo de estado inicial, antes de haber ejecutado ningún comando ping, comprueba el estado de las cachés de arp. Saca una captura de la terminal de cada máquina (pc2, pc4 y r5) con el comando que has usado y el resultado
 
@@ -276,5 +279,66 @@ pc4:~#
 r5:~# arp
 r5:~#
 ```
+
+9. Arranca tcpdump para capturar el tráfico en pc4 y en r5 (en su interfaz eth2). Realiza un único ping desde pc2 a pc4. Guarda las capturas en los ficheros cap-pc4-xxx.cap y cap-r5-xxx.cap donde xxx son tus iniciales (iguales que las que usaste en los ejercicios del bloque II). Toma una caputara de pantalla del terminal en pc4 y r5 donde se vea el comando tcpdump lanzado
+
+* Sol: Realizamos la primera captura en pc4. Desde pc2 lanzamos un único ping (con el argumento -c 1) y finalizamos la captura en pc4:
+
+```
+pc4:~# tcpdump -i eth0 -s 0 -w /hosthome/cap-pc4-agm.cap
+tcpdump: listening on eth0, link-type EN10MB (Ethernet), capture size 65535 bytes
+4 packets captured
+4 packets received by filter
+0 packets dropped by kernel
+pc4:~#
+```
+
+Repetimos con la segunda captura, pero ahora desde r5 (eth2):
+
+```
+r5:~# tcpdump -i eth2 -s 0 -w /hosthome/cap-r5-agm.cap
+tcpdump: listening on eth2, link-type EN10MB (Ethernet), capture size 65535 bytes
+4 packets captured
+4 packets received by filter
+0 packets dropped by kernel
+r5:~#
+```
+
+10. Comprueba de nuevo el estado de las cachés de ARP y saca las capturas de la terminal de cada máquina (pc2, pc4 y r5). Compáralas con lo obtenido en 8 y explica qué ha ocurrido
+
+* Sol: Ahora consultamos las cachés ARP ejecutando nuevamente el comando arp en cada máquina. Al haberse realizado una comunicación entre pc2 y pc4, pc4 tiene almacenada la dirección física para conectarse a r5. R5 también conoce las direcciones físicas de Pc4 y Pc2, y lo pc4 conoce la dirección física de conexión a r5. Por tanto, las cachés ARP ahora no están vacías, como al principio:
+
+
+```
+pc2:~# arp
+Address                  HWtype  HWaddress           Flags Mask            Iface
+20.20.20.215             ether   5A:61:50:05:7A:3A   C                     eth0
+pc2:~#
+```
+
+PC2 tiene almacenada en su caché la dirección física de r5/eth2
+
+
+```
+pc4:~# arp
+Address                  HWtype  HWaddress           Flags Mask            Iface
+40.40.40.215             ether   6E:19:19:7E:31:29   C                     eth0
+pc4:~#
+```
+
+PC4 tiene almacenada en su caché la dirección física de r5/eth0
+
+```
+r5:~# arp
+Address                  HWtype  HWaddress           Flags Mask            Iface
+20.20.20.202             ether   D2:94:92:A9:76:4A   C                     eth2
+40.40.40.204             ether   0E:52:61:DE:85:BB   C                     eth0
+r5:~#
+```
+R5 tiene almacenada en su caché las direcciones físicas de PC2 y PC4
+
+11. Abre las dos capturas en wireshark, toma un pantallazo de cada una y adjúntalos como respuesta a este apartado
+
+12. Explica cada una de las tramas que aparecen en la captura tomada en r5, indicando el protocolo, quién la envía, quien la recibe y el propósito
 
 (TODO)
