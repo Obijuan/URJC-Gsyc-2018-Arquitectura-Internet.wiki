@@ -11,3 +11,10 @@
 
 ## Parte I: Enrutamiento IP
 
+Descomprime el escenario disponible en el fichero [escenario-test.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-iii/escenario-test.zip) y ábrelo con Netgui. Arranca todas las máquinas
+
+1. Obtén las tablas de enrutamiento de TODAS las máquinas que estén configuradas e indica el comando que hay que usar. Adjunta pantallazos de los resultados en el terminal en todas las máquinas
+
+* Sol: 
+
+
