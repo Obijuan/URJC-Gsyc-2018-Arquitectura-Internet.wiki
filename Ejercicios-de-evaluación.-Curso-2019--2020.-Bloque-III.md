@@ -439,9 +439,33 @@ tcpdump: listening on eth0, link-type EN10MB (Ethernet), capture size 65535 byte
 0 packets dropped by kernel
 r5:~#
 ```
+La nueva captura es la siguiente:
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-iii/udp2-agm.png)
  
+20. Explica cada una de las tramas, y qué es lo que ha sucedido. ¿PC4 ha recibido el mensaje?
+
+* Sol:  Igual que antes, las tramas ARP las ignoramos (pueden aparecer o no, dependiendo de lo que hayamos hecho antes de tomar la captura). Nos aparece una trama UDP con los datos que van de PC2 a PC4 y una trama ICMP de PC2 a PC4 indicando que el destino NO es alcanzable. Por tanto, PC4 NO ha recibido el mensaje
+
+El motivo por el que NO lo recibe es porque se envía a un puerto destino donde no hay ninguna aplicación escuchan (ya que nc está escuchando en el puerto 4002)
+
+## Parte IV: TCP
+
+21. Partimos del mismo escenario anterior. Queremos enviar el mismo mensaje desde pc2 a pc4: "Hola, soy xxx", donde xxx son tus iniciales. Pero ahora usaremos el protocolo TCP. Arranca el comando tcpdump en r5 para realizar una captura en su interfaz eth0. Guárdalo en elfichero tcp-xxx.cap, donde xxx son tus iniciales. Lanza tcpdump y toma una captura del terminal y adjúntala como resputa a esta pregunta
 
 
 (TODO)
+
+
+22. Lanza nc en PC4 en modo escucha, desde un puerto que comience por el número 40 y termine con los dos primeros dígitos de tu DNI (igual que en el apartado de UDP). Desde pc2 lanza el comando nc en modo cliente un puerto origen que comience por 20 y termine con los primeros dígitos de tu DNI. Como puerto destino usa el mismo que has empleado en el comando usado en pc4. Una vez lanzamos ambos comandos, toma una captura de pantalla de los dos termines y adjúntalos como respuesta a esta pregunta. Todavía no hemos enviado el mensaje de texto
+
+23. Desde pc2 escribe el mensaje "Hola, soy xxx", donde xxx son tus iniciales. Interrumpe el comando nc del ordenador pc2. Interrumpte la captura en r5, y adjunta pantallazos de los terminales de pc2 y pc4. ¿Se ha recibido en pc4 el mensaje enviado?
+
+24. Abre la captura con Wireshark. Saca un pantallazo de todas las tramas recibidas y adjúntalo como respuesta a esta pregunta
+
+25. Indica de entre todas las tramas capturadas cuáles son de apertura de la conexión, y cuáles de cierre
+
+26. Explica cada una de las tramas, y qué es lo que ha sucedido
+
+
 
