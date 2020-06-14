@@ -196,3 +196,13 @@ Comprobamos que la ruta es diferente: pc2 => r3 => r4 => r1 => pc1
 
 * Sol: Para que haya conectividad entre todos la única posibilidad es que sea a través de r5, por ello hay que configurar las 4 interfaces de r5 con direcciones IPs adecuadas, y luego hay que cambar las tablas de enrutamiento de pc1, pc2, pc3 y pc4 para que por defecto envíen los paquetes a través de r5
 
+El primer paso es recopilar todas las máscaras de red de las cuatro subredes. Eso lo hacemos mirando la configuración de las IP de cada PC, con el comando ifconfig. En esta tabla se muestran los resultados.
+
+| Máquina | IP           | Máscara de red  |
+|---------|--------------|-----------------|
+| PC1     | 10.10.10.1   | 255.255.255.0   |
+| PC2     | 20.20.20.202 | 255.255.255.128 |
+| PC3     | 30.30.30.3   | 255.255.255.0   |
+| PC4     | 40.40.40.204 | 255.255.255.128 |
+
+(TODO)
