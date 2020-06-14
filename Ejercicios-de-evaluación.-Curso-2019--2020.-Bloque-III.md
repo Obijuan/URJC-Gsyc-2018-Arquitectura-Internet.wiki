@@ -205,10 +205,15 @@ El primer paso es recopilar todas las máscaras de red de las cuatro subredes. E
 | PC3     | 30.30.30.3   | 255.255.255.0   |
 | PC4     | 40.40.40.204 | 255.255.255.128 |
 
-Ahora ya podemos seleccionar direcciones IP válidas para cada uno de los 4 interfaces de r5. Hay muchas posibilidades. En esta tabla se recoge una solución:
+Ahora ya podemos seleccionar direcciones IP válidas para cada uno de los 4 interfaces de r5. Hay muchas posibilidades. En esta tabla se recoge una posible solución:
 
 | Interfaz r5 | IP           |  Máscara        |
 |-------------|--------------|-----------------|
 | eth0        | 40.40.40.215 | 255.255.255.128 |
+| eth1        | 10.10.10.215 | 255.255.255.0   |
+| eth2        | 20.20.20.215 | 255.255.255.128 |
+| eth3        | 30.30.30.215 | 255.255.255.0   |
+
+
 
 (TODO)
