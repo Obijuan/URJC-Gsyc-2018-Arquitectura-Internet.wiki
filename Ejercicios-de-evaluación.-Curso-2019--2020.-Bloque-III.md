@@ -90,7 +90,8 @@ r4:~#
 
 * Sol: Sí hay conectividad entre pc2 y pc4. Lo comprobamos con el comando ping. Se puede probar de varias formas. Por ejemplo yendo a la terminal de pc2 y haciendo un ping a pc (cuya IP es 40.40.40.204):
 
-```pc2:~# ping 40.40.40.204
+```
+pc2:~# ping 40.40.40.204
 PING 40.40.40.204 (40.40.40.204) 56(84) bytes of data.
 64 bytes from 40.40.40.204: icmp_seq=1 ttl=62 time=11.4 ms
 64 bytes from 40.40.40.204: icmp_seq=2 ttl=62 time=0.660 ms
