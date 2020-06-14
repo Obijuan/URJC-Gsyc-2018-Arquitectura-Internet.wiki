@@ -403,6 +403,45 @@ Efectivamente, el mensaje enviado desde pc2 se ha recibido en pc4
 
 17. Indica de entre todas las tramas capturadas cuáles son de apertura de la conexión, y cuáles de cierre
 
+* Sol: En esta captura aparecen 3 tramas. Dos son de ARP, y por tanto aparecerán o no dependiendo de cuándo se haga la captura. No son relevante. Eso nos deja una única trama UDP. Se trata de una trama exclusivamente de datos ya que en el protocolo UDP NO es orientado a conexión, y por tanto NO hay ni apertura ni cierres de conexiones
+
+18. Busca la trama que envía los datos. Toma una captura de wiresark en la que se puedan ver los datos enviados de PC2 a PC4
+
+  * Sol: La única trama UDP que hay es la de datos. Los datos enviados se muestran en el pantallazo anterior
+
+19. Repite el experimento, pero ahora el comando nc del terminal pc2 debe conectarse al puerto destino 8000. Comienza una captura nueva, en el fichero udp2-xxx.cap (donde xxx son tus inciiales), envía el mensaje "Probando" (desde pc2 a pc4) y cierra la captura. Abre el fichero con wiresark y envía un pantallazo con las tramas capturadas
+
+* Sol: En PC4 seguimos teniendo el comando nc a la escucha:
+
+```
+pc4:~# nc -u -l 4002
+UDP listen needs -p arg
+pc4:~# nc -u -l -p 4002
+Hola, soy agm
+
+```
+
+En r5 lanzamos la captura y en pc2 enviamos el nuevo mensaje:
+
+```
+pc2:~# nc -u -p 2002 40.40.40.204 8000
+Probando
+pc2:~# 
+```
+
+Dejamos de capturar en r5
+
+```
+r5:~# tcpdump -i eth0 -s 0 -w /hosthome/udp2-agm.cap
+tcpdump: listening on eth0, link-type EN10MB (Ethernet), capture size 65535 bytes
+6 packets captured
+6 packets received by filter
+0 packets dropped by kernel
+r5:~#
+```
+
+ 
+
 
 (TODO)
 
