@@ -17,7 +17,7 @@ Descomprime el escenario disponible en el fichero [escenario-test.zip](https://g
 
 * Sol: Para ver las tablas de encaminamiento usamos el comando **route**
 
-El ordenador pc1 ni el router r5 no están configurados (no tienen IPs asignadas)
+Ni ordenador pc1 ni el router r5 están configurados (no tienen IPs asignadas)
 
 ```
 pc2:~# route
@@ -85,3 +85,6 @@ Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
 default         40.40.40.210    0.0.0.0         UG    0      0        0 eth1
 r4:~#
 ```
+
+2. Comprueba si pc2 y pc4 pueden intercambiar datagramas. Indica el comando que has usado para ello, la salida que produce y porqué deduces que hay conectividad
+
