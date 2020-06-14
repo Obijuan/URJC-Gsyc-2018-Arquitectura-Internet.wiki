@@ -17,7 +17,7 @@ Descomprime el escenario disponible en el fichero [escenario-test.zip](https://g
 
 * Sol: Para ver las tablas de encaminamiento usamos el comando **route**
 
-El ordenador pc1 no está configurado (no tiene IP asignada)
+El ordenador pc1 ni el router r5 no están configurados (no tienen IPs asignadas)
 
 ```
 pc2:~# route
@@ -37,4 +37,51 @@ default         30.30.30.14     0.0.0.0         UG    0      0        0 eth0
 pc3:~#
 ```
 
+```
+pc4:~# route
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+40.40.40.128    *               255.255.255.128 U     0      0        0 eth0
+default         40.40.40.210    0.0.0.0         UG    0      0        0 eth0
+pc4:~
+```
 
+```
+r1:~# route
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+40.40.40.128    *               255.255.255.128 U     0      0        0 eth1
+10.10.10.0      *               255.255.255.0   U     0      0        0 eth0
+default         10.10.10.12     0.0.0.0         UG    0      0        0 eth0
+r1:~#
+```
+
+```
+r2:~# route
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+20.20.20.128    *               255.255.255.128 U     0      0        0 eth1
+10.10.10.0      *               255.255.255.0   U     0      0        0 eth0
+default         20.20.20.213    0.0.0.0         UG    0      0        0 eth1
+r2:~#
+```
+
+```
+r3:~# route
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+20.20.20.128    *               255.255.255.128 U     0      0        0 eth0
+30.30.30.0      *               255.255.255.0   U     0      0        0 eth1
+default         30.30.30.14     0.0.0.0         UG    0      0        0 eth1
+r3:~#
+```
+
+```
+r4:~# route
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+40.40.40.128    *               255.255.255.128 U     0      0        0 eth1
+30.30.30.0      *               255.255.255.0   U     0      0        0 eth0
+default         40.40.40.210    0.0.0.0         UG    0      0        0 eth1
+r4:~#
+```
