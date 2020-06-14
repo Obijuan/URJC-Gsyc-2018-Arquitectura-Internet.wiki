@@ -105,3 +105,6 @@ pc2:~#
 ```
 Obtenemos respuesta de la máquina destino, por lo que hay conectividad
 
+3. Los paquetes enviados de pc2 a pc4, ¿Qué ruta siguen?. Justifícalo indicando los comandos que hay que ejecutar para saberlo, y las salidas que producen
+
+* Sol: 
