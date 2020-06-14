@@ -214,6 +214,30 @@ Ahora ya podemos seleccionar direcciones IP válidas para cada uno de los 4 inte
 | eth2        | 20.20.20.215 | 255.255.255.128 |
 | eth3        | 30.30.30.215 | 255.255.255.0   |
 
+Una vez configurado todo hacemos traceroute desde pc1 al resto de máquinas para confirmar que hay conexión con todas ellas
 
+```
+pc1:~# traceroute 20.20.20.202
+traceroute to 20.20.20.202 (20.20.20.202), 64 hops max, 40 byte packets
+ 1  10.10.10.215 (10.10.10.215)  0 ms  0 ms  0 ms
+ 2  20.20.20.202 (20.20.20.202)  8 ms  0 ms  0 ms
+pc1:~#
+```
+
+```
+pc1:~# traceroute 30.30.30.3
+traceroute to 30.30.30.3 (30.30.30.3), 64 hops max, 40 byte packets
+ 1  10.10.10.215 (10.10.10.215)  0 ms  0 ms  0 ms
+ 2  30.30.30.3 (30.30.30.3)  0 ms  0 ms  0 ms
+pc1:~#
+```
+
+```
+pc1:~# traceroute 40.40.40.204
+traceroute to 40.40.40.204 (40.40.40.204), 64 hops max, 40 byte packets
+ 1  10.10.10.215 (10.10.10.215)  0 ms  0 ms  0 ms
+ 2  40.40.40.204 (40.40.40.204)  9 ms  0 ms  0 ms
+pc1:~#
+```
 
 (TODO)
