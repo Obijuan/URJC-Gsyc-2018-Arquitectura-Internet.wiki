@@ -397,6 +397,12 @@ Efectivamente, el mensaje enviado desde pc2 se ha recibido en pc4
 
 16. Abre la captura con Wireshark. Saca un pantallazo de todas las tramas recibidas y adjúntalo como respuesta a esta pregunta
 
+  * Sol: Este es el pantallazo. Se han resaltado algunas cosas para los siguientes apartados
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-iii/udp-agm.png)
+
+17. Indica de entre todas las tramas capturadas cuáles son de apertura de la conexión, y cuáles de cierre
 
 
 (TODO)
+
