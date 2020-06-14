@@ -121,6 +121,22 @@ Observando las IPs de las máquinas intermedias, vemos que los paquetes van de p
 
 5. Configura la IP de PC1 para que haya conectividad con PC2. Los paquetes de pc1 a pc2 deben seguir la ruta pc1=>r2=>PC2. Sin cambiar ninguna tabla de enrutamiento del resto de máquinas, ¿Qué ruta siguen los paquetes que van de PC2 a PC1?
 
-* Sol:
+* Sol: PC1 está en la misma subred que r1 y r2. Nos vamos a la terminal de cualquier de ellos (por ejemplo a r1) y ejecutamos el comando ifconfig para conocer la máscara de red:
+
+```
+r1:~# ifconfig
+eth0      Link encap:Ethernet  HWaddr 6e:01:79:84:7c:80  
+          inet addr:10.10.10.11  Bcast:10.10.10.255  Mask:255.255.255.0
+          inet6 addr: fe80::6c01:79ff:fe84:7c80/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:8 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:22 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:440 (440.0 B)  TX bytes:1828 (1.7 KiB)
+          Interrupt:5 
+```
+
+Vemos que es 255.255.255.0. Con esta información y viendo las IPs de r1 y r2 samos que la IP de pc1 tiene que ser de la forma: 10.10.10.x, donde x puede ser cualquier números excepto 0, 11, 12 ó 255. Elejimos por ejemplo el 1 y configuramos su IP a 10.10.10.1
+
 
 
