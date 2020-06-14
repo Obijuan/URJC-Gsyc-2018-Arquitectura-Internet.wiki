@@ -4,6 +4,6 @@
 
 ## Enunciado en PDF
 
-* [Bloque-II-Practica.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/Bloque-II-Practica.pdf)
+* [Bloque-III-Practica.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-iii/Bloque-III-Practica.pdf)
 
 ## Soluciones
