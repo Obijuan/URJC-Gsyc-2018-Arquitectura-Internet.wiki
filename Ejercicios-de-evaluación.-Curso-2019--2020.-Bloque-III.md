@@ -339,6 +339,14 @@ R5 tiene almacenada en su caché las direcciones físicas de PC2 y PC4
 
 11. Abre las dos capturas en wireshark, toma un pantallazo de cada una y adjúntalos como respuesta a este apartado
 
+* Sol: Las capturas son las siguientes:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-iii/11-captura-pc4.png)
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-iii/11-captura-r5.png)
+
 12. Explica cada una de las tramas que aparecen en la captura tomada en r5, indicando el protocolo, quién la envía, quien la recibe y el propósito
+
+
 
 (TODO)
