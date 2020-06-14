@@ -353,4 +353,50 @@ R5 tiene almacenada en su caché las direcciones físicas de PC2 y PC4
 
 13. Partimos del mismo escenario anterior, en el que hay conectividad entre PC2 y PC4 a través de r5. Arranca sólo PC2, PC4 y r5. Queremos enviar el mensaje "Hola, soy xxx", donde xxx son tus iniciales (iguales que en los ejercicios previos) desde PC2 a PC4, mediante el protocolo UDP. Para ello usaremos el comando nc. Como primer paso arranca el comando tcpdump en r5 para que se realice una captura del tráfico que pasa por su interfaz eth0. Guárdalo en el fichero udp-xxx.cap, donde xxx son tus iniciales. Lanza tcpump y toma una captura del terminal y adjúntala como respuesta a esta pregunta
 
+```
+r5:~# tcpdump -i eth0 -s 0 -w /hosthome/udp-agm.cap
+tcpdump: listening on eth0, link-type EN10MB (Ethernet), capture size 65535 bytes
+```
+14. Para recibir el mensaje en PC4 deberás lanzar nc en modo escucha desde un puerto que comience por el número 40 y termine con los dos primeros dígitos de tu DNI. Así, si tu dni es 32531021T, el puerto será 4032. Desde pc2 lanza el comando nc en modo cliente usando un puerto origen que comience por 20 y termine con los primeros dígitos de tu DNI. Como puerto destino usa el mismo que has empleado en el comando usado en pc4. Una vez lanzados ambos comandos, toma una captura de pantalla de los dos termines y adjúntalos como respuesta a esta pregunta. Todavía no hemos enviado el mensaje de texto
+
+* Sol:  Suponiendo que los dos primeros dígitos del DNI son 02, usaremos los puertos 4002 y 2002
+
+En PC4 lanzamos nc en modo escucha, en el puerto 4002
+
+```
+pc4:~# nc -u -l -p 4002
+```
+
+Desde PC2 lanzamos nc en modo cliente, en el puerto 2002, con puerto destino 4002:
+
+```
+pc2:~# nc -u -p 2002 40.40.40.204 4002
+```
+
+15. Desde pc2 escribe el mensaje "Hola, soy xxx", donde xxx son tus iniciales. Interrumpe el comando nc del ordenador pc2. Interrumpte la captura en r5, y adjunta pantallazos de los terminales de pc2 y pc4. ¿Se ha recibido en pc4 el mensaje enviado?
+
+Esto es lo que ha ocurrido en pc2:
+
+```
+pc2:~# nc -u -p 2002 40.40.40.204 4002
+Hola, soy agm
+
+pc2:~#
+```
+
+Y esto es lo que aparece en pc4:
+
+```
+pc4:~# nc -u -l 4002
+UDP listen needs -p arg
+pc4:~# nc -u -l -p 4002
+Hola, soy agm
+```
+
+Efectivamente, el mensaje enviado desde pc2 se ha recibido en pc4
+
+16. Abre la captura con Wireshark. Saca un pantallazo de todas las tramas recibidas y adjúntalo como respuesta a esta pregunta
+
+
+
 (TODO)
