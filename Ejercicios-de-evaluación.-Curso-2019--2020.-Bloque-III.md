@@ -88,3 +88,19 @@ r4:~#
 
 2. Comprueba si pc2 y pc4 pueden intercambiar datagramas. Indica el comando que has usado para ello, la salida que produce y porqué deduces que hay conectividad
 
+* Sol: Sí hay conectividad entre pc2 y pc4. Lo comprobamos con el comando ping. Se puede probar de varias formas. Por ejemplo yendo a la terminal de pc2 y haciendo un ping a pc (cuya IP es 40.40.40.204):
+
+```pc2:~# ping 40.40.40.204
+PING 40.40.40.204 (40.40.40.204) 56(84) bytes of data.
+64 bytes from 40.40.40.204: icmp_seq=1 ttl=62 time=11.4 ms
+64 bytes from 40.40.40.204: icmp_seq=2 ttl=62 time=0.660 ms
+64 bytes from 40.40.40.204: icmp_seq=3 ttl=62 time=0.651 ms
+64 bytes from 40.40.40.204: icmp_seq=4 ttl=62 time=0.772 ms
+
+--- 40.40.40.204 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3004ms
+rtt min/avg/max/mdev = 0.651/3.374/11.413/4.641 ms
+pc2:~#
+```
+Obtenemos respuesta de la máquina destino, por lo que hay conectividad
+
