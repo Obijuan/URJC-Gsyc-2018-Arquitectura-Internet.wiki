@@ -107,4 +107,16 @@ Obtenemos respuesta de la máquina destino, por lo que hay conectividad
 
 3. Los paquetes enviados de pc2 a pc4, ¿Qué ruta siguen?. Justifícalo indicando los comandos que hay que ejecutar para saberlo, y las salidas que producen
 
-* Sol: 
+* Sol: Para saber por qué rúters pasan los paquetes de pc2 con destino a pc4, nos situamos sobre el terminal de pc2 y usamos el comando traceroute
+
+```
+traceroute to 40.40.40.204 (40.40.40.204), 64 hops max, 40 byte packets
+ 1  20.20.20.213 (20.20.20.213)  10 ms  0 ms  0 ms
+ 2  40.40.40.214 (40.40.40.214)  35 ms  0 ms  0 ms
+ 3  40.40.40.204 (40.40.40.204)  9 ms  0 ms  0 ms
+pc2:~# 
+```
+
+Observando las IPs de las máquinas intermedias, vemos que los paquetes van de pc2 a r3, de ahí a r4 y de r4 a pc4. Por tanto, la ruta es: pc2 => r3 => r4 => pc4
+
+
