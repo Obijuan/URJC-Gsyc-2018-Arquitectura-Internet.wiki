@@ -156,8 +156,6 @@ pc1:~#
 Ahora, si ejecutamos un ping a pc2, vemos que hay conectividad:
 
 ```
-
-```
 pc1:~# ping 20.20.20.202
 PING 20.20.20.202 (20.20.20.202) 56(84) bytes of data.
 64 bytes from 20.20.20.202: icmp_seq=1 ttl=61 time=10.5 ms
