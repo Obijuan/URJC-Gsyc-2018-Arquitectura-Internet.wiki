@@ -138,5 +138,62 @@ eth0      Link encap:Ethernet  HWaddr 6e:01:79:84:7c:80
 
 Vemos que es 255.255.255.0. Con esta información y viendo las IPs de r1 y r2 samos que la IP de pc1 tiene que ser de la forma: 10.10.10.x, donde x puede ser cualquier números excepto 0, 11, 12 ó 255. Elejimos por ejemplo el 1 y configuramos su IP a 10.10.10.1
 
+Configuramos también su tabla de enrutamiento para que los paquetes salgan por r2. El fichero /etc/network/interfaces de pc1 quedaría así:
 
+```
+pc1:~# cat /etc/network/interfaces 
+auto lo
+iface lo inet loopback
 
+auto eth0
+iface eth0 inet static
+    address 10.10.10.1
+    netmask 255.255.255.0
+    gateway 10.10.10.12
+pc1:~#
+```
+
+Ahora, si ejecutamos un ping a pc2, vemos que hay conectividad:
+
+```
+
+```
+pc1:~# ping 20.20.20.202
+PING 20.20.20.202 (20.20.20.202) 56(84) bytes of data.
+64 bytes from 20.20.20.202: icmp_seq=1 ttl=61 time=10.5 ms
+64 bytes from 20.20.20.202: icmp_seq=2 ttl=61 time=0.662 ms
+64 bytes from 20.20.20.202: icmp_seq=3 ttl=61 time=0.392 ms
+
+--- 20.20.20.202 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2001ms
+rtt min/avg/max/mdev = 0.392/3.863/10.535/4.719 ms
+pc1:~
+```
+
+Y con traceroute verifcamos que efectivamente siguen el caminio pc1 => r2 => pc2
+
+```
+pc1:~# traceroute 20.20.20.202
+traceroute to 20.20.20.202 (20.20.20.202), 64 hops max, 40 byte packets
+ 1  10.10.10.12 (10.10.10.12)  0 ms  0 ms  0 ms
+ 2  20.20.20.202 (20.20.20.202)  0 ms  0 ms  0 ms
+pc1:~#
+```
+
+Si hacemos el traceroute desde pc2 a pc1, lo que obtenemos es:
+
+```
+pc2:~# traceroute 10.10.10.1
+traceroute to 10.10.10.1 (10.10.10.1), 64 hops max, 40 byte packets
+ 1  20.20.20.213 (20.20.20.213)  0 ms  0 ms  0 ms
+ 2  40.40.40.214 (40.40.40.214)  8 ms  0 ms  0 ms
+ 3  10.10.10.11 (10.10.10.11)  0 ms  0 ms  0 ms
+ 4  10.10.10.1 (10.10.10.1)  0 ms  0 ms  0 ms
+pc2:~#
+```
+
+Comprobamos que la ruta es diferente: pc2 => r3 => r4 => r1 => pc1
+
+6. Apaga r1, r2, r3 y r4. Configura las máquinas restantes para que haya conectividad entre todas ellas. Muestra la información del comando traceroute desde PC1 al resto de máquina, y justifica que tu configuración está funcionando. Guarda esta configuración de forma persistente
+
+* Sol: 
