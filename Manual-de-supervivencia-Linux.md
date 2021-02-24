@@ -30,7 +30,7 @@ En las prácticas de la asignatura **Arquitectura de Internet**, en el primer cu
 
 El funcionamiento del sistema operativo **GNU/Linux** usando la interfaz gráfica es exactamente igual que la de cualquier otro sistema operativo o tableta
 
-En los [laboratorios de la ETSIT](https://labs.gsyc.urjc.es/) tenemos instalado [Ubuntu 16.04.3LTS](https://es.wikipedia.org/wiki/Ubuntu#Ubuntu_16.04)
+En los [laboratorios de la ETSIT](https://labs.gsyc.urjc.es/) tenemos instalado [Ubuntu 20.04LTS](https://es.wikipedia.org/wiki/Ubuntu)
 
 ## Abriendo el gestor de archivos
 
