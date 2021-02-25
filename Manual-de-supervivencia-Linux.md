@@ -356,6 +356,14 @@ En esta **anmación** se muestra el proceso completo
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/terminal-19.gif)
 
+# Ejercicios
+
+## Ejercicio 1
+
+Usando sólamente la **línea de comandos** copia el fichero **Ejemplo-1.tgz** al directorio **~/Practicas/AI/Ejercicios/Ejercicio-1**, descomprímelo y comprueba que han aparecido los ficheros Mi-documento.txt y Tux.png
+
+Para hacerlo tendrás que crear primero los directorios que no tengas
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
