@@ -1,6 +1,7 @@
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Portada/Portada.png)
+<!---![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Portada/Portada.png)-->
 
 ### Marzo de 2021
+### Profesores: Juan González y Felipe Ortega.
 -----
 
 ## Contenido
