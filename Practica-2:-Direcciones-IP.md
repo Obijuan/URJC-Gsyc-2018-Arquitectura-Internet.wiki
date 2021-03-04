@@ -1,4 +1,4 @@
-<!--- ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/Portada/Portada.png)-->
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/Portada/Portada.png)
 
 ### Marzo de 2021
 -----
