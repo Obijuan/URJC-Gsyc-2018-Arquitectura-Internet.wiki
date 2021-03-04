@@ -18,7 +18,7 @@
 
 # Introducción
 
-(TODO)
+Partimos de un escenario de una **red** con **4 máquinas**. Configuramos sus interfaces de red para que se puedan comunicar, a nivel de Ethernet. Una de las máquinas la usaremos para **capturar el tráfico** de la red, con **tcpdump**, y guardarlo en un fichero que luego **analizaremos** con la herramienta **wireshark**
 
 # Red local de cuatro máquinas
 
