@@ -11,6 +11,7 @@
 # Introducción
 
 TODO
+Idea: Seguimos con el mismo escenario físico de la sesión pasada: 4 máquinas en red local, conectadas por ethernet. Pero ahora nos conectamos entre las máquinas a nivel de IP. Hay que entender la nomenclatura de las direcciones ip y aprender a configurar las máquinas. 
 
 # Nivel de Red
 
