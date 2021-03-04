@@ -24,7 +24,7 @@ Universidad Rey Juan Carlos de Madrid
 
 (TODO)
 
-* Red local IP: Una única red local, pero desde el nivel IP. Ping. Configuración de las IPs (en caliente y en fichero). Captura de tramas
+* [IP: Máquinas en red local](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/IP:-M%C3%A1quinas-en-red-local)
 
 * Dos redes interconectadas
 
