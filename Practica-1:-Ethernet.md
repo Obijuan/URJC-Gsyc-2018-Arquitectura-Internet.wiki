@@ -146,6 +146,7 @@ Donde:
 Interrumpe las capturas pulsando *Ctrl+C* en cada una de las ventanas de **pc3** y **pc4**
 
 **Analiza** las **tramas Ethernet** que aparecen en ambas capturas. Para cada paquete indica:  
+
 (a) Dirección Ethernet origen  
 
 (b) Dirección Ethernet destino  
