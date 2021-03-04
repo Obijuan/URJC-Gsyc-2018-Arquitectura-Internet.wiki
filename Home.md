@@ -24,7 +24,7 @@ Universidad Rey Juan Carlos de Madrid
 
 (TODO)
 
-* [IP: Máquinas en red local](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/IP:-M%C3%A1quinas-en-red-local)
+* [IP: Máquinas en red local](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/IP:-M%C3%A1quinas-en-red-local) (En construcción...)
 
 * Dos redes interconectadas
 
