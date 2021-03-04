@@ -15,7 +15,16 @@ Idea: Seguimos con el mismo escenario físico de la sesión pasada: 4 máquinas 
 
 # Nivel de Red
 
+TODO:
 
+* Necesitamos una manera de identificar las máquinas para comunicarnos con ellas
+* Abstracción de la parte física: me da igual....
+* Comunicación mínima: ping...  
+* ping a máquinas reales: 8.8.8.8 ....
+* Trabajar con direcciones ip para coger soltura
+* Esquema de ips: Direccion de red + direccion de máquina
+* Configuración de redes ip con ifconfig
+* comunicando mis máquinas con ping
 
 
 
