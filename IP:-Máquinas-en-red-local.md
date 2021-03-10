@@ -27,6 +27,10 @@ Dentro de esta interconexión de redes, el ordenador **PC1** puede comunicarse c
 * **Problema de la identificación**:  ¿Cómo identificamos las máquinas? Si PC1 quiere enviar un mensaje a PC2 debe identificarlo de alguna forma
 * **Problema del enrutamiento**: ¿Qué camino deben tomar los mensajes? Los mensajes que salen de PC1, ¿Cómo saben hacie donde ir para llegar a PC2?
 
+Estos problemas se resuelven en la **capa** o **nivel de red**
+
+# Nivel de Red
+
 TODO:
 
 * Necesitamos una manera de identificar las máquinas para comunicarnos con ellas
