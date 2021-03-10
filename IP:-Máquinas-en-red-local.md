@@ -19,7 +19,7 @@ Idea: Seguimos con el mismo escenario físico de la sesión pasada: 4 máquinas 
 
 La solución es: **Divide y vencerás**. En vez de una única red gigante (que sería imposible) creamos muchas redes pequeñas, interconectadas entre ellas. Eso es lo que significa internet: INTER conexión de REDES
 
-(Dibujo)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s5-ip-1/Images/internet-01.svg)
 
 
 
