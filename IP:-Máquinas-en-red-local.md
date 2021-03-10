@@ -15,7 +15,11 @@ Idea: Seguimos con el mismo escenario físico de la sesión pasada: 4 máquinas 
 
 # Nivel de Red
 
-Las **máquinas** que **comparten** el **mismo medio físico** y que pueden comunicarse directamente entre ellas decimos que están conectadas en una **red local**, o **subred**. El medio físico que hemos estudiado hasta ahora es de tipo **Ethernet**: en las que todas las máquinas están conectadas a través de cables.  Otro medio físico podría ser la **wifi**
+¿Cómo podemos construir una red como internet? Es una red en la que millones de máquinas situadas a cientos de miles de kilómetros se pueden comunicar entre ellas. Sería imposible conectarlas todas mediante el **mismo medio físico**: una única GRAN red local
+
+La solución es: **Divide y vencerás**. En vez de una única red gigante (que sería imposible) creamos muchas redes pequeñas, interconectadas entre ellas. Eso es lo que significa internet: INTER conexión de REDES
+
+(Dibujo)
 
 
 
