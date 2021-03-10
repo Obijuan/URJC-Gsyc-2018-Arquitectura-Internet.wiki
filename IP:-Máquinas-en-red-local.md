@@ -32,6 +32,8 @@ TODO:
 
 (TODO)
 
+# Resumen de comandos
+
 
 # Autores
 
