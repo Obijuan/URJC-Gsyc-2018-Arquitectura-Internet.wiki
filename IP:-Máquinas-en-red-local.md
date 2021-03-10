@@ -39,9 +39,11 @@ El **nivel de red** permite que máquinas situadas en **sub-redes diferentes** s
 
 Cada **interfaz de red** de un ordenador tiene una **dirección IP**. Es un número de 32 bits (4 bytes). Internamente, los ordenadores trabajan con las IPs en formato **binario**. Sin embargo, para que los **humanos** podamos trabajar con ellas más fácilmente, se dividen en sus 4 bytes y se escriben como **4 números en decimal**, separados por un **punto**
 
-(Dibujo)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s5-ip-1/Images/ip-address-01.svg)
 
-Una misma máquina tiene tantas direcciones IP como interfaces de red. Así, en nuestro portátil, si lo tenemos conectado mediante un cable (ehternet) y una wifi, tendremos dos direcciones IP
+Una misma máquina tiene **tantas direcciones IP** como **interfaces de red**. Así, en nuestro portátil, si lo tenemos conectado mediante un cable (ehternet) y una wifi, tendremos **dos direcciones IP**
+
+(Dibujo de un portátil con dos direcciones IP)
 
 TODO:
 
