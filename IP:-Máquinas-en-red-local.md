@@ -34,6 +34,8 @@ Estos problemas se resuelven en la **capa** o **nivel de red**
 
 El **nivel de red** permite que máquinas situadas en **sub-redes diferentes** se puedan **comunicar** entre sí. El **protocolo de nivel de red** usado en Internet se llama **IP** (Internet Protcol) y las direcciones que identifican las conexiones de las máquinas a las diferentes redes se llaman **direcciones IP**
 
+## Direcciones IP
+
 TODO:
 
 * Necesitamos una manera de identificar las máquinas para comunicarnos con ellas
