@@ -2,6 +2,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Internet](#internet)  
+* [Nivel de Red](#nivel-de-red)  
 * TODO
 * [Ejercicios para practicar](#ejercicios-para-practicar)
 * [Autores](#autores)
