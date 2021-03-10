@@ -13,7 +13,7 @@
 TODO  
 Idea: Seguimos con el mismo escenario físico de la sesión pasada: 4 máquinas en red local, conectadas por ethernet. Pero ahora nos conectamos entre las máquinas a nivel de IP. Hay que entender la nomenclatura de las direcciones ip y aprender a configurar las máquinas.   
 
-# Nivel de Red
+# Internet
 
 ¿Cómo podemos construir una red como internet? Es una red en la que millones de máquinas situadas a cientos de miles de kilómetros se pueden comunicar entre ellas. Sería imposible conectarlas todas mediante el **mismo medio físico**: una única GRAN red local
 
