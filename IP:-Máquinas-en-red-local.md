@@ -22,7 +22,10 @@ La solución es: **Divide y vencerás**. En vez de una única red gigante (que s
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s5-ip-1/Images/internet-01.svg)
 
+Dentro de esta interconexión de redes, el ordenador **PC1** puede comunicarse con cualquier otro, como por ejemplo **PC2**. Sin embargo quedan por resolver algunos problemas:
 
+* **Problema de la identificación**:  ¿Cómo identificamos las máquinas? Si PC1 quiere enviar un mensaje a PC2 debe identificarlo de alguna forma
+* **Problema del enrutamiento**: ¿Qué camino deben tomar los mensajes? Los mensajes que salen de PC1, ¿Cómo saben hacie donde ir para llegar a PC2?
 
 TODO:
 
