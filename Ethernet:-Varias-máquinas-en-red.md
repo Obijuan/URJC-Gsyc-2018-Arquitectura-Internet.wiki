@@ -214,6 +214,13 @@ Y en el último nivel tenemos los **datos**: un total de **46**. Cuando trabajem
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s4-ethernet-varias-maq/wireshark-06.png)
 
+# Resumen de comandos
+
+|Comando          | Descripción |
+|-----------------|-------------|
+| tcpdump -i eth0 | Mostrar en la consola el tráfico que hay en la red cuya interfaz es eth0 |
+| tcpdump -i eth0 -s 0 -w fichero.cap | Capturar todo el trafico que se ve por la interfaz Eth0 y guardalo en el fichero fichero.cap |
+
 # Ejercicios para practicar
 
 (TODO)
