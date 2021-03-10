@@ -1,6 +1,7 @@
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Internet](#internet)  
 * TODO
 * [Ejercicios para practicar](#ejercicios-para-practicar)
 * [Autores](#autores)
