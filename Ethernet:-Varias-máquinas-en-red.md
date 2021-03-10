@@ -11,6 +11,7 @@
 * [Capturando tramas en un fichero](#capturando-tramas-en-un-fichero)
 * [Analizando la captura con Wireshark](#analizando-la-captura-con-wireshark)
 * [Ejercicios para practicar](#ejercicios-para-practicar)
+* [Resumen de comandos](#resumen-de-comandos)  
 * [Autores](#autores)
 * [Créditos](#creditos)
 * [Licencia](#licencia)
