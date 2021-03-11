@@ -65,6 +65,25 @@ TODO:
 
 # Resumen de comandos
 
+TODO:
+
+* Configurar direccion ip de una maquina: Ej:
+
+```
+ifconfig eth0 200.100.50.1 netmask 255.255.255.0
+```
+
+* ping 8.8.8.8
+* ping -c 2 8.8.8.8 
+
+* Configurar red de forma permanente
+  * Fichero: /etc/network/interfaces
+```
+auto eth0
+iface eth0 inet static
+   address 200.100.50.1
+   netmask 255.255.255.0
+```
 
 # Autores
 
