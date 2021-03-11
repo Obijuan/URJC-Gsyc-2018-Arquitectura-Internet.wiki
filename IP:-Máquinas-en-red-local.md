@@ -5,6 +5,7 @@
 * [Nivel de Red](#nivel-de-red)  
   * [Direcciones IP](#direcciones-ip)  
   * [Ping: Comprobando la conexión](#ping-comprobando-la-conexi%C3%B3n)  
+    * [Experimento 1: Ping a 8.8.8.8](#experimento-1-ping-a-8888)  
 * TODO
 * [Ejercicios para practicar](#ejercicios-para-practicar)
 * [Resumen de comandos](#resumen-de-comandos)  
