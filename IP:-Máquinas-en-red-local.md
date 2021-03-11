@@ -60,7 +60,25 @@ Si la máquina origen recibe el paquete de respuesta, sabrá que la **máquina d
 
 Vamos a hacer un experimento. Haremos un **ping** a la **dirección IP 8.8.8.8** que se corresponde con un [servidor DNS público de Google](https://es.wikipedia.org/wiki/Google_Public_DNS)
 
-Desde un terminal Linux ejecutamos el comando: ```ping -c 1 8.8.8.8```
+Desde un **terminal Linux** ejecutamos el comando: ```ping -c 1 8.8.8.8```. El primer argumento `-c 1` indica que **sólo se envíe un paquete**. El segundo argumento `8.8.8.8` es la **dirección IP** de la máquina destino
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s5-ip-1/Images/ping-02.png)
+
+La primera línea indica que se ha enviado el mensaje de ping con destino a la dirección 8.8.8.8:
+
+```
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data
+```
+La segunda línea es la respuesta recibida. Se han recibido 64bytes del destino. Y la respuesta ha tardado 3.70ms en llegar
+
+```
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=116 time=3.70 ms
+```
+TODO:
+
+Mostrar lo que ocurre cuando se hace un ping a una dirección que no existe: 8.8.8.9
+
+
 
 TODO:
 
