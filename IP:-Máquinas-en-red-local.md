@@ -119,6 +119,8 @@ iface eth0 inet static
    netmask 255.255.255.0
 ```
 
+* Reinicio de la red: /etc/init.d/networking restart
+
 # Autores
 
 * [Felipe Ortega](https://github.com/glimmerphoenix)
