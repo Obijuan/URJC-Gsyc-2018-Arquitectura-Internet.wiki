@@ -6,6 +6,7 @@
   * [Direcciones IP](#direcciones-ip)  
 * TODO
 * [Ejercicios para practicar](#ejercicios-para-practicar)
+* [Resumen de comandos](#resumen-de-comandos)  
 * [Autores](#autores)
 * [Créditos](#creditos)
 * [Licencia](#licencia)
