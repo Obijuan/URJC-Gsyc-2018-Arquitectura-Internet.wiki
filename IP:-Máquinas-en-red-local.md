@@ -4,6 +4,7 @@
 * [Internet](#internet)  
 * [Nivel de Red](#nivel-de-red)  
   * [Direcciones IP](#direcciones-ip)  
+  * [Ping: Comprobando la conexión](#ping-comprobando-la-conexi%C3%B3n)  
 * TODO
 * [Ejercicios para practicar](#ejercicios-para-practicar)
 * [Resumen de comandos](#resumen-de-comandos)  
