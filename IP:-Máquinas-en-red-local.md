@@ -55,6 +55,11 @@ Para saber si dos máquinas tienen **conexión** entre ellas a **nivel de red** 
 
 Si la máquina origen recibe el paquete de respuesta, sabrá que la **máquina destino está operativa**. Además, midiendo el tiempo que tarda en recibirse esta respuesta, se puede saber el **estado de la red**. Si tarda mucho es que la red está congestionada (o que la máquina destino tiene algún problema)
 
+### Experimento 1: Ping a 8.8.8.8
+
+Vamos a hacer un experimento. Haremos un **ping** a la **dirección IP 8.8.8.8** que se corresponde con un [servidor DNS público de Google](https://es.wikipedia.org/wiki/Google_Public_DNS)
+
+Desde un terminal Linux ejecutamos el comando: ```ping -c 1 8.8.8.8```
 
 TODO:
 
