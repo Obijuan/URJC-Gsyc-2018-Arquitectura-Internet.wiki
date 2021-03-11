@@ -44,7 +44,13 @@ Cada **interfaz de red** de un ordenador tiene una **dirección IP**. Es un núm
 
 Una misma máquina tiene **tantas direcciones IP** como **interfaces de red**. Así, en nuestro portátil, si lo tenemos conectado mediante un cable (ehternet) y una wifi, tendremos **dos direcciones IP**
 
-(Dibujo de un portátil con dos direcciones IP)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s5-ip-1/Images/ip-address-02.svg)
+
+## Ping: Comprobando la conexión
+
+Para saber si dos máquinas tienen **conexión** entre ellas a **nivel de red** utilizamos el comando **ping**. Este comando envía un **paquete de prueba** (ping) a la **máquina destino**, y esta responde enviando un **paquete de respuesta** (pong). Si la máquina origen recibe el paquete de respuesta, sabrá que la **máquina destino está operativa**. Además, midiendo el tiempo que tarda en recibirse esta respuesta, se puede saber el **estado de la red**. Si tarda mucho es que la red está congestionada (o que la máquina destino tiene algún problema)
+
+(Dibujo de ping)
 
 TODO:
 
