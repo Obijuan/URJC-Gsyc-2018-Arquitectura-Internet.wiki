@@ -49,9 +49,12 @@ Una misma máquina tiene **tantas direcciones IP** como **interfaces de red**. A
 
 ## Ping: Comprobando la conexión
 
-Para saber si dos máquinas tienen **conexión** entre ellas a **nivel de red** utilizamos el comando **ping**. Este comando envía un **paquete de prueba** (ping) a la **máquina destino**, y esta responde enviando un **paquete de respuesta** (pong). Si la máquina origen recibe el paquete de respuesta, sabrá que la **máquina destino está operativa**. Además, midiendo el tiempo que tarda en recibirse esta respuesta, se puede saber el **estado de la red**. Si tarda mucho es que la red está congestionada (o que la máquina destino tiene algún problema)
+Para saber si dos máquinas tienen **conexión** entre ellas a **nivel de red** utilizamos el comando **ping**. Este comando envía un **paquete de prueba** (ping) a la **máquina destino**, y esta responde enviando un **paquete de respuesta** (pong). 
 
-(Dibujo de ping)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s5-ip-1/Images/ping-01.svg)
+
+Si la máquina origen recibe el paquete de respuesta, sabrá que la **máquina destino está operativa**. Además, midiendo el tiempo que tarda en recibirse esta respuesta, se puede saber el **estado de la red**. Si tarda mucho es que la red está congestionada (o que la máquina destino tiene algún problema)
+
 
 TODO:
 
