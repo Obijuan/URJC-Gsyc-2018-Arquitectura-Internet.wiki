@@ -11,8 +11,19 @@
   1.2 [Captura-2](#12-captura-2)
 2. [Generación de tráfico Ethernet y análisis de la captura de tráfico](#2-generaci%C3%B3n-de-tr%C3%A1fico-ethernet-y-an%C3%A1lisis-de-la-captura-de-tr%C3%A1fico)
 
-
 # Ejercicios de Evaluación. P1: Protocolos y Ethernet
+
+* ✈️ **Envío**: El envío se realizará a través del espacio de entrega habilitado en el apartado **Evaluación** de la página de la asignatura en Aula Virtual.
+*  **Herramientas software**: Utiliza NetGUI, Wireshark así como las herramientas Linux que se han ido introduciendo en las Prácticas 0 y 1 para contestar las preguntas de cada apartado. 
+* **Formato**: Puedes enviar tus respuestas en un fichero de procesador de textos (LibreOffice
+  u OpenOffice) o en formato PDF. También es válido componer un documento con una herramienta
+  de notas para tables, siempre que el envío se realice **en formato PDF**.
+* **Advertencia**: Incluye claramente en el documento
+  de tu respuesta tus datos personales, así como **toda la información solicitada** en
+  cada pregunta (pantallazos, comandos, justificaciones, etc.). De lo contrario, la respuesta
+  no puntuará.
+* **Fecha tope de entrega**: Domingo, 17 de mayo de 2020.
+\end{itemize}
 
 ## Resumen
 
