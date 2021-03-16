@@ -12,7 +12,7 @@
 2. [Generación de tráfico Ethernet y análisis de la captura de tráfico](#2-generaci%C3%B3n-de-tr%C3%A1fico-ethernet-y-an%C3%A1lisis-de-la-captura-de-tr%C3%A1fico)
 
 
-# Práctica 1: Ethernet
+# Ejercicios de Evaluación. P1: Protocolos y Ethernet
 
 ## Resumen
 
