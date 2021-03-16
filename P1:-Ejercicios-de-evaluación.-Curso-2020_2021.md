@@ -26,21 +26,15 @@
 
 * 🗓️ **Fecha tope de entrega**: *xxxxx-xxx-xxxx*.
 
-## Resumen
-
-En esta práctica se mostrará el **encapsulamiento** entre unidades de datos de diferentes **protocolos** dentro de la **arquitectura TCP/IP**. Se dedicará especial atención al funcionamiento de **Ethernet**. Además se aprenderá a realizar capturas de tráfico con la herramienta **tcpdump**, y a analizarlas con la herramienta **wireshark**
-
-**IMPORTANTE**: Toma nota de todo lo que hagas en un cuaderno de laboratorio, ya sea en papel o en formato electrónico. En él deberı́a constar lo que vas aprendiendo en cada apartado de la práctica, los pasos que has tenido que ir dando para obtener los resultados pedidos, los comandos que has empleado, las respuestas a las preguntas que se realizan en el enunciado, y cualquier otra información que consideres oportuna. Este cuaderno de laboratorio te será muy útil para repasar lo aprendido
-
 ### Descargas
 
-* **Guión de la práctica en PDF**: [P1.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/blob/master/wiki/p1-ethernet/Download/P1.pdf) (opcional) (es lo mismo de esta wiki)
+* **Guión de la práctica en PDF**: TODO (opcional) (es lo mismo de esta wiki)
 
-Ficheros que debes **descargar** para realizar la práctica:
+Ficheros que debes **descargar** para realizar los ejercicios:
 
-* **Captura 1**: [cap1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap1.cap)  
-* **Captura 2**: [cap2.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap2.cap)
-* **Escenario de red**: [lab-p1.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/lab-p1.zip)
+* **Captura 1**: cap1.cap 
+* **Captura 2**: cap2.cap
+* **Escenario de red**: lab-p1.zip
 
 ## 1. Analisis de ficheros de captura de tráfico
 
