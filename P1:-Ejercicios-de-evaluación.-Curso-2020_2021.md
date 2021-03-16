@@ -1,530 +1,172 @@
-# Introducción
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Portada/Portada.png)
 
-* Ejercicios de evaluación correspondientes a la práctica 1: Ethernet
+### Marzo de 2021
+### Profesores: Juan González y Felipe Ortega.
+-----
 
-## Enunciado en PDF
+## Contenido
 
-* TODO
+1. [Análisis de ficheros de captura de tráfico](#1-analisis-de-ficheros-de-captura-de-tr%C3%A1fico)  
+  1.1 [Captura-1](#11-captura-1)  
+  1.2 [Captura-2](#12-captura-2)
+2. [Generación de tráfico Ethernet y análisis de la captura de tráfico](#2-generaci%C3%B3n-de-tr%C3%A1fico-ethernet-y-an%C3%A1lisis-de-la-captura-de-tr%C3%A1fico)
 
 
--------------------------------------------------------------------------------------------------------
+# Práctica 1: Ethernet
 
-## Soluciones
+## Resumen
 
-### Parte I: Protocolos y Ethernet
+En esta práctica se mostrará el **encapsulamiento** entre unidades de datos de diferentes **protocolos** dentro de la **arquitectura TCP/IP**. Se dedicará especial atención al funcionamiento de **Ethernet**. Además se aprenderá a realizar capturas de tráfico con la herramienta **tcpdump**, y a analizarlas con la herramienta **wireshark**
 
-**Abre** el fichero de captura [captura1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/captura1.cap) con [wireshark](https://www.wireshark.org/) y **responde** a las siguientes preguntas:
+**IMPORTANTE**: Toma nota de todo lo que hagas en un cuaderno de laboratorio, ya sea en papel o en formato electrónico. En él deberı́a constar lo que vas aprendiendo en cada apartado de la práctica, los pasos que has tenido que ir dando para obtener los resultados pedidos, los comandos que has empleado, las respuestas a las preguntas que se realizan en el enunciado, y cualquier otra información que consideres oportuna. Este cuaderno de laboratorio te será muy útil para repasar lo aprendido
 
-1. ¿Cuantas tramas se han capturado en total?  
+### Descargas
 
-  * **Sol**: 54
+* **Guión de la práctica en PDF**: [P1.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/blob/master/wiki/p1-ethernet/Download/P1.pdf) (opcional) (es lo mismo de esta wiki)
 
-2. Accede a la trama capturada a los **184.088902** segundos. Indica qué **protocolos**
-se usan y a **qué nivel** de la **arquitectura TCP/IP** corresponden
+Ficheros que debes **descargar** para realizar la práctica:
 
-* **Sol**:
-  * **HTTP**: Nivel de aplicación  
-  * **TCP**: Nivel de transporte  
-  * **IP**: Nivel de Internet  
-  * **Ethernet**: Nivel físico  
+* **Captura 1**: [cap1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap1.cap)  
+* **Captura 2**: [cap2.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap2.cap)
+* **Escenario de red**: [lab-p1.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/lab-p1.zip)
 
-3. Seguimos con la misma trama anterior, capturada a los **184.088902** segundos y
-responde a las siguientes preguntas:   
-  * 3.1: ¿Cuantos bytes se envía por el cable físico? (Sin contar el preámbulo y el CRC)  
-    * **Sol**: 171  
-* 3.2. ¿Y contando el CRC?
-    * **Sol**: 171 + 4  
+## 1. Analisis de ficheros de captura de tráfico
 
-* 3.3. ¿Cuantos bytes tiene la cabecera del protocolo Ethernet?  
-   * **Sol**: 14  
+### 1.1. Captura-1
 
-* 3.4. ¿Cuántos bytes tiene la cabecera del protocolo IP? (si lo usa)  
-   * **Sol**: 20  
+**Abre** el fichero de captura [cap1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap1.cap) con [wireshark](https://www.wireshark.org/) y **responde** a las siguientes preguntas:
 
-* 3.5. ¿Cuántos bytes tiene la cabecera del protocolo TCP? (si lo usa)  
-   * **Sol**: 32
+1. ¿Cuantas tramas se han capturado en total?
 
-* 3.6. ¿Cuántos bytes tiene la parte del protocolo HTTP? (si lo usa)  
-   * **Sol**: 105
+2. Pincha en la **trama 1**. Vamos a hacer un recordatorio de lo que significa cada campo, de izquierda a derecha
 
-4. Usando la misma trama anterior, responde las siguientes preguntas:  
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/wireshark-01.png)
 
-  * 4.1: ¿Cuál es la dirección física de la máquina que recibe la trama?  
-    * **Sol**: c2:84:5a:5a:13:55   
-  * 4.2: ¿Cuá es la dirección física de la máquina que envía la trama?  
-    * **Sol**: 3e:ec:48:f5:60:02   
-  * 4.3: ¿Cuál es el valor del campo *Type* de esta trama ethernet?  
-    * **Sol**: 0x8000  
 
-5. Analiza todas las tramas y escribe todos los protocolos diferentes que veas que se  
-están usando, y clasifícalos segun  niveles según la **arquitectura TCP/IP**  
+  * **No**: Número de trama según orden de captura. El **1** indica que esta ha sido la **primera trama** capturada
 
-  * **Sol**:
-    * Nivel físico: A nivel físico todas las tramas son Ethernet II  
-    * Nivel de internet: ARP, ICMP, IP,   
-    * Transporte: UDP, TCP  
-    * Aplicación: HTTP  
+  * **Time**:  Tiempo en **segundos** que ha pasado desde que se capturó el primer paquete. Como es el primer paquete, su valor es **0** segundos. El segundo paquete muestra 0.004014 segundos. Significa que la trama 2 se ha capturado 4.014ms después de la primera
 
-6. Analiza la trama número 32.
+  * **Source**: Dirección origen del paquete. Esta dirección **depende del nivel**. En este caso muestra la dirección origen a **nivel de red** (Dirección IP). Pero en los ejemplos de la sesión anterior vimos cómo aquí se mostraba la **dirección física** (Ethernet)
 
-* 6.1: ¿Cuántos dato útiles (bytes) se transportan en el protocolo  
-de último nivel?  
-  * **Sol**: 5
-* 6.2: ¿Qué mensaje se está enviando?  
-  * **Sol**: hola\n  
+  * **Destination**: Dirección destino del paquete. Esta dirección depende del nivel. En este caso muestra la dirección destino a **nivel de red** (Dirección IP)
 
+  * **Protocol**: Protocolo de **más alto nivel** reconocido dentro del paquete
 
-### Parte II: Direcciones IP
+  * **Length**: Longitud total de la trama capturada, en **bytes**, **sin contar** el campo CRC (4 bytes). El campo CRC se queda a nivel físico. La tarjeta de red sólo devuelve al nivel superior las tramas recibidas correctamente, cuyo CRC es ok. Si fuese incorrecto, se descartan
 
-1. Arranca **Netgui** y construye esta **subred** formada por 3 PC. 
+  * **Info**: Resumen de la información más importante contenida en los **protocolos** reconocidos en el paquete
 
-**IMPORTANTE**:  
-El **nombre de los PCs** debe debe terminar con un **guión** seguido de **tus iniciales**.  
-Así, un estudiante que se llame *Antonio González Márquez* deberá añadir el sufijo *-agm*  
-a los nombres de los PCs:
+Con la **primera trama seleccionada**, observa en el panel central de **wireshark** los detalles de los protocolos para ese paquete. Indica qué protocolos se usan y a qué **nivel** de la **arquitectura TCP/IP** corresponden
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/ip-01.png)
+3. En el **panel central** de wireshark se muestra información sobre los protocolos. En el **panel inferior** se puede ver la información de la **trama en crudo**: esos son todos los bytes que han pasado por el cable. Con la trama 1 seleccionada, pinchar en **Frame** en el panel central. En el panel inferio se selecciona todos los bytes que componen la trama. En este nivel no se muestra información sobre ningún protocolo, sólo de la trama en crudo ¿Cuantos bytes tiene la trama 1?
 
-Toma un pantallazo del escenario y adjúntalo como respuesta a esta pregunta
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/wireshark-02.png)
 
-2. **Configura** las direcciones IP de las **tres máquinas** para que pertecezcan a la  
-misma subred  
+4. En el panel central, debajo de **Frame** vemos las **cabeceras** de los **protocolos reconocidos**, empezando por el de **menor nivel**: Ethernet y siguiendo con los de **niveles superiores**. ¿Cuántos bytes tiene la cabecera del protocolo **Ethernet** de la trama 1? ¿y los del protocolo **IP**? ¿Y los de **TCP**?
 
-**IMPORTANTE**: El primer byte de todas las IP debe estar formado  
-por los **dos primeros dígitos de tu DNI**, y el segundo byte por los dos siguientes.  El resto  
-de bytes y la máscara de subred puede ser las que tú elijas, pero compatibles con que los
-ordenadores pertenezcan a la misma subred. Por ejemplo, si el DNI de Antonio González Márquez es  
-12345678W, las direcciones IP debe ser de la forma 12.34.x.x  
+5. Con la **trama 1** seleccionada, despliga la pestaña del **protocolo Ethernet**. Indica qué campos observas en la **cabecera de Ethernet** y comprueba si la longitud de estos campos se corresponde con lo que hemos visto en la parte de teoría. Apunta los valores de los campos  
 
-Rellena esta tabla con la información, y configura los pcs para que tengan esas direcciones IP  
 
-| Nombre PC  |  Dirección IP  |
-|------------|----------------|
-|  pc1-xxx   |                |
-|  pc2-xxx   |                |
-|  pc3-xxx   |                |
+6. Pulsa sobre el campo *Type* de la **cabecera Ethernet** y observa cómo en la zona del Panel inferior se colorea dicho valor. Observa que wireshark interpreta el valor de **Type** 0x0800 como el código asociado al **protocolo IP**. ¿Qué significa que el valor del campo Type se corresponda con el código asociado al protocolo IP?
 
-* **Sol**: (Para el caso del estudiante ficticio Antonio González Márquez, con DNI 12345678W)
+7. Observa que en las capturas **NO** aparece ni el **preámbulo**, ni el **comienzo de trama**. El hardware de la tarjeta Ethernet elimina estos campos, pues no forman parte propiamente de la trama Ethernet. Fı́jate en que tampoco aparece el **CRC**: el hardware de la tarjeta Ethernet comprueba que es correcto y lo elimina también de la trama. Si no fuera correcto descartarı́a la trama y no aparecerı́a en la captura.
 
-| Nombre PC  |  Dirección IP  |
-|------------|----------------|
-|  pc1-agm   |  12.34.0.1     |
-|  pc2-agm   |  12.34.0.2     |
-|  pc3-agm   |  12.34.0.3     |
+8. Selecciona el **segundo paquete** y observa en el **Panel central** de *wireshark* los detalles de los **protocolos** para ese paquete. Indica qué protocolos se usan en ese segundo paquete y a **qué nivel** de la **arquitectura TCP/IP** corresponden dichos protocolos
 
-3. Completa esta tabla indicando los comandos que has empleado para configurar cada máquina  
+9. Con el **segundo paquete** seleccionado, despliega la pestaña que se corresponde con el **protocolo Ethernet**. Indica qué **campos** observas en la **cabecera de Ethernet**. A la vista de los valores de estos campos indica si crees que este segundo paquete lo envı́a la misma máquina que envı́a el primer paquete
 
-|  PC        |  Comando |
-|------------|----------|
-|  pc1-xxx   |          |
-|  pc2-xxx   |          |
-|  pc3-xxx   |          |
+10. Fı́jate en la **longitud** del primer paquete que aparece en su columna Length del Panel 1. Dicha longitud hace referencia a la **longitud de toda la trama Ethernet** SIN el CRC. Para calcular la **longitud** de toda la trama Ethernet habrı́a que **sumar** a la columna Length de una trama los **4 bytes del CRC** que no aparecen en la trama capturada. ¿Crees que la primera trama lleva **bits de relleno** en Ethernet?
 
-* **Sol**: (Para el caso del estudiante ficticio Antonio González Márquez, con DNI 12345678W)
+11. Si la columna **Length** de la trama tuviera un valor igual a **60 bytes** (longitud total de la trama igual a 64 bytes: 60 más 4 bytes del CRC) ¿podrı́as decir si dicha trama tiene o no relleno?
 
-|  PC        |  Comando |
-|------------|----------|
-|  pc1-agm   | ifconfig eth0 12.34.0.1 netmask 255.255.255.0        |
-|  pc2-agm   | ifconfig eth0 12.34.0.2 netmask 255.255.255.0        |
-|  pc3-agm   | ifconfig eth0 12.34.0.3 netmask 255.255.255.0        |
+12. Observa el paquete **número 42**. Indica qué **protocolos** se usan en ese paquete y a qué **nivel** de la **arquitectura TCP/IP** corresponden
 
-4. Comprobación de las direcciones IP: Deberás usar el comando necesario para que  
-aparezca en el terminal la **informaión de la configuracińo** de cada PC. Adjunta  
-**un pantallazo** de **cada terminal**, con esa información. Para el ejemplo de nuestro  
-estudiante Antonio González Márquez, la información de configuración del PC1 sería así:  
+13. Observa el campo **longitud** de la **trama Ethernet** asociada al paquete número **18**. Si la máquina que está enviando esa información hubiese tenido más datos para enviar dentro de la trama 18, explica si hubiera podido incluirlos también en el **campo de datos** de dicha trama.
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/ip-02.png)
+### 1.2. Captura-2
 
-(Se ha eliminado la información importante)
-
-* **Sol**: Para obtener la información pedida hay que ejecutar el comando **ifconfig** en cada uno de los terminales de las máquinas
+**Cierra** el fichero de captura *cap1.cap* y **abre** el fichero de captura [cap2.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap2.cap) con **Wireshark** y **responde** a las siguientes preguntas:
 
-5. Comprueba efectivamente que hay conectividad entre la máquina PC1 y PC2  
-
-* ¿Qué comando usas para ello?  
-  * **Sol**: ping  
+1. Teniendo seleccionado el **primer paquete** de la captura, despliega la pestaña que se corresponde con el **protocolo Ethernet**. Indica qué **campos** observas en Ethernet. Apunta los valores de estos campos
 
-* Crea un **pantallazo** de la terminal mostrando que efectivamente hay conectividad
-  * **Sol**: Hay que situarse en cualquier de las dos máquinas (PC1 ó PC2), ejecutar ping pasando como argumento la dirección ip destino y tomar un pantallazo
+2. Fı́jate en el campo *Type*. El valor es diferente al que viste en el fichero de captura anterior. ¿A qué protocolo se refiere este valor?
 
-6. Sitúate en **PC3** e inicia la **captura el tráfico** que hay en la red. El resultado se almacenará en un
-fichero llamado **captura1-xxx.cap** donde xxx es el sufijo que has usado anteriormente con tus  
-iniciales. Escribe el **comando completo** que has usado para realizar la captura:
+3. ¿Qué significa el valor del campo **dirección destino Ethernet** que aparece en ese primer paquete?
 
-  * **Sol**: tcpdump -i eth0 -s 0 -w /hosthome/captura1-agm.cap
+4. Fı́jate en el campo **longitud** de la primera trama. ¿Cuánto es la **longitud total** de la trama contando el **CRC**?
 
-7. Desde PC1 usa el comando ping contra PC2, para que le envíe 3 mensajes, y termina la captura del tráfico. Muestra un pantallazo del terminal de PC1 con los resultados del comando ping
+5. En este caso, el paquete es un mensaje del **protocolo ARP** que va encapsulado dentro de **Ethernet**. Todos los mensajes del protocolo ARP tienen la misma longitud, **28 bytes**. La cabecera de Ethernet ocupa **14 bytes** y el **CRC** 4 bytes. Por tanto la longitud total de la trama serı́a **46 bytes** y será necesario introducir **relleno** para alcanzar la longitud de **trama mı́nima** en Ethernet (64 bytes). El relleno deberı́a ser **18 bytes**
 
-  * **Sol**: Para enviar sólo 3 mensajes de ping usamos el comando ping con el argumento -c 3. Hay que situarse sobre PC1, ejecutar el comando *ping ip-pc2 -c 3* y tomar el pantallazo
+6. Observa para este paquete el **campo Padding**. ¿Qué longitud tiene? ¿Qué crees que significa este campo?
 
-8. Abre con **wireshark** la captura que has realizado y saca un **pantallazo** donde se vean claramente  
-todos los paquetes que han circulado por la subred
 
-### Parte III: Enrutamiento
+## 2. Generación de tráfico Ethernet y análisis de la captura de tráfico
 
-1. Arranca **Netgui** y crea un **escenario** como el que se muestra en esta imagen, usando la nomenclatura  definida en la parte anterior: añade a **cada PC** un **sufijo con tus iniciales**, y lo mismo para los **rúters**.  En el caso de nuestro estudiante Antonio González Márquez, el escenario quedaría así:
+Descarga este **escenario de red** para **NetGUI**: [lab-p1.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/lab-p1.zip). Descomprímelo dentro de la **carpeta AI/P1**. Se te creará un nuevo directorio llamado **lab-p1**
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-ii/ruter-01.png)  
+**Arranca NetGUI** y desde al opción **File/Open** abre la carpeta **lab-p1**. Se te cargará un **escenario** que tiene sólo un ordenador: pc1. **Añade** el resto de elementos que se muestran en este **diagrama** (usando exactamente los mismos nombres)
 
-**IMPORTANTE**: Respeta la numeración tanto en los PCs como en los Rúters (en indiferenet en los hubs)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/netgui-01.png)
 
-Obtén un **pantallazo** de tu escenario
+**No arranques** ninguna máquina hasta que no termines de hacer el dibujo. **Guárdalo** (File/Save)
 
-2. ¿Cuantas subredes hay en este escenario?  
+Este escenario **ya está configurado**, de forma que al arrancar las máquinas, se podrán comunicar entre ellas. En las siguientes prácticas aprenderemos a realizar esta configuración nosotros, pero para esta práctica partiremos de uno ya configurado
 
-  * **Sol**: 6
+**Arranca** cada uno de los PCs y el **router**, de uno en uno, esperando que termine de arrancar una máquina para arrancar la siguiente. Observarás que el icono de las máquinas aparece ahora con **dos triángulos azules**, que indican que las máquinas están **ejecutándose**. Al arrancar las máquinas se **configuran** con una **dirección de nivel de red**, una **dirección IP**. El protocolo IP será objeto de estudio del tema siguiente.
 
-3. Crea una **tabla** las **direcciones IP de las subredes** y sus **máscaras**. Define las que tu quieras, PERO  
-deben cumplir con la misma **restricción** que en la parte II: debes usar los **4 primeros dígitos** de tu **DNI** para los 2 primeros bytes de las IP. Así, para el caso del estudiante Antonio González Márquez, todas
-las IP comienzan por 12.34.x.x
+1. Consulta las **direcciones Ethernet** que hay configuradas en cada una de las **interfaces** de las máquinas. Para ello ejecuta el comando **ifconfig**. Ten en cuenta que en **r1** tiene dos interfaces: **eth0** y **eth1**. Apunta las **direcciones Ethernet** de cada **interfaz** y dispositivo.
 
-| Dirección de subred | Máscara de subred |
-|---------------------|-------------------|
-|    ...              |  ...              |
-|    ....             |  .....            |  
+2. **Inicia** una captura en pc3 y otra en pc4. Para ello ejecuta los siguientes comandos
 
-* **Sol**: (Para el caso del estudiante ficticio Antonio González Márquez, con DNI 12345678W)
-
-| Dirección de subred | Máscara de subred |
-|---------------------|-------------------|
-| 12.34.1.0           | 255.255.255.0     |
-| 12.34.2.0           | 255.255.255.0     |
-| 12.34.3.0           | 255.255.255.0     |
-| 12.34.4.0           | 255.255.255.0     |
-| 12.34.5.0           | 255.255.255.0     |
-| 12.34.6.0           | 255.255.255.0     |
-
-
-4. Asigna a todas las interfaces de los PCs y los rúters una dirección IP. Escríbelo
-en la siguiente tabla:
-
-| Nombre máquina | IP  | Interfaz |
-|----------------|-----|----------|
-| pc1-xxx        |     | eth0     |
-| pc2-xxx        |     | eth0     |
-| pc3-xxx        |     | eth0     |
-| pc4-xxx        |     | eth0     |
-| pc5-xxx        |     | eth0     |
-| pc6-xxx        |     | eth0     |
-| r1-xxx         |     | eth0     |
-| r1-xxx         |     | eth1     |
-| r2-xxx         |     | eth0     |
-| r2-xxx         |     | eth1     |
-| r2-xxx         |     | eth2     |
-| r3-xxx         |     | eth0     |
-| r3-xxx         |     | eth1     |
-| r4-xxx         |     | eth0     |
-| r4-xxx         |     | eth1     |
-| r4-xxx         |     | eth2     |
-
-* **Sol**: (Para el caso del estudiante ficticio Antonio González Márquez, con DNI 12345678W)
-
-| Nombre máquina | IP  | Interfaz |
-|----------------|-----|----------|
-| pc1-agm        | 12.34.2.1    | eth0     |
-| pc2-agm        | 12.34.2.2    | eth0     |
-| pc3-agm        | 12.34.1.3    | eth0     |
-| pc4-agm        | 12.34.4.4    | eth0     |
-| pc5-agm        | 12.34.6.5    | eth0     |
-| pc6-agm        | 12.34.5.6    | eth0     |
-| r1-agm         | 12.34.1.11   | eth0     |
-| r1-agm         | 12.34.2.11   | eth1     |
-| r2-agm         | 12.34.1.12   | eth0     |
-| r2-agm         | 12.34.3.12   | eth1     |
-| r2-agm         | 12.34.4.12   | eth2     |
-| r3-agm         | 12.34.2.13   | eth0     |
-| r3-agm         | 12.34.3.13   | eth1     |
-| r4-agm         | 12.34.3.14   | eth0     |
-| r4-agm         | 12.34.5.14   | eth1     |
-| r4-agm         | 12.34.6.14   | eth2     |
-
-5. Para configurar las direcciones IP de forma persistente, ¿Qué fichero  
-de configuración hay que usar?  
-
-  * **Sol**: /etc/networking/interfaces
-
-6. ¿Qué comando hay que utilizar para hacer que los cambios sean efectivos?
-
-  * **Sol**:  /etc/init.d/networking restart
-
-7. **Configura** de forma **persistente** las IPs de **TODAS** las máquinas,  
-  tanto de los PCs como de los rúters. Escribe para cada máquina el **contenido  
-  del fichero de configuración** (el indicado en la pregunta 5)
-
-* **Sol**: (Para el caso del estudiante ficticio Antonio González Márquez, con DNI 12345678W)
+En **pc3**:
 
 ```
-#-- pc1-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.2.1
-    netmask 255.255.255.0
+pc3:~# tcpdump -i eth0 -s 0 -w /hosthome/pc3.cap
 ```
 
-```
-#--pc2-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.2.2
-    netmask 255.255.255.0
-```
+En **pc4:**
 
 ```
-#-- pc3-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.1.3
-    netmask 255.255.255.0
+pc4:~# tcpdump -i eth0 -s 0 -w /hosthome/pc4.cap
 ```
 
-```
-#-- pc4-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.4.4
-    netmask 255.255.255.0
-```
+Ahora vas a **generar tráfico** de la siguiente forma: **pc1** va a enviar una **trama Ethernet** a **pc2** y pc2 va a responder. Para ello **ejecuta en pc1**:
 
 ```
-#-- pc5-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.6.5
-    netmask 255.255.255.0
+pc1:~# arping -c 1 00:07:e9:22:22:22
 ```
 
-```
-#-- pc6-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.5.6
-    netmask 255.255.255.0
-```
+Donde:
 
-```
-#-- r1-agm
-auto eth0 
-iface eth0 inet static
-  address 12.34.1.11
-  netmask 255.255.255.0
+* La **dirección Ethernet** que estamos utilizando (00:07:e9:22:22:22) es la **dirección Ethernet** destinataria de las tramas, en este caso la de **pc2**.
 
-auto eth1
-iface eth1 inet static
-  address 12.34.2.11  
-  netmask 255.255.255.0
-```
+* La opción -c 1 hace que *arping* envı́e un **único paquete** a la máquina pc2 y que ésta le responda
 
-```
-#-- r2-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.1.12
-    netmask 255.255.255.0
+Interrumpe las capturas pulsando *Ctrl+C* en cada una de las ventanas de **pc3** y **pc4**
 
-auto eth1
-iface eth1 inet static
-    address 12.34.3.12
-    netmask 255.255.255.0
+**Analiza** las **tramas Ethernet** que aparecen en ambas capturas. Para cada paquete indica:  
 
-auto eth2
-iface eth2 inet static
-    address 12.34.4.12
-    netmask 255.255.255.0
-```
+(a) Dirección Ethernet origen  
 
-```
-#-- r3-agm
-auto eth0
-iface eth0 inet static
-  address 12.34.2.13
-  netmask 255.255.255.0
+(b) Dirección Ethernet destino  
 
-auto eth1
-iface eth1 inet static
-    address 12.34.3.13
-    netmask 255.255.255.0
-```
+(c) ¿Qué ocurre en la captura de pc4?  
 
-```
-#-- r4-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.3.14
-    netmask 255.255.255.0
+(d) ¿Qué crees que se hubiera capturado en las interfaces de pc1(eth0), pc2(eth0), r1(eth0), r1(eth1) y
+pc5(eth0) si hubiéramos arrancado también tcpdump en dichas interfaces? ¿Por qué?  
 
-auto eth1
-iface eth1 inet static
-    address 12.34.6.14
-    netmask 255.255.255.0
+(e) Indica qué máquinas reciben la primera trama capturada y qué máquinas la procesan y se la entregan al
+protocolo de nivel superior
 
-auto eth2
-iface eth2 inet static
-    address 12.34.5.14
-    netmask 255.255.255.0
-```
+(f) Indica qué máquinas reciben la segunda trama capturada y qué máquinas la procesan y se la entregan al
+protocolo de nivel superior
 
+(g) Si la primera trama llevara como dirección destino **ff:ff:ff:ff:ff:ff** indica qué máquinas recibirı́an dicha trama y qué máquinas se la entregarı́an al protocolo de nivel superior
 
-8. Una vez configuradas sólo las direcciones IP (todavía no están las tablas
-  de enrutamiento), contesta a las siguientes preguntas:  
-  * 8.1: ¿Existe conectividad entre pc1 y pc2?  
-    * si
-  * 8.2: ¿Existe conectividad entre pc1 y pc6?
-    * no
+3. Supón qué ocurrirı́a si se enviara una trama Ethernet de pc4 a pc5 y se capturara el tráfico en las siguientes
+interfaces: pc1(eth0) y r1(eth1). Realiza la prueba y comprueba si tus suposiciones son ciertas
 
-9. **Configura** de forma **persistente** la **tabla de enrutamiento** de **pc1** para que se  
-pueda conectar con **pc3** y que los paquetes destinados a máquinas de otras subredes  
-vayan a través del **ruter r3**. Escribe el fichero de configuración
+4. Supón qué ocurrirı́a si se enviara una trama Ethernet de pc1 a pc4 y se capturara el tráfico en pc2(eth0) y en
+pc5(eth0). Realiza la prueba y comprueba si tus suposiciones son ciertas
 
-* **Sol**:
-
-```
-#-- pc1-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.2.1
-    netmask 255.255.255.0
-    up route add -net 12.34.1.0 netmask 255.255.255.0 gw 12.34.2.11
-    gateway 12.34.2.13
-```
-
-10. **Configura** de forma **persistente** la tabla de enrutamiento de **pc3** para que exista  
-conectividad con pc1. Escribe el fichero de configuración
-
-* **Sol**: 
-
-```
-#-- pc3-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.1.3
-    netmask 255.255.255.0
-    gateway 12.34.1.11
-```
-
-
-11. **Configura** las tablas de encaminamiento necesarias para que haya conectividad entre  
-pc1 y pc6. Los paquetes de pc1 a pc6 deben seguir la ruta pc1 -> r1 -> r2 -> r4 -> p6  Y los
-paquetes de pc6 a pc1 deben seguir esta otra: pc6 -> r4 -> r3 -> pc1. Escribe los ficheros de  
-configuración de las máquinas que hayas modificado para lograrlo
-
-* **Sol**:
-
-```
-#-- pc1-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.2.1
-    netmask 255.255.255.0
-    up route add -net 12.34.1.0 netmask 255.255.255.0 gw 12.34.2.11
-    up route add -net 12.34.5.0 netmask 255.255.255.0 gw 12.34.2.11
-    gateway 12.34.2.13
-```
-```
-#-- r1-agm
-auto eth0 
-iface eth0 inet static
-  address 12.34.1.11
-  netmask 255.255.255.0
-  gateway 12.34.1.12
-
-auto eth1
-iface eth1 inet static
-  address 12.34.2.11  
-  netmask 255.255.255.0
-```
-```
-#-- r2-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.1.12
-    netmask 255.255.255.0
-
-auto eth1
-iface eth1 inet static
-    address 12.34.3.12
-    netmask 255.255.255.0
-    gateway 12.34.3.14
-
-auto eth2
-iface eth2 inet static
-    address 12.34.4.12
-    netmask 255.255.255.0
-```
-
-```
-#-- r4-agm
-auto eth0
-iface eth0 inet static
-    address 12.34.3.14
-    netmask 255.255.255.0
-    gateway 12.34.3.13
-
-auto eth1
-iface eth1 inet static
-    address 12.34.6.14
-    netmask 255.255.255.0
-
-auto eth2
-iface eth2 inet static
-    address 12.34.5.14
-    netmask 255.255.255.0
-```
-
-12. Ejecuta el comando traceroute en pc1 con destino pc6. Toma un pantallazo del resultado
-
-* **Sol**: 
-
-```
-pc1-agm:~# traceroute 12.34.5.6
-traceroute to 12.34.5.6 (12.34.5.6), 64 hops max, 40 byte packets
- 1  12.34.2.11 (12.34.2.11)  10 ms  0 ms  0 ms
- 2  12.34.3.12 (12.34.3.12)  23 ms  0 ms  0 ms
- 3  12.34.3.14 (12.34.3.14)  0 ms  0 ms  0 ms
- 4  12.34.5.6 (12.34.5.6)  9 ms  0 ms  0 ms
-pc1-agm:~#
-```
-
-13. Ejecuta el comando traceroute en pc6 con destino pc1. Toma un pantallazo del resultado
-
-* **Sol**:
-
-```
-pc6-agm:~# traceroute 12.34.2.1
-traceroute to 12.34.2.1 (12.34.2.1), 64 hops max, 40 byte packets
- 1  12.34.5.14 (12.34.5.14)  7 ms  0 ms  0 ms
- 2  * * *
- 3  12.34.2.1 (12.34.2.1)  41 ms  1 ms  0 ms
-pc6-agm:~#
-```
-
-14. Al ejecutar el traceroute anterior, ¿Se obtienen las IPs de los dos ruters intermdios?  
-  En caso de que no sea así, ¿Qué modificación debes realizar para que sí aparezcan?  
-
-  * **Sol**: No se obtiene la ip de r3, ya que no está configurada su tabla de enrutamiento para comunicarse con pc6. Se debe configurar así:
-
-```
-#-- r3-agm
-auto eth0
-iface eth0 inet static
-  address 12.34.2.13
-  netmask 255.255.255.0
-
-auto eth1
-iface eth1 inet static
-    address 12.34.3.13
-    netmask 255.255.255.0
-    gateway 12.34.3.14
-```
-
-15. Lanza una captura de tráfico desde r2(eth1) en el fichero **captura2-xxx.cap** donde xxx es el sufijo con tus iniciales. Ejecuta el comando traceroute desde pc1 a pc6. Abre la captura con  
-**wireshark** y responde a las siguientes preguntas:
-
-  * 15.1: ¿Cuantos paquetes se han capturado?  
-    * **Sol**: 18 (Sin contar los ARP)   
-
-  * 15.2: Indica cuál es el TTL de cada uno de ellos  
-    * **Sol**:  3 con TTL=2, 3 con TTL=1, y el resto con TTL >=63
-
-## Recursos
-
-https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Practica-1:-Ethernet
