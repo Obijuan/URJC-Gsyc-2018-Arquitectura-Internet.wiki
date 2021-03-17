@@ -66,8 +66,7 @@ están usando, y clasifícalos por niveles según la **arquitectura TCP/IP**
 
 6. Analiza la trama número 8
 
-* 6.1: ¿Cuántos dato útiles (bytes) se transportan en el protocolo  
-de último nivel?  
+* 6.1: ¿Cuántos dato útiles (bytes) se transportan en el protocolo de último nivel?  
   
 * 6.2: ¿Qué mensaje se está enviando?  
 
