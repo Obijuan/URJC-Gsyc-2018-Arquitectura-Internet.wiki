@@ -31,7 +31,7 @@
 Ficheros que debes **descargar** para realizar los ejercicios:
 
 * **Captura 1**: [evp1-captura1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P1/Download/evp1-captura1.cap)
-* **Escenario de red**: lab-p1.zip
+* **Escenario de red**: [ev-p1.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P1/Download/ev-p1.zip)
 
 ## 1. Analisis de ficheros de captura de tráfico
 
