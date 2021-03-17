@@ -83,70 +83,36 @@ de último nivel?
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P1/Images/Ej2-01.png)
 
----------------
+2. **Arranca** todas las máquinas, y **adjunta otro pantallazo** de tu escritorio en el que se pueda ver NETGUI y todas las consolas abiertas a su alrededor
 
-**Arranca NetGUI** y desde al opción **File/Open** abre la carpeta **lab-p1**. Se te cargará un **escenario** que tiene sólo un ordenador: pc1. **Añade** el resto de elementos que se muestran en este **diagrama** (usando exactamente los mismos nombres)
+3. Obtén la dirección física de la interfaz de red de PC1. Muestra un pantallazo del terminal con el comando que has usado e indica exactamente dónde se puede ver esta dirección
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/netgui-01.png)
+4. Haz una **tabla** con las direcciones físicica de TODAS las interfaces de red que aparecen en el escenario
 
-**No arranques** ninguna máquina hasta que no termines de hacer el dibujo. **Guárdalo** (File/Save)
+5. Indica si existe alguna máquina que tenga más de una dirección física
 
-Este escenario **ya está configurado**, de forma que al arrancar las máquinas, se podrán comunicar entre ellas. En las siguientes prácticas aprenderemos a realizar esta configuración nosotros, pero para esta práctica partiremos de uno ya configurado
+6. Captura el trafico que ven los ordenadores PC3 y PC4. Utiliza el comando necesario para que se empiece la captura en dichos ordenadores y se guarde en los ficheros **evp1-cap-pc3.cap** y **evp1-pc4.cap** en el **directorio personal** de tu ordenador. Adjunta una captura de los terminales de pc3 y pc4 una vez que se ha iniciado la captura
 
-**Arranca** cada uno de los PCs y el **router**, de uno en uno, esperando que termine de arrancar una máquina para arrancar la siguiente. Observarás que el icono de las máquinas aparece ahora con **dos triángulos azules**, que indican que las máquinas están **ejecutándose**. Al arrancar las máquinas se **configuran** con una **dirección de nivel de red**, una **dirección IP**. El protocolo IP será objeto de estudio del tema siguiente.
+7. Desde PC1 usa el comando `arping -c 1 <dir ethernet pc2>`, donde *\<dir ethernet pc2\>* es la **dirección física** de la interfaz de red de PC2. Muestra un pantallazo del terminal con el resultado de su ejecución
 
-1. Consulta las **direcciones Ethernet** que hay configuradas en cada una de las **interfaces** de las máquinas. Para ello ejecuta el comando **ifconfig**. Ten en cuenta que en **r1** tiene dos interfaces: **eth0** y **eth1**. Apunta las **direcciones Ethernet** de cada **interfaz** y dispositivo.
+8. Interrumpe las capturas de pc3 y pc4. Abre los ficheros evp1-cap-pc3.cap y evp1-cap-pc4.cap con wireshark y envía una captura de pantalla de cada uno de ellos, donde se pueden ver el resultado que has obtenido
 
-2. **Inicia** una captura en pc3 y otra en pc4. Para ello ejecuta los siguientes comandos
+9. **Analiza** las **tramas Ethernet** que aparecen en ambas capturas. Para cada paquete indica:  
+  * (a) Dirección Ethernet origen  
+  * (b) Dirección Ethernet destino  
 
-En **pc3**:
-
-```
-pc3:~# tcpdump -i eth0 -s 0 -w /hosthome/pc3.cap
-```
-
-En **pc4:**
-
-```
-pc4:~# tcpdump -i eth0 -s 0 -w /hosthome/pc4.cap
-```
-
-Ahora vas a **generar tráfico** de la siguiente forma: **pc1** va a enviar una **trama Ethernet** a **pc2** y pc2 va a responder. Para ello **ejecuta en pc1**:
-
-```
-pc1:~# arping -c 1 00:07:e9:22:22:22
-```
-
-Donde:
-
-* La **dirección Ethernet** que estamos utilizando (00:07:e9:22:22:22) es la **dirección Ethernet** destinataria de las tramas, en este caso la de **pc2**.
-
-* La opción -c 1 hace que *arping* envı́e un **único paquete** a la máquina pc2 y que ésta le responda
-
-Interrumpe las capturas pulsando *Ctrl+C* en cada una de las ventanas de **pc3** y **pc4**
-
-**Analiza** las **tramas Ethernet** que aparecen en ambas capturas. Para cada paquete indica:  
-
-(a) Dirección Ethernet origen  
-
-(b) Dirección Ethernet destino  
-
-(c) ¿Qué ocurre en la captura de pc4?  
-
-(d) ¿Qué crees que se hubiera capturado en las interfaces de pc1(eth0), pc2(eth0), r1(eth0), r1(eth1) y
-pc5(eth0) si hubiéramos arrancado también tcpdump en dichas interfaces? ¿Por qué?  
-
-(e) Indica qué máquinas reciben la primera trama capturada y qué máquinas la procesan y se la entregan al
+10. Explica lo que ocurre en la captura de pc4
+  
+11. Analiza la captura desde PC3
+  * (a) Indica qué máquinas reciben la primera trama capturada y qué máquinas la procesan y se la entregan al
 protocolo de nivel superior
-
-(f) Indica qué máquinas reciben la segunda trama capturada y qué máquinas la procesan y se la entregan al
+  * Indica qué máquinas reciben la segunda trama capturada y qué máquinas la procesan y se la entregan al
 protocolo de nivel superior
+  * Si la primera trama llevara como dirección destino **ff:ff:ff:ff:ff:ff** indica qué máquinas recibirı́an dicha trama y qué máquinas se la entregarı́an al protocolo de nivel superior
 
-(g) Si la primera trama llevara como dirección destino **ff:ff:ff:ff:ff:ff** indica qué máquinas recibirı́an dicha trama y qué máquinas se la entregarı́an al protocolo de nivel superior
+12. Indica qué ocurre si se envía una trama Ethernet de pc4 a pc5 y se capturara el tráfico en las siguientes
+interfaces: pc1(eth0) y r1(eth1)
 
-3. Supón qué ocurrirı́a si se enviara una trama Ethernet de pc4 a pc5 y se capturara el tráfico en las siguientes
-interfaces: pc1(eth0) y r1(eth1). Realiza la prueba y comprueba si tus suposiciones son ciertas
-
-4. Supón qué ocurrirı́a si se enviara una trama Ethernet de pc1 a pc4 y se capturara el tráfico en pc2(eth0) y en
-pc5(eth0). Realiza la prueba y comprueba si tus suposiciones son ciertas
+13. Indica qué ocurrirı́a si se envía una trama Ethernet de pc1 a pc4 y se capturara el tráfico en pc2(eth0) y en
+pc5(eth0)
 
