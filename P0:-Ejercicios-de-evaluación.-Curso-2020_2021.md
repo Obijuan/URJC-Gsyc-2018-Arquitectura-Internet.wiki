@@ -23,7 +23,8 @@
 
 Ficheros que debes **descargar** para realizar los ejercicios:
 
-* [evp0.tgz](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P0/Download/evp0.tgz)
+* [evp0.tgz](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P0/Download/evp0.tgz): Fichero usado en el apartado 7
+
 
 ## Mi máquina virtual en NETGUI
 
