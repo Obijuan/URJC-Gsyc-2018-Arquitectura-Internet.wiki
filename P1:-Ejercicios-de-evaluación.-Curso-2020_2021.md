@@ -77,10 +77,9 @@ de último nivel?
 
 ## 2. Generación de tráfico Ethernet y análisis de la captura de tráfico
 
-Abre el escenario proporcionado con **NetGUI**. Se trata de un escenario que **ya está configurado**, y que sólo contiene un único ordenador: pc1
+**Abre el escenario** proporcionado con **NetGUI**. Se trata de un escenario que **ya está configurado**, y que sólo contiene un único ordenador: pc1
 
-1. Crea un escenario como el indicado en esta figura, PERO cambia el nombre del PC **xxx** por **tus iniciales**. Así, si tu nombre fuese Antonio Gonzalez Martínez este PC debería llamarse **agm**. **No arranques** ninguna máquina hasta que no termines de hacer el dibujo. 
-Una vez finalizado haz una **captura de pantalla** de NETGUI con tu escenario y **adjúntala** somo solución a este apartado
+1. **Completa el escenario** para que sea igual al mostrado en la figura, PERO cambia el nombre del PC **xxx** por **tus iniciales**. Así, si tu nombre fuese Antonio Gonzalez Martínez este PC debería llamarse **agm**. **No arranques** ninguna máquina hasta que no termines de hacer el dibujo. Una vez finalizado haz una **captura de pantalla** de NETGUI con tu escenario y **adjúntala** somo solución a este apartado
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P1/Images/Ej2-01.png)
 
