@@ -82,7 +82,14 @@ de último nivel?
 
 ## 2. Generación de tráfico Ethernet y análisis de la captura de tráfico
 
-Descarga este **escenario de red** para **NetGUI**: [lab-p1.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/lab-p1.zip). Descomprímelo dentro de la **carpeta AI/P1**. Se te creará un nuevo directorio llamado **lab-p1**
+Abre el escenario proporcionado con **NetGUI**. Se trata de un escenario que **ya está configurado**, y que sólo contiene un único ordenador: pc1
+
+1. Crea un escenario como el indicado en esta figura, PERO cambia el nombre del PC **xxx** por **tus iniciales**. Así, si tu nombre fuese Antonio Gonzalez Martínez este PC debería llamarse **agm**. **No arranques** ninguna máquina hasta que no termines de hacer el dibujo. 
+Una vez finalizado haz una **captura de pantalla** de NETGUI con tu escenario y **adjúntala** somo solución a este apartado
+
+(Captura)
+
+---------------
 
 **Arranca NetGUI** y desde al opción **File/Open** abre la carpeta **lab-p1**. Se te cargará un **escenario** que tiene sólo un ordenador: pc1. **Añade** el resto de elementos que se muestran en este **diagrama** (usando exactamente los mismos nombres)
 
