@@ -6,7 +6,7 @@
 
 ## Contenido
 
-1. [Análisis de ficheros de captura de tráfico](#1-analisis-de-ficheros-de-captura-de-tr%C3%A1fico)  
+1. [Análisis de ficheros de captura de tráfico](#parte-1-analisis-de-ficheros-de-captura-de-tr%C3%A1fico)  
 2. [Generación de tráfico Ethernet y análisis de la captura de tráfico](#2-generaci%C3%B3n-de-tr%C3%A1fico-ethernet-y-an%C3%A1lisis-de-la-captura-de-tr%C3%A1fico)
 
 # Ejercicios de Evaluación. P1: Protocolos y Ethernet
