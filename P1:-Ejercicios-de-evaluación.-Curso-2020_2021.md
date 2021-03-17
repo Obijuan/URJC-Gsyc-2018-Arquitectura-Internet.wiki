@@ -41,78 +41,45 @@ Ficheros que debes **descargar** para realizar los ejercicios:
 
 1. ¿Cuantas tramas se han capturado en total?  
 
-2. 
+2. Accede a la trama capturada a los **14.711630** segundos. Indica qué **protocolos**
+se usan y a **qué nivel** de la **arquitectura TCP/IP** corresponden
+
+3. Seguimos con la misma trama anterior, capturada a los **14.711630** segundos y
+responde a las siguientes preguntas:   
+  * 3.1: ¿Cuantos bytes se envía por el cable físico? (Sin contar el preámbulo y el CRC)  
+   
+* 3.2. ¿Y contando el CRC?
+
+* 3.3. ¿Cuantos bytes tiene la cabecera del protocolo Ethernet?  
+
+* 3.4. ¿Cuántos bytes tiene la cabecera del protocolo IP? (si lo usa)  
+
+* 3.5. ¿Cuántos bytes tiene la cabecera del protocolo TCP? (si lo usa)  
+
+4. Usando la misma trama anterior, responde las siguientes preguntas:  
+
+  * 4.1: ¿Cuál es la dirección física de la máquina que recibe la trama?  
+    
+  * 4.2: ¿Cuá es la dirección física de la máquina que envía la trama?  
+   
+  * 4.3: ¿Cuál es el valor del campo *Type* de esta trama ethernet?  
+   
+
+5. Analiza **todas** las tramas y escribe todos los protocolos diferentes que veas que se  
+están usando, y clasifícalos segun  niveles según la **arquitectura TCP/IP**  
+
+
+6. Analiza la trama número 8
+
+* 6.1: ¿Cuántos dato útiles (bytes) se transportan en el protocolo  
+de último nivel?  
+  
+* 6.2: ¿Qué mensaje se está enviando?  
+
+7. Analiza todas las tramas. Localiza todas las máquinas que hay e indica para cada una de ellas su **dirección física** y su **dirección de red**
 
 ---------
 
-
-### 1.1. Captura-1
-
-**Abre** el fichero de captura P1-cap1.cap con [wireshark](https://www.wireshark.org/) y **responde** a las siguientes preguntas:
-
-1. ¿Cuantas tramas se han capturado en total?
-
-2. Pincha en la **trama 1**. Vamos a hacer un recordatorio de lo que significa cada campo, de izquierda a derecha
-
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/wireshark-01.png)
-
-
-  * **No**: Número de trama según orden de captura. El **1** indica que esta ha sido la **primera trama** capturada
-
-  * **Time**:  Tiempo en **segundos** que ha pasado desde que se capturó el primer paquete. Como es el primer paquete, su valor es **0** segundos. El segundo paquete muestra 0.004014 segundos. Significa que la trama 2 se ha capturado 4.014ms después de la primera
-
-  * **Source**: Dirección origen del paquete. Esta dirección **depende del nivel**. En este caso muestra la dirección origen a **nivel de red** (Dirección IP). Pero en los ejemplos de la sesión anterior vimos cómo aquí se mostraba la **dirección física** (Ethernet)
-
-  * **Destination**: Dirección destino del paquete. Esta dirección depende del nivel. En este caso muestra la dirección destino a **nivel de red** (Dirección IP)
-
-  * **Protocol**: Protocolo de **más alto nivel** reconocido dentro del paquete
-
-  * **Length**: Longitud total de la trama capturada, en **bytes**, **sin contar** el campo CRC (4 bytes). El campo CRC se queda a nivel físico. La tarjeta de red sólo devuelve al nivel superior las tramas recibidas correctamente, cuyo CRC es ok. Si fuese incorrecto, se descartan
-
-  * **Info**: Resumen de la información más importante contenida en los **protocolos** reconocidos en el paquete
-
-Con la **primera trama seleccionada**, observa en el panel central de **wireshark** los detalles de los protocolos para ese paquete. Indica qué protocolos se usan y a qué **nivel** de la **arquitectura TCP/IP** corresponden
-
-3. En el **panel central** de wireshark se muestra información sobre los protocolos. En el **panel inferior** se puede ver la información de la **trama en crudo**: esos son todos los bytes que han pasado por el cable. Con la trama 1 seleccionada, pinchar en **Frame** en el panel central. En el panel inferio se selecciona todos los bytes que componen la trama. En este nivel no se muestra información sobre ningún protocolo, sólo de la trama en crudo ¿Cuantos bytes tiene la trama 1?
-
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/wireshark-02.png)
-
-4. En el panel central, debajo de **Frame** vemos las **cabeceras** de los **protocolos reconocidos**, empezando por el de **menor nivel**: Ethernet y siguiendo con los de **niveles superiores**. ¿Cuántos bytes tiene la cabecera del protocolo **Ethernet** de la trama 1? ¿y los del protocolo **IP**? ¿Y los de **TCP**?
-
-5. Con la **trama 1** seleccionada, despliga la pestaña del **protocolo Ethernet**. Indica qué campos observas en la **cabecera de Ethernet** y comprueba si la longitud de estos campos se corresponde con lo que hemos visto en la parte de teoría. Apunta los valores de los campos  
-
-
-6. Pulsa sobre el campo *Type* de la **cabecera Ethernet** y observa cómo en la zona del Panel inferior se colorea dicho valor. Observa que wireshark interpreta el valor de **Type** 0x0800 como el código asociado al **protocolo IP**. ¿Qué significa que el valor del campo Type se corresponda con el código asociado al protocolo IP?
-
-7. Observa que en las capturas **NO** aparece ni el **preámbulo**, ni el **comienzo de trama**. El hardware de la tarjeta Ethernet elimina estos campos, pues no forman parte propiamente de la trama Ethernet. Fı́jate en que tampoco aparece el **CRC**: el hardware de la tarjeta Ethernet comprueba que es correcto y lo elimina también de la trama. Si no fuera correcto descartarı́a la trama y no aparecerı́a en la captura.
-
-8. Selecciona el **segundo paquete** y observa en el **Panel central** de *wireshark* los detalles de los **protocolos** para ese paquete. Indica qué protocolos se usan en ese segundo paquete y a **qué nivel** de la **arquitectura TCP/IP** corresponden dichos protocolos
-
-9. Con el **segundo paquete** seleccionado, despliega la pestaña que se corresponde con el **protocolo Ethernet**. Indica qué **campos** observas en la **cabecera de Ethernet**. A la vista de los valores de estos campos indica si crees que este segundo paquete lo envı́a la misma máquina que envı́a el primer paquete
-
-10. Fı́jate en la **longitud** del primer paquete que aparece en su columna Length del Panel 1. Dicha longitud hace referencia a la **longitud de toda la trama Ethernet** SIN el CRC. Para calcular la **longitud** de toda la trama Ethernet habrı́a que **sumar** a la columna Length de una trama los **4 bytes del CRC** que no aparecen en la trama capturada. ¿Crees que la primera trama lleva **bits de relleno** en Ethernet?
-
-11. Si la columna **Length** de la trama tuviera un valor igual a **60 bytes** (longitud total de la trama igual a 64 bytes: 60 más 4 bytes del CRC) ¿podrı́as decir si dicha trama tiene o no relleno?
-
-12. Observa el paquete **número 42**. Indica qué **protocolos** se usan en ese paquete y a qué **nivel** de la **arquitectura TCP/IP** corresponden
-
-13. Observa el campo **longitud** de la **trama Ethernet** asociada al paquete número **18**. Si la máquina que está enviando esa información hubiese tenido más datos para enviar dentro de la trama 18, explica si hubiera podido incluirlos también en el **campo de datos** de dicha trama.
-
-### 1.2. Captura-2
-
-**Cierra** el fichero de captura *cap1.cap* y **abre** el fichero de captura [cap2.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p1-ethernet/Download/cap2.cap) con **Wireshark** y **responde** a las siguientes preguntas:
-
-1. Teniendo seleccionado el **primer paquete** de la captura, despliega la pestaña que se corresponde con el **protocolo Ethernet**. Indica qué **campos** observas en Ethernet. Apunta los valores de estos campos
-
-2. Fı́jate en el campo *Type*. El valor es diferente al que viste en el fichero de captura anterior. ¿A qué protocolo se refiere este valor?
-
-3. ¿Qué significa el valor del campo **dirección destino Ethernet** que aparece en ese primer paquete?
-
-4. Fı́jate en el campo **longitud** de la primera trama. ¿Cuánto es la **longitud total** de la trama contando el **CRC**?
-
-5. En este caso, el paquete es un mensaje del **protocolo ARP** que va encapsulado dentro de **Ethernet**. Todos los mensajes del protocolo ARP tienen la misma longitud, **28 bytes**. La cabecera de Ethernet ocupa **14 bytes** y el **CRC** 4 bytes. Por tanto la longitud total de la trama serı́a **46 bytes** y será necesario introducir **relleno** para alcanzar la longitud de **trama mı́nima** en Ethernet (64 bytes). El relleno deberı́a ser **18 bytes**
-
-6. Observa para este paquete el **campo Padding**. ¿Qué longitud tiene? ¿Qué crees que significa este campo?
 
 
 ## 2. Generación de tráfico Ethernet y análisis de la captura de tráfico
