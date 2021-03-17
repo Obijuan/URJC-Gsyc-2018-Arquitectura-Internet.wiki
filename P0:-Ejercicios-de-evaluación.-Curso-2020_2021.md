@@ -23,7 +23,7 @@
 
 * **Fichero para realizar el apartado 7**: [evp0.tgz](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P0/Download/evp0.tgz)
 
-## Mi máquina virtual en NETGUI
+## Ejercicios
 
 1. **Crea** en NETGUI un **escenario** formado por **un único ordenador**, cuyo nombre debe contener las **3 letras de tus iniciales**. Por ejemplo, el estudiante Antonio González Marquez creará un escenario con un ordenador llamado **agm**. Adjunta una captura de pantalla en la que se vea Netgui con el escenario creado
 
