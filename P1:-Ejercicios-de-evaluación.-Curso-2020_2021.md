@@ -22,11 +22,9 @@
 * ⚠️ **Advertencia**: Incluye claramente en el documento de tu respuesta tus datos personales, así como **toda la información solicitada** en
   cada pregunta (pantallazos, comandos, justificaciones, etc.). De lo contrario, la respuesta no puntuará.
 
-* 🗓️ **Fecha tope de entrega**: *xxxxx-xxx-xxxx*.
-
 ### Descargas
 
-* **Guión de la práctica en PDF**: TODO (opcional) (es lo mismo de esta wiki)
+* **Guión de la práctica en PDF**: [evp1.pdf]() (opcional) (es lo mismo de esta wiki)
 
 Ficheros que debes **descargar** para realizar los ejercicios:
 
