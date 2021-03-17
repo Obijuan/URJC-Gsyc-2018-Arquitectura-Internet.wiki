@@ -88,7 +88,7 @@ están usando, y clasifícalos por niveles según la **arquitectura TCP/IP**
 
 5. Indica si existe alguna máquina que tenga más de una dirección física
 
-6. Captura el trafico que ven los ordenadores PC3 y PC4. Utiliza el comando necesario para que se empiece la captura en dichos ordenadores y se guarde en los ficheros **evp1-cap-pc3.cap** y **evp1-pc4.cap** en el **directorio personal** de tu ordenador. Adjunta una captura de los terminales de pc3 y pc4 una vez que se ha iniciado la captura
+6. **Captura el trafico** que ven los ordenadores PC3 y PC4. Utiliza el comando necesario para que se empiece la captura en dichos ordenadores y se guarde en los ficheros **evp1-cap-pc3.cap** y **evp1-pc4.cap** en el **directorio personal** de tu ordenador. Adjunta una captura de los terminales de pc3 y pc4 una vez que se ha iniciado la captura
 
 7. Desde PC1 usa el comando `arping -c 1 <dir ethernet pc2>`, donde *\<dir ethernet pc2\>* es la **dirección física** de la interfaz de red de PC2. Muestra un pantallazo del terminal con el resultado de su ejecución
 
