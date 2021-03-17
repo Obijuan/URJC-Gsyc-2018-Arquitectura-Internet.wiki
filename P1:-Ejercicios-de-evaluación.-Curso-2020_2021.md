@@ -84,7 +84,7 @@ están usando, y clasifícalos por niveles según la **arquitectura TCP/IP**
 
 3. Obtén la dirección física de la interfaz de red de PC1. Muestra un pantallazo del terminal con el comando que has usado e indica exactamente dónde se puede ver esta dirección
 
-4. Haz una **tabla** con las direcciones físicica de TODAS las interfaces de red que aparecen en el escenario
+4. Haz una **tabla** con las direcciones físicas de **TODAS** las interfaces de red que aparecen en el escenario
 
 5. Indica si existe alguna máquina que tenga más de una dirección física
 
