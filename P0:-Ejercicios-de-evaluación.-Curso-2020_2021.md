@@ -37,7 +37,7 @@
 
 6. Guarda el fichero y sal del editor. Cópialo a tu **máquina real** y ábrelo con un editor de texto gráfico (por ejemplo gedit). Explica qué comando has usado para copiar el archivo de la máquina virtual a la real y adjunta una captura de pantalla del editor con el fichero abierto
 
-7. Copia el **fichero evp0.tgz** proporcionado en el directorio enp0 que has creado antes. **Descomprímelo** y muestra todos los ficheros que hay en el directorio. Adjunta una captura de pantalla en la que se vean todos los comandos que has utilizado
+7. Copia el **fichero evp0.tgz** proporcionado en el directorio evp0 que has creado antes. **Descomprímelo** y muestra todos los ficheros que hay en el directorio. Adjunta una captura de pantalla en la que se vean todos los comandos que has utilizado
 
 8. Muestra el contenido del **fichero fich01.txt** desde la consola (sin usar el mcedit). Adjunta una captura del resultado
 
