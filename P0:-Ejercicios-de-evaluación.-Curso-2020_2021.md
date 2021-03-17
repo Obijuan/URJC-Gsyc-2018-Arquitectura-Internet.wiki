@@ -31,16 +31,16 @@ Ficheros que debes **descargar** para realizar los ejercicios:
 
 2. **Arranca la máquina** y muestra una captura de pantalla del terminal una vez que ha finalizado el arranque
 
-3. Entra en el directorio /etc/network y muestra todos los ficheros que hay. Adjunta una captura del terminal con el resultado
+3. Entra en el **directorio /etc/network** y muestra **todos los ficheros** que hay. Adjunta una captura del terminal con el resultado
 
-4. Ve a tu directorio personal y crea el directorio evp0. Copia en ese directorio el fichero /etc/passwd. Desde dentro del directorio evp0 muestra todos los ficheros que hay y adjunta un pantallazo
+4. Ve a tu **directorio personal** y crea el **directorio evp0**. Copia en ese directorio el fichero **/etc/passwd**. Desde dentro del directorio evp0 muestra todos los ficheros que hay y adjunta un pantallazo
 
-5. Abre el fichero passwd que has copiado en el directorio evp0 con el mcedit. Escribe en la primera línea: "¡Hola! Soy xxxx", donde xxx es tu nombre completo. Adjunta un pantallazo
+5. **Abre** el fichero **passwd** que has copiado en el directorio evp0 con el mcedit. Escribe en la primera línea: "¡Hola! Soy xxxx", donde xxx es tu nombre completo. Adjunta un pantallazo
 
-6. Guarda el fichero y sal del editor. Cópialo a tu máquina real y ábrelo con un editor de texto gráfico (por ejemplo gedit). Explica qué comando has usado para copiar el archivo de la máquina virtual a la real y adjunta una captura de pantalla del editor con el fichero abierto
+6. Guarda el fichero y sal del editor. Cópialo a tu **máquina real** y ábrelo con un editor de texto gráfico (por ejemplo gedit). Explica qué comando has usado para copiar el archivo de la máquina virtual a la real y adjunta una captura de pantalla del editor con el fichero abierto
 
-7. Copia el fichero evp0.tgz proporcionado en el directorio enp0 que has creado antes. Descomprímelo y muestra todos los ficheros que hay en el directorio. Adjunta una captura de pantalla en la que se vean todos los comandos que has utilizado
+7. Copia el **fichero evp0.tgz** proporcionado en el directorio enp0 que has creado antes. **Descomprímelo** y muestra todos los ficheros que hay en el directorio. Adjunta una captura de pantalla en la que se vean todos los comandos que has utilizado
 
-8. Muestra el contenido del fichero fich01.txt desde la consola (sin usar el mcedit). Adjunta una captura del resultado
+8. Muestra el contenido del **fichero fich01.txt** desde la consola (sin usar el mcedit). Adjunta una captura del resultado
 
 
