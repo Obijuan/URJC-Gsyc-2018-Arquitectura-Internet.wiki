@@ -19,7 +19,7 @@
 
 ### Descargas
 
-* **Guión de la práctica en PDF**: evp0.pdf (opcional) (es lo mismo de esta wiki)
+* **Guión de la práctica en PDF**: [evp0.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P0/Download/evp0.pdf) (opcional) (es lo mismo de esta wiki)
 
 * **Fichero para realizar el apartado 7**: [evp0.tgz](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P0/Download/evp0.tgz)
 
