@@ -61,7 +61,6 @@ responde a las siguientes preguntas:
   * 4.2: ¿Cuá es la dirección física de la máquina que envía la trama?  
    
   * 4.3: ¿Cuál es el valor del campo *Type* de esta trama ethernet?  
-   
 
 5. Analiza **todas** las tramas y escribe todos los protocolos diferentes que veas que se  
 están usando, y clasifícalos segun  niveles según la **arquitectura TCP/IP**  
@@ -76,10 +75,6 @@ de último nivel?
 
 7. Analiza todas las tramas. Localiza todas las máquinas que hay e indica para cada una de ellas su **dirección física** y su **dirección de red**
 
----------
-
-
-
 ## 2. Generación de tráfico Ethernet y análisis de la captura de tráfico
 
 Abre el escenario proporcionado con **NetGUI**. Se trata de un escenario que **ya está configurado**, y que sólo contiene un único ordenador: pc1
@@ -87,7 +82,7 @@ Abre el escenario proporcionado con **NetGUI**. Se trata de un escenario que **y
 1. Crea un escenario como el indicado en esta figura, PERO cambia el nombre del PC **xxx** por **tus iniciales**. Así, si tu nombre fuese Antonio Gonzalez Martínez este PC debería llamarse **agm**. **No arranques** ninguna máquina hasta que no termines de hacer el dibujo. 
 Una vez finalizado haz una **captura de pantalla** de NETGUI con tu escenario y **adjúntala** somo solución a este apartado
 
-(Captura)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P1/Images/Ej2-01.png)
 
 ---------------
 
