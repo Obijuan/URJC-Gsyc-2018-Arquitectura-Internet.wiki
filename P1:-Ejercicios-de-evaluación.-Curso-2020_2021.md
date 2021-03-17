@@ -61,7 +61,7 @@ responde a las siguientes preguntas:
   * 4.3: ¿Cuál es el valor del campo *Type* de esta trama ethernet?  
 
 5. Analiza **todas** las tramas y escribe todos los protocolos diferentes que veas que se  
-están usando, y clasifícalos segun  niveles según la **arquitectura TCP/IP**  
+están usando, y clasifícalos por niveles según la **arquitectura TCP/IP**  
 
 
 6. Analiza la trama número 8
