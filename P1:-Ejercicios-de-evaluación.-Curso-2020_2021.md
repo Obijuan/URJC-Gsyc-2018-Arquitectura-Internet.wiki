@@ -13,6 +13,8 @@
 
 * ✈️ **Envío**: El envío se realizará a través del espacio de entrega habilitado en el apartado **Evaluación** de la página de la asignatura en Aula Virtual.
 
+* 📅 **Fecha de entrega**: La fecha tope de entrega de estos ejercicios es el **miércoles 31 de marzo de 2021 a las 23:59**.
+
 * 🔧️ **Herramientas software**: Utiliza NetGUI, Wireshark así como las herramientas Linux que se han ido introduciendo en las Prácticas 0 y 1 para contestar las preguntas de cada apartado.
 
 * 📄️ **Formato**: Puedes enviar tus respuestas en un fichero de procesador de textos (LibreOffice
