@@ -7,7 +7,7 @@
 # Ejercicios de Evaluación. P0: Línea de Comandos de Linux
 
 * ✈️ **Envío**: El envío se realizará a través del espacio de entrega habilitado en el apartado **Evaluación** de la página de la asignatura en Aula Virtual.
-* 📅 **Fecha de entrega**: La fecha tope de entrega de estos ejercicios es el **viernes 26 de marzo de 2021 a las 23:59**.
+* 📅 **Fecha de entrega**: La fecha tope de entrega de estos ejercicios es el **miércoles 31 de marzo de 2021 a las 23:59**.
 
 * 🔧️ **Herramientas software**: Utiliza NetGUI y las herramientas Linux que se han ido introduciendo en las Prácticas 0 y 1 para contestar las preguntas de cada apartado.
 
