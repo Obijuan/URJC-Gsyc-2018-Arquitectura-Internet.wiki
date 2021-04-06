@@ -75,7 +75,7 @@ Carga en wireshark el fichero **P3-cap2.cap**
 
 Lanza ahora **NetGUI** y abre el escenario **P3-escenario**. Te aparecerá la siguiente red:
 
-
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Images/Escenario-01.png)
 
 
 
