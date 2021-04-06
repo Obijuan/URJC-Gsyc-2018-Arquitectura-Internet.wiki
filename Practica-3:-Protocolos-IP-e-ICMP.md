@@ -36,10 +36,26 @@ Selecciona el **primer paquete** y despliega los campos de la **cabecera IP**, e
 
 **Responde** a las siguientes preguntas:
 
+1. Cuál es la dirección IP origen y la dirección IP destino del paquete?
+
+2. Crees que las máquinas que se están comunicando son **vecinas** y se están comunicando directamente o crees que lo hacen a través de uno o más **routers** ? Piensa en los argumentos y evidencias que pueden justificar tu respuesta
+
+3. Indica el valor del **campo TTL** para este paquete
+
+4. Indica cuál es la **longitud total** del campo de datos de este datagrama. 
+
+Ahora selecciona el **segundo paquete** de la secuencia mostrada en el archivo de captura
+
+5. Cuál es el valor del **campo TTL** en este caso?
+
+6. Sabiendo que la captura de tráfico se ha realizado en la **máquina destinataria** del paquete, y que inicialmente el paquetelo envío la máquina origen con TTL=128, indica cuántos **routers intermedios** ha atravesado dicho paquete
+
+7. Indica cuál es la **longitud total** del **campo de datos** de este datagrama
+
+8. ¿Qué protocolo de nivel superior a IP debe recibir, en la máquina de destino el mensaje de datos encapsulado dentrodel datagrama?
+
 
 --------
-
-Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten un mismo **medio físico**. Es lo que conocemos como una **red de área local** o una **subred**. Internet se construye mediante la **interconexión** de muchas subredes a través de unos elementos llamados **rúters** (que son también ordenadores)
 
 1. Arranca **Netgui** y construye esta **subred**, formada por los tres odenadores pc1, pc2 y pc3
 
