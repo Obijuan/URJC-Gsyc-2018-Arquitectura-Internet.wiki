@@ -28,7 +28,8 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 * **Captura 1**: [P3-cap1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Download/P3-cap1.cap)
 * **Captura 2**: [P3-cap2.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Download/P3-cap2.cap)  
-* **Escenario de red**: 
+* **Escenario de red**: [P3-escenario.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Download/P3-escenario.zip)  
+* **Información adicional**: [tabla-encaminamiento.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Download/tabla-encaminamiento.pdf). Tabla de encaminamiento, arp, ping y traceroute
 
 ## 1. Análisis de la cabecera IP
 
