@@ -30,7 +30,11 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 ## 1. Análisis de la cabecera IP
 
+Carga en Wireshark el fichero de captura **P3-cap1.cap**
 
+Selecciona el **primer paquete** y despliega los campos de la **cabecera IP**, en la zona donde se muestran los detalles de los protocolos para el paquete que está seleccionado.
+
+**Responde** a las siguientes preguntas:
 
 
 --------
