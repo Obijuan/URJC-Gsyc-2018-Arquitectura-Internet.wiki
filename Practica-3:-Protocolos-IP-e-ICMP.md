@@ -102,4 +102,19 @@ Teniendo en cuenta que **sólo están estas máquinas arrancadas**, responde a l
 
 7. Añade una ruta con el comando `route` en **pc2** para que los datagramas IP que no sean para su propia subred los envíe a traves del router **r3** a otras direcciones (según corresponda en cada caso). Comprueba después que la nueva configuración ha funcionado en **r3**
 
+8. Haz ahora `ping` de **pc2** a **r2(eth2)**. ¿Funciona este ping? ¿Qué entradas de las tablas de encaminamiento se consultan?  
+
+9. Haz `ping` de **pc1** a **pc8**. ¿Por qué no funciona este ping?
+
+10. En función del contenido actual de las tablas de encaminamiento de las máquinas y del **router**, explica qué máquinas de la red **no podrán comunicarse** con el resto, en la situación actual
+
+11. Añade las rutas que consideres necesarias utilizando el comando `route` para que funcione un **ping** de **pc2** a **pc5** y de **pc2** a **pc8**. Ten en cuenta que podrás utilizar rutas de máquinas, rutas de subred o ruta por defecto
+
+12. Indica si crees que con la configuración que has realizado funcionará un **ping** de **pc8** a **pc2** y de **pc9** a **pc2**. Compruébalo
+
+## 4. Configuración de tablas de encaminamiento mediante ficheros de configuración
+
+
+
+
 TODO
