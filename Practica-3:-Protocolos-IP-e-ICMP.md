@@ -71,6 +71,10 @@ Carga en wireshark el fichero **P3-cap2.cap**
 
 3. Estima cuál es el tamaño de la **MTU** de la capa por debajo de IP que está provocando que se realice fragmentación (si es que en verdad se produce fragmentación). Comprueba, para los fragmentos de datagramas que encuentres en la captura, el valor del campo offset de fragmentación. Verifica que los valores permiten reconstruir el datagrama original
 
+## 3. Configuración de tablas de encaminamiento con route
+
+
+
 --------
 
 1. Arranca **Netgui** y construye esta **subred**, formada por los tres odenadores pc1, pc2 y pc3
