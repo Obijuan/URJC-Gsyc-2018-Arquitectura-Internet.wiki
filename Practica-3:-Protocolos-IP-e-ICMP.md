@@ -22,6 +22,12 @@ En esta práctica se aprende a **configurar** las las **tablas de encaminamiento
 
 * **Guión de la práctica en PDF**: TODO (opcional) (es lo mismo de esta wiki)
 
+Ficheros que debes **descargar** para realizar la práctica:
+
+* **Captura 1**: [P3-cap1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Download/P3-cap1.cap)
+* **Captura 2**: [P3-cap2.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Download/P3-cap2.cap)  
+* **Escenario de red**: 
+
 ## 1. Análisis de la cabecera IP
 
 
