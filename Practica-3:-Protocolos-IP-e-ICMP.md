@@ -10,6 +10,7 @@
 * [3. Configuración de tablas de encaminamiento con route](#3-configuraci%C3%B3n-de-tablas-de-encaminamiento-con-route)  
 * [4. Configuración de tablas de encaminamiento mediante ficheros de configuración](#4-configuraci%C3%B3n-de-tablas-de-encaminamiento-mediante-ficheros-de-configuraci%C3%B3n)  
   * [4.1 Capturas de tráfico](#41-capturas-de-tr%C3%A1fico)  
+* [Apéndice: Introducción al análisis del escenario en NETGUI](#ap%C3%A9ndice-introducci%C3%B3n-al-an%C3%A1lisis-del-escenario-en-netgui)
 
 # Práctica 3: Protocolos IP e ICMP
 
