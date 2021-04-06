@@ -156,6 +156,45 @@ Ten en cuenta que en **pc1** ya tendrás configurada una dirección IP. Mantén 
 
 ### 4.1 Capturas de tráfico
 
+Antes de comenzar a realizar los siguientes ejercicios asegúrate de que las rutas entre las máquinas son las
+especificadas en el apartado anterior, y que se pueden comunicar correctamente entre sí
 
+1. Lanza `tcpdump`, almacenando los paquetes capturados en ficheros diferentes, capturando tráfico en las siguientes interfaces: **r1(eth0)**, **r2(eth0)**, **r3(eth1)** y **pc5(eth0)**
 
-TODO
+2. Ejecuta en **pc1** un `ping` a **pc5** que envíe sólo 2 paquetes (`ping -c 2 <máquinaDestino>`)
+
+3. Interrumpe las 4 capturas en todas las máquinas (ejecutando en cada ventana de terminal Ctrl+C)
+
+4. En un terminal de la máquina real lanza la aplicación **wireshark** 4 veces, una para cada fichero de captura creado en el punto anterior, de forma que se puedan ver simultáneamente las distintas capturas. Observa en las capturas cómo los datagramas IP que se envían y reciben con la orden `ping` contienen un mensaje de **ICMP**. Comprueba en estos datagramas los siguientes datos de las cabeceras IP e ICMP:
+  * Dirección IP origen
+  * Dirección IP destino
+  * TTL en la cabecera IP
+  * Tipo de Protocolo en la cabecera IP
+  * tipo y Código en la cabecera ICMP
+
+5. Consultando las capturas, responde a las siguientes cuestiones:
+  * a) ¿En qué se distinguen los mensajes "de ida" del `ping` de los mensajes "de vuelta"?  
+  * b) ¿En qué capturas se pueden ver los mensajes "de ida" del ping? ¿Y los mensajes de vuelta? *Por qué?
+  * c) Comprueba los valores del campo TTL de la cabecera IP de todos los datagramas de todas las capturas y explica dichos valores
+
+6. Arranca de nuevo `tcpdump` en las mismas máquinas e interfaces que lo has hecho anteriormente pero guardando las capturas en otros ficheros diferentes: en **r1(eth0)**, en **r2(eth0)**, en **r3(eth1)** y en **pc5(eth0)**
+
+7. Ejecuta en **pc1** la orden `traceroute` a **pc3**  
+
+8. Cuando la orden anterior haya terminado, interrumpe las capturas ( Ctrl+C )
+
+9. A la vista del resultado que se ha obtenido en **pc1**: ¿qué saltos intermedios ha atravesado un paquete para llegar de **pc1** a **pc5**?
+
+10. Abre con **wireshark** los nuevos ficheros de captura que has obtenido. Identifica en los ficheros de capturas los siguientes paquetes:
+  * Los 3 mensajes enviados por **pc1** con TTL=1
+  * Los 3 ICMP de TTL excedido enviados por **r1**
+  * Los 3 mensajes enviados por **pc1** con TTL=2  
+  * Los 3 ICMP de TTL excedido enviados por **r2**
+  * Los 3 mensajes enviados por **pc1** con TTL=3
+  * Los 3 ICMP de puerto inalcanzable enviados como respuesta por **pc5**
+
+11. Consultando las capturas, responde a las siguientes cuestiones:
+  * a) ¿Por qué ruta van viajando los mensajes enviados por **pc1** con TTL creciente?  
+  * b) ¿Por qué ruta viajan los ICMP enviados por **r1**? ¿Qué dirección IP usa **r1** como IP de origen al enviar esos ICMP?
+  * c) ¿Por qué ruta viajan los ICMP enviados por **r2**? ¿Qué dirección IP usa **r2** como IP de origen al enviar esos ICMP?  
+  * d) ¿Por qué ruta viajan los ICMP enviados por **pc5**?
