@@ -63,8 +63,8 @@ Carga en wireshark el fichero **P3-cap2.cap**
 1. ¿Crees que **IP** está aplicando **fragmentación** en alguno de los datagramas mostrados en la captura? Piensa en argumentos y evidencias que puedan justicar tu respuesta
 
 2. ¿Cuántos **datagramas IP completos** se pueden encontrar en esta captura? En caso de que se haya aplicado fragmentación sobre alguno de ellos, indica los siguientes datos para cada datagrama fragmentado:  
-  a. Identificador del datagrama.  
-  b. Número total de fragmentos en que ha sido dividido.  
+  * a) Identificador del datagrama.  
+  * b) Número total de fragmentos en que ha sido dividido.  
   c. Número de secuencia de captura en wireshark (panel superior, primera columna a la izquierda) del fragmento que ha permitido reconstruir por completo el datagrama  
   d. ¿Cuál es el primer fragmento? Indica su número de secuencia de captura en Wireshark. ¿Por qué sabemos que lo es?  
   e. ¿Cuál es el último fragmento? Indica su número de secuencia de captura en Wireshark. ¿Por qué sabemos que lo es?  
