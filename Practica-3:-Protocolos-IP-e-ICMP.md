@@ -77,21 +77,17 @@ Lanza ahora **NetGUI** y abre el escenario **P3-escenario**. Te aparecerá la si
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Images/Escenario-01.png)
 
+Este escenario realiza una configuración asignando **direcciones IP** a **todas las interfaces** de las máquinas, excepto a pc2. Esta configuración inicial está almacenada en el fichero **/etc/network/interfaces** de cada una de las máquinas, tal y como se ha visto en la práctica anterior
 
+**Arranca** únicamente las siguientes máquinas: **pc2**, **pc5**, **r2** y **r3**. Esto es lo que te aparecerá:
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Images/Escenario-02.png)
 
- En el menú, elige FileVerás aparecer la red de la gura 3.
-Arranca únicamente las siguientes máquinas:
-pc2 , pc5 , r2
-y
-r3 .
-Este escenario realiza una conguración asignando direcciones IP a todas las interfaces de las máquinas, excepto
-a
-pc2 .
-Esta conguración inicial está almacenada en el chero
-/etc/network/interfaces
-de cada una de las
-máquinas, tal y como se ha visto en la práctica anterior.
+Teniendo en cuenta que **sólo están estas máquinas arrancadas**, responde a las siguientes **cuestiones**:
+
+1. Escribe en **pc2** la orden `ping 127.0.0.1`. ¿Obtienes mensajes de respuesta? ¿Quién está enviando esos mensajes de respuesta? Con la orden **route** puedes consultar la **tabla de encaminamiento**. Comprueba la tabla de encaminamiento de **pc2** para ayudarte a entender lo que está pasando
+
+2. 
 
 --------
 
