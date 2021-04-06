@@ -54,6 +54,12 @@ Ahora selecciona el **segundo paquete** de la secuencia mostrada en el archivo d
 
 8. ¿Qué protocolo de nivel superior a IP debe recibir, en la máquina de destino el mensaje de datos encapsulado dentrodel datagrama?
 
+## 2. Análisis de la fragmentación en IP
+
+Carga en wireshark el fichero **P3-cap2.cap**
+
+**Responde** a las siguientes preguntas:
+
 
 --------
 
