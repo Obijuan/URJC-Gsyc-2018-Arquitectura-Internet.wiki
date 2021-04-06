@@ -73,7 +73,25 @@ Carga en wireshark el fichero **P3-cap2.cap**
 
 ## 3. Configuración de tablas de encaminamiento con route
 
+Lanza ahora **NetGUI** y abre el escenario **P3-escenario**. Te aparecerá la siguiente red:
 
+
+
+
+
+
+ En el menú, elige FileVerás aparecer la red de la gura 3.
+Arranca únicamente las siguientes máquinas:
+pc2 , pc5 , r2
+y
+r3 .
+Este escenario realiza una conguración asignando direcciones IP a todas las interfaces de las máquinas, excepto
+a
+pc2 .
+Esta conguración inicial está almacenada en el chero
+/etc/network/interfaces
+de cada una de las
+máquinas, tal y como se ha visto en la práctica anterior.
 
 --------
 
