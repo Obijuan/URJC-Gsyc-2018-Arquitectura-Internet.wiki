@@ -36,9 +36,9 @@ Selecciona el **primer paquete** y despliega los campos de la **cabecera IP**, e
 
 **Responde** a las siguientes preguntas:
 
-1. Cuál es la dirección IP origen y la dirección IP destino del paquete?
+1. ¿Cuál es la dirección IP origen y la dirección IP destino del paquete?
 
-2. Crees que las máquinas que se están comunicando son **vecinas** y se están comunicando directamente o crees que lo hacen a través de uno o más **routers** ? Piensa en los argumentos y evidencias que pueden justificar tu respuesta
+2. ¿Crees que las máquinas que se están comunicando son **vecinas** y se están comunicando directamente o crees que lo hacen a través de uno o más **routers** ? Piensa en los argumentos y evidencias que pueden justificar tu respuesta
 
 3. Indica el valor del **campo TTL** para este paquete
 
@@ -46,7 +46,7 @@ Selecciona el **primer paquete** y despliega los campos de la **cabecera IP**, e
 
 Ahora selecciona el **segundo paquete** de la secuencia mostrada en el archivo de captura
 
-5. Cuál es el valor del **campo TTL** en este caso?
+5. ¿Cuál es el valor del **campo TTL** en este caso?
 
 6. Sabiendo que la captura de tráfico se ha realizado en la **máquina destinataria** del paquete, y que inicialmente el paquetelo envío la máquina origen con TTL=128, indica cuántos **routers intermedios** ha atravesado dicho paquete
 
@@ -60,6 +60,16 @@ Carga en wireshark el fichero **P3-cap2.cap**
 
 **Responde** a las siguientes preguntas:
 
+1. ¿Crees que **IP** está aplicando **fragmentación** en alguno de los datagramas mostrados en la captura? Piensa en argumentos y evidencias que puedan justicar tu respuesta
+
+2. ¿Cuántos **datagramas IP completos** se pueden encontrar en esta captura? En caso de que se haya aplicado fragmentación sobre alguno de ellos, indica los siguientes datos para cada datagrama fragmentado:
+  a. Identificador del datagrama.
+  b. Número total de fragmentos en que ha sido dividido.
+  c. Número de secuencia de captura en wireshark (panel superior, primera columna a la izquierda) del fragmento que ha permitido reconstruir por completo el datagrama
+  d. ¿Cuál es el primer fragmento? Indica su número de secuencia de captura en Wireshark. ¿Por qué sabemos que lo es?  
+  e) ¿Cuál es el último fragmento? Indica su número de secuencia de captura en Wireshark. ¿Por qué sabemos que lo es?  
+
+3. Estima cuál es el tamaño de la **MTU** de la capa por debajo de IP que está provocando que se realice fragmentación (si es que en verdad se produce fragmentación). Comprueba, para los fragmentos de datagramas que encuentres en la captura, el valor del campo offset de fragmentación. Verifica que los valores permiten reconstruir el datagrama original
 
 --------
 
