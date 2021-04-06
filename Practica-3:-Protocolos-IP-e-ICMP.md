@@ -91,7 +91,7 @@ Teniendo en cuenta que **sólo están estas máquinas arrancadas**, responde a l
 
 3. Comprueba con `route` cómo en pc2, tras asignar la dirección IP a su interfaz de red, se ha añadido automáticamente una nueva entrada en la tabla de encaminamiento. Con esta tabla de encaminamiento en pc2, ¿a qué otras direcciones IP crees que podrá pc2 enviar datagramas IP?
 
-4. Dado que el resto de las máquinas tienen ya configurada una dirección IP, deberías poder suponer cuál es el contenido de su tabla de encaminamiento:
+4. Dado que el resto de las máquinas tienen ya configurada una dirección IP, deberías poder suponer cuál es el contenido de su tabla de encaminamiento:  
   * ¿Cuál crees que será la tabla de encaminamiento de **pc5**?. Compruébalo consultando su tabla. Con esta tabla de encaminamiento, ¿a que otras direcciones IP crees que pc5 podrá enviar datagramas IP?
   * ¿Cuál crees que será la tabla de encaminamiento de **r3**?. Compruébalo consultando su tabla. Con esta tabla de encaminamiento, ¿crees que **r3** puede enviar datagramas IP a **pc2** y **pc5**? ¿Y a **pc9**?
   * ¿Cuál crees que será la tabla de encaminamiento de **r2**?. Compruébalo consultando su tabla. Con esta tabla de encaminamiento, ¿crees que **r2** puede enviar datagramas IP a **pc2** y **pc5**?. ¿Y a **pc7**?
