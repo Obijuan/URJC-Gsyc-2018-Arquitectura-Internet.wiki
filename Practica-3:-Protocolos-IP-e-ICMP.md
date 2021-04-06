@@ -9,6 +9,7 @@
 2. [Análisis de la fragmentación en IP](#2-an%C3%A1lisis-de-la-fragmentaci%C3%B3n-en-ip)  
 3. [Configuración de tablas de encaminamiento con route](#3-configuraci%C3%B3n-de-tablas-de-encaminamiento-con-route)  
 4. [Configuración de tablas de encaminamiento mediante ficheros de configuración](#4-configuraci%C3%B3n-de-tablas-de-encaminamiento-mediante-ficheros-de-configuraci%C3%B3n)  
+  * [4.1 Capturas de tráfico](#41-capturas-de-tr%C3%A1fico)  
 
 # Práctica 3: Protocolos IP e ICMP
 
