@@ -115,6 +115,6 @@ Teniendo en cuenta que **sólo están estas máquinas arrancadas**, responde a l
 ## 4. Configuración de tablas de encaminamiento mediante ficheros de configuración
 
 
-
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Images/Escenario-03.png)
 
 TODO
