@@ -114,7 +114,25 @@ Teniendo en cuenta que **sólo están estas máquinas arrancadas**, responde a l
 
 ## 4. Configuración de tablas de encaminamiento mediante ficheros de configuración
 
+**Arranca** el resto de las máquinas y routers de la red y obtendrás un diagrama similar a este:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Images/Escenario-03.png)
+
+Ten en cuenta que en **pc1** ya tendrás configurada una dirección IP. Mantén esta configuración
+
+1. En base a la información que observas en las diferentes interfaces que muestra el esquema, indica la **dirección de red** y la **máscara** que se podría asignar para identificar a la red completa de la figura (es decir, que englobe a todas las subredes individuales que se muestran)
+
+2. ¿Cuántas subredes distintas observas en la figura? Escribe la dirección IP que identifica a cada una de estas subredes junto con su máscara
+
+3. Reinicia las máquinas **pc2**, **r2** y **r3**
+
+4. Consulta las tablas de encaminamiento en todas las máquinas y routers. Comprobarás que las rutas que configuraste en el apartado anterior han desaparecido. Los pcs y ruters sólo tienen ruta a las subredes a las que están directamente conectados. Por tanto sólo se podrán comunicar con sus máquinas vecinas en cada subred
+
+5. Con la configuración actual, indica qué máquinas se pueden comunicar entre sí, especificando sus direcciones IP (anota toda esta información en el cuaderno de bitácora para repasarla luego y comprenderla)
+
+6. Modifica el fichero **/etc/network/interfaces** en los ordenadores y en los rúters de la red de forma que funcionen las siguientes rutas. Podrás utilizar rutas de máquina, de subred o rutas por defecto:  
+  * a) Conectividad entre **pc1** y **pc3** en los dos sentidos, a través de las siguientes rutas:  
+    * pc1 ➜ r1 ➜ pc3
+    * pc3 ➜ r1 ➜ pc1
 
 TODO
