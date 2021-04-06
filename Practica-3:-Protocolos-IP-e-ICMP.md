@@ -153,6 +153,8 @@ Ten en cuenta que en **pc1** ya tendrás configurada una dirección IP. Mantén 
 
 9. Ejecuta en **pc1** un `traceroute` hacia **pc7** y en **pc7** uno hacia **pc1** para comprobar que las rutas son las especificadas. En este último `traceroute` observarás que aparecen unos *. ¿A qué crees que se debe?
 
+### 4.1 Capturas de tráfico
+
 
 
 TODO
