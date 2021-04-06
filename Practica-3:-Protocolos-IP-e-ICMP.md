@@ -134,5 +134,18 @@ Ten en cuenta que en **pc1** ya tendrás configurada una dirección IP. Mantén 
   * a) Conectividad entre **pc1** y **pc3** en los dos sentidos, a través de las siguientes rutas:  
     * pc1 ➜ r1 ➜ pc3
     * pc3 ➜ r1 ➜ pc1
+    * Ejecuta en **pc1** la orden `ping -c 3 <dirIPpc3>` para comprobar si hay conectividad entre las máquinas. Para verificar que el camino es el descrito previamente, deberás ejecutar `route` en **pc1** y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc3**. Esta entrada debería indicar que el siguiente salto es **r1**. A continuación en **r1** deberás ejecutar `route` y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc3**. Esta entrada debería indicar que **r1** no necesita ningún rúter adicional para alcanzar **pc3**
+    * De forma análoga deberás consultar las tablas de encaminamiento en el sentido inverso: pc3 ➜ r1 ➜ pc1  
+  * b) Conectividad entre **pc3** y **pc5** en los dos sentidos, a través de las siguientes rutas:  
+    * pc3 ➜ r2 ➜ pc5
+    * pc5 ➜ r2 ➜ pc3
+    * Ejecuta en **pc3** la orden `ping -c 3 <dirIPpc5>` para comprobar si hay conectividad entre las máquinas. Para verificar que el camino es el descrito previamente, deberás ejecutar `route` en **pc3* y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc5**. Esta entrada debería indicar que el siguiente salto es **r2**. A continuación en **r2** deberás ejecutar `route` y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc5**. Esta entrada debería indicar que **r2** no necesita ningún rúter adicional para alcanzar **pc4**
+    * De forma análoga deberás consultar las tablas de encaminamiento en el sentido inverso: pc5 ➜ r2 ➜ pc3
+  * c) Conectividad entre **pc1** y **pc7** en los dos sentidos, a través de las siguientes rutas:  
+    * pc1 ➜ r1 ➜ r2 ➜ pc7
+    * pc7 ➜ r2 ➜ r1 ➜ pc1
+    * Ejecuta en **pc1** la orden `ping -c 3 <dirIPpc7>` para comprobar si hay conectividad entre las máquinas. Para verificar que el camino es el descrito previamente, deberás ejecutar `route` en **pc1* y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc7**. Esta entrada debería indicar que el siguiente salto es **r1**. Después, deberás ejecutar `route` en **r1** y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc7**. Esta entrada debería indica que el siguiente salto es **r2**. A continuación en **r2** deberás ejecutar `route` y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc7**. Esta entrada debería indicar que **r2** no necesita ningún rúter adicional para alcanzar **pc7**
+    * De forma análoga deberás consultar las tablas de encaminamiento en el sentido inverso: pc7 ➜ r2 ➜ r1 ➜ pc1
+
 
 TODO
