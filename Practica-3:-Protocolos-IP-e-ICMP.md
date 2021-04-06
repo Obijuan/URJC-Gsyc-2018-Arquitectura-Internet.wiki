@@ -14,15 +14,20 @@
 
 ## Resumen
 
-El **nivel de red** se encarga de que máquinas que están en **subredes diferentes**, y que por tanto **NO** comparten el mismo medio físico, se puedan comunicar entre sí. En esta práctica aprenderemos a configurar las **interfaces de red** de las máquinas para trabajar a nivel de red y comprobaremos la interconexión entre ellas usando el **comando ping**
+En esta práctica se aprende a **configurar** las las **tablas de encaminamiento** de las máquinas utilizando dos métodos distintos: interactivamente mediante el uso del mandato **route** y estáticamente utilizando **ficheros de configuración**.
 
-**IMPORTANTE**: Toma nota de todo lo que hagas en un cuaderno de laboratorio, ya sea en papel o en formato electrónico. En él deberı́a constar lo que vas aprendiendo en cada apartado de la práctica, los pasos que has tenido que ir dando para obtener los resultados pedidos, los comandos que has empleado, las respuestas a las preguntas que se realizan en el enunciado, y cualquier otra información que consideres oportuna. Este cuaderno de laboratorio te será muy útil para repasar lo aprendido
+**IMPORTANTE**: Toma nota de todo lo que hagas en un cuaderno de laboratorio , ya sea en papel o en electrónico. En él debería constar, para cada apartado de esta y de la siguientes prácticas, los pasos que has tenido que ir dando para obtener los resultados pedidos, los comandos que has empleado, las respuestas a las preguntas que se realizan en el enunciado, y cualquier otra información que consideres oportuna para dejar constancia de lo que vas aprendiendo en cada práctica. Este cuaderno de laboratorio te será muy útil para repasar lo aprendido.
 
 ### Descargas
 
-* **Guión de la práctica en PDF**: [P2-direcciones-IP.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p2-dir-ip/Download/P2-direcciones-IP.pdf) (opcional) (es lo mismo de esta wiki)
+* **Guión de la práctica en PDF**: TODO (opcional) (es lo mismo de esta wiki)
 
-## 1. Configuración de direcciones IP: comando ifconfig
+## 1. Análisis de la cabecera IP
+
+
+
+
+--------
 
 Partiremos de un escenario que ya conocemos: **tres ordenadores** que comparten un mismo **medio físico**. Es lo que conocemos como una **red de área local** o una **subred**. Internet se construye mediante la **interconexión** de muchas subredes a través de unos elementos llamados **rúters** (que son también ordenadores)
 
