@@ -59,7 +59,7 @@ Ahora selecciona el **segundo paquete** de la secuencia mostrada en el archivo d
 
 ## 2. Análisis de la fragmentación en IP
 
-Carga en wireshark el fichero **P3-cap2.cap**
+Carga en **wireshark** el fichero **P3-cap2.cap**
 
 **Responde** a las siguientes preguntas:
 
