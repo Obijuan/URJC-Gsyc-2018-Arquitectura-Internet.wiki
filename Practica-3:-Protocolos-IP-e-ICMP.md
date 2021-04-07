@@ -51,7 +51,7 @@ Ahora selecciona el **segundo paquete** de la secuencia mostrada en el archivo d
 
 5. ¿Cuál es el valor del **campo TTL** en este caso?
 
-6. Sabiendo que la captura de tráfico se ha realizado en la **máquina destinataria** del paquete, y que inicialmente el paquetelo envío la máquina origen con TTL=128, indica cuántos **routers intermedios** ha atravesado dicho paquete
+6. Sabiendo que la captura de tráfico se ha realizado en la **máquina destinataria** del paquete, y que inicialmente el paquete lo envió la máquina origen con TTL=128, indica cuántos **routers intermedios** ha atravesado dicho paquete
 
 7. Indica cuál es la **longitud total** del **campo de datos** de este datagrama
 
