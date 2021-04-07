@@ -176,7 +176,7 @@ especificadas en el apartado anterior, y que se pueden comunicar correctamente e
 
 5. Consultando las capturas, responde a las siguientes cuestiones:
   * a) ¿En qué se distinguen los mensajes "de ida" del `ping` de los mensajes "de vuelta"?  
-  * b) ¿En qué capturas se pueden ver los mensajes "de ida" del ping? ¿Y los mensajes de vuelta? *Por qué?
+  * b) ¿En qué capturas se pueden ver los mensajes "de ida" del ping? ¿Y los mensajes de vuelta? ¿Por qué?
   * c) Comprueba los valores del campo TTL de la cabecera IP de todos los datagramas de todas las capturas y explica dichos valores
 
 6. Arranca de nuevo `tcpdump` en las mismas máquinas e interfaces que lo has hecho anteriormente pero guardando las capturas en otros ficheros diferentes: en **r1(eth0)**, en **r2(eth0)**, en **r3(eth1)** y en **pc5(eth0)**
