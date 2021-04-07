@@ -99,7 +99,7 @@ Teniendo en cuenta que **sólo están estas máquinas arrancadas**, responde a l
   * ¿Cuál crees que será la tabla de encaminamiento de **r3**?. Compruébalo consultando su tabla. Con esta tabla de encaminamiento, ¿crees que **r3** puede enviar datagramas IP a **pc2** y **pc5**? ¿Y a **pc9**?
   * ¿Cuál crees que será la tabla de encaminamiento de **r2**?. Compruébalo consultando su tabla. Con esta tabla de encaminamiento, ¿crees que **r2** puede enviar datagramas IP a **pc2** y **pc5**?. ¿Y a **pc7**?
 
-5. Haz `ping` desde **pc2** a **pc5** y haz `ping` desde **pc5** a la dirección de **r3eth0)**. Ten en cuenta que no puedes utilizar los nombres pc2, pc5, etc en el comando ping, sino que **debes usar las direcciones IP correspondientes**. ¿Funcionan estos comandos ping? ¿Qué entradas de las tablas de encaminamiento se consultan en cada caso?
+5. Haz `ping` desde **pc2** a **pc5** y haz `ping` desde **pc5** a la dirección de **r3(eth0)**. Ten en cuenta que no puedes utilizar los nombres pc2, pc5, etc en el comando ping, sino que **debes usar las direcciones IP correspondientes**. ¿Funcionan estos comandos ping? ¿Qué entradas de las tablas de encaminamiento se consultan en cada caso?
 
 6. Haz un `ping` de **pc2** a la dirección de **r3(eth1)**. ¿Funciona este ping? ¿Por qué?
 
