@@ -88,7 +88,7 @@ Este escenario realiza una configuración asignando **direcciones IP** a **todas
 
 Teniendo en cuenta que **sólo están estas máquinas arrancadas**, responde a las siguientes **cuestiones**:
 
-1. Escribe en **pc2** la orden `ping 127.0.0.1`. ¿Obtienes mensajes de respuesta? ¿Quién está enviando esos mensajes de respuesta? Con la orden **route** puedes consultar la **tabla de encaminamiento**. Comprueba la tabla de encaminamiento de **pc2** para ayudarte a entender lo que está pasando
+1. Escribe en **pc2** la orden `ping 127.0.0.1`. ¿Obtienes mensajes de respuesta? ¿Quién está enviando esos mensajes de respuesta? Con la orden `route` puedes consultar la **tabla de encaminamiento**. Comprueba la tabla de encaminamiento de **pc2** para ayudarte a entender lo que está pasando
 
 2. Modifica el fichero **/etc/network/interfaces** de **pc2** para que pc2 tenga una **dirección IP** acorde a la subred a la que está conectado. (Nota: Deberás consultar previamente la máscara de la subred que tienen las otras máquinas conectadas a la misma subred que pc2 y que estén arrancadas en ese momento). **Reinicia** la red en pc2 para que se **aplique la configuración** que has escrito en el fichero **/etc/network/interfaces**
 
