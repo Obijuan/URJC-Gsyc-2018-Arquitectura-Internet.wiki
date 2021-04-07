@@ -41,7 +41,7 @@ Selecciona el **primer paquete** y despliega los campos de la **cabecera IP**, e
 
 1. ¿Cuál es la dirección **IP origen** y la dirección **IP destino** del paquete?
 
-2. ¿Crees que las máquinas que se están comunicando son **vecinas** y se están comunicando directamente o crees que lo hacen a través de uno o más **routers** ? Piensa en los argumentos y evidencias que pueden justificar tu respuesta
+2. ¿Crees que las máquinas que se están comunicando son **vecinas** y se están comunicando directamente o crees que lo hacen a través de uno o más **routers**? Piensa en los argumentos y evidencias que pueden justificar tu respuesta
 
 3. Indica el valor del **campo TTL** para este paquete
 
