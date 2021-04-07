@@ -55,7 +55,7 @@ Ahora selecciona el **segundo paquete** de la secuencia mostrada en el archivo d
 
 7. Indica cuál es la **longitud total** del **campo de datos** de este datagrama
 
-8. ¿Qué protocolo de nivel superior a IP debe recibir, en la máquina de destino el mensaje de datos encapsulado dentrodel datagrama?
+8. ¿Qué protocolo de nivel superior a IP debe recibir, en la máquina de destino el mensaje de datos encapsulado dentro del datagrama?
 
 ## 2. Análisis de la fragmentación en IP
 
