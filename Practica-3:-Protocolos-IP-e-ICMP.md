@@ -142,7 +142,7 @@ Ten en cuenta que en **pc1** ya tendrás configurada una dirección IP. Mantén 
   * b) Conectividad entre **pc3** y **pc5** en los dos sentidos, a través de las siguientes rutas:  
     * pc3 ➜ r2 ➜ pc5
     * pc5 ➜ r2 ➜ pc3
-    * Ejecuta en **pc3** la orden `ping -c 3 <dirIPpc5>` para comprobar si hay conectividad entre las máquinas. Para verificar que el camino es el descrito previamente, deberás ejecutar `route` en **pc3** y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc5**. Esta entrada debería indicar que el siguiente salto es **r2**. A continuación en **r2** deberás ejecutar `route` y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc5**. Esta entrada debería indicar que **r2** no necesita ningún rúter adicional para alcanzar **pc4**
+    * Ejecuta en **pc3** la orden `ping -c 3 <dirIPpc5>` para comprobar si hay conectividad entre las máquinas. Para verificar que el camino es el descrito previamente, deberás ejecutar `route` en **pc3** y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc5**. Esta entrada debería indicar que el siguiente salto es **r2**. A continuación en **r2** deberás ejecutar `route` y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc5**. Esta entrada debería indicar que **r2** no necesita ningún rúter adicional para alcanzar **pc5**
     * De forma análoga deberás consultar las tablas de encaminamiento en el sentido inverso: pc5 ➜ r2 ➜ pc3
   * c) Conectividad entre **pc1** y **pc7** en los dos sentidos, a través de las siguientes rutas:  
     * pc1 ➜ r1 ➜ r2 ➜ pc7
