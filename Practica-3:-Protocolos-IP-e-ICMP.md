@@ -220,4 +220,4 @@ Si se desea simplemente devolver algunas máquinas a su estado inicial, pero no 
 Tras descomprimir el escenario este se encuentra en su estado inicial, por lo que no es necesario ejecutar `reset-lab` al principio
 
 **NOTA**: Para realizar esta práctica tendrás que consultar la documentación adicional sobre los comandos para
-modicar la tabla de encaminamiento, y sobre los comandos `ping` y `traceroute`. Dicha documentación la puedes encontrar en un enlace en Aula Virtual, junto a este enunciado
+modicar la tabla de encaminamiento, y sobre los comandos `ping` y `traceroute`
