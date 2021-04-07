@@ -22,7 +22,7 @@ En esta práctica se aprende a **configurar** las **tablas de encaminamiento** d
 
 ### Descargas
 
-* **Guión de la práctica en PDF**: TODO (opcional) (es lo mismo de esta wiki)
+* **Guión de la práctica en PDF**: [guion.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Download/P3-guion.pdf) (opcional) (es lo mismo de esta wiki)
 
 Ficheros que debes **descargar** para realizar la práctica:
 
