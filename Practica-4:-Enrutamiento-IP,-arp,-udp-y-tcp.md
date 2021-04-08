@@ -6,6 +6,7 @@
 ## Contenido
 
 * [1. Escenario A: Configuración enrutamiento IP](#1-escenario-a-configuraci%C3%B3n-enrutamiento-ip)  
+  * [1.1. Capturas de tráfico (ARP)](#11-capturas-de-tr%C3%A1fico-arp)
 * TODO
 
 # Práctica 4: Enrutamiento IP. ARP, UDP y TCP
