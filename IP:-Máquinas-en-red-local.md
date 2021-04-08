@@ -7,6 +7,7 @@
   * [Ping: Comprobando la conexión](#ping-comprobando-la-conexi%C3%B3n)  
     * [Experimento 1: Ping a 8.8.8.8](#experimento-1-ping-a-8888)  
     * [Experimento 2: Ping a 8.8.8.9](#experimento-2-ping-a-8889)  
+  * [Esquema de IP: Dirección de red + dirección de máquina](#esquema-de-ip-direcci%C3%B3n-de-red--direcci%C3%B3n-de-m%C3%A1quina)  
 * TODO
 * [Ejercicios para practicar](#ejercicios-para-practicar)
 * [Resumen de comandos](#resumen-de-comandos)  
