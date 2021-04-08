@@ -256,9 +256,14 @@ Vamos a visualizar los bufferes in/out (recepción/emisión) en TCP. Inicia una 
 Una vez realizada la prueba puedes interrumpir la ejecución del cliente y el servidor
 
 ### 3.3 Errores en las comunicaciones TCP
+
+Provoca las siguientes situaciones de error:
+
+1. Existe la máquina 12.0.0.10 pero no hay una aplicación escuchando en el puerto 11111. Prueba a lanzar el cliente y comprueba qué ocurre
+
+2. Existe la red 12.0.0.0 y hay ruta para llegar hasta ella, pero no existe la máquina 12.0.0.10. (Para realizar este apartado apaga la máquina 12.0.0.10). Prueba a lanzar el cliente y comprueba qué ocurre
   
 ------
-
 
 ## 4. Anexo: Funcionamiento de nc
 
