@@ -148,22 +148,3 @@ Descarga el fichero **lab-p4-b.zip**, que contiene un escenario de red. Descompr
 ### 4.1 Capturas de tráfico
 
 ## Apéndice: Introducción al análisis del escenario en NetGUI
-
-Descarga el fichero **p3-escenario.zip** que contiene un escenario de red. Descomprímelo. Se creará la carpeta **P3-escenario**. En ella se encuentran los ficheros del escenario
-
-Entre los ficheros del escenario se incluye el script `reset-lab`, que devuelve el escenario a su estado inicial cuando se ejecuta. Para ejecutar el script hay que estar en la carpeta del escenario, y desde allí escribir en una ventana de terminal de la máquina real:
-
-```
-./reset-lab
-```
-
-Si se desea simplemente devolver algunas máquinas a su estado inicial, pero no todas, es dcir, si por ejemplo se dea devolver al estado inicial sólo **pc1** y **r1**, se escribirá:
-
-```
-./reset-lab pc1 r1
-```
-
-Tras descomprimir el escenario este se encuentra en su estado inicial, por lo que no es necesario ejecutar `reset-lab` al principio
-
-**NOTA**: Para realizar esta práctica tendrás que consultar la documentación adicional sobre los comandos para
-modicar la tabla de encaminamiento, y sobre los comandos `ping` y `traceroute`
