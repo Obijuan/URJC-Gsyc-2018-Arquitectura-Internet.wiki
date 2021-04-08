@@ -78,7 +78,7 @@ nueva configuración aunque se apague y vuelva a encenderse
 4. Realiza los cambios necesarios para que **pc2** y **pc3** puedan intercambiar datagramas IP y lo hagan por las siguientes rutas:  
   * Desde **pc2** a **pc3**: pc2 ➜ r3 ➜ pc3 
   * Desde **pc3** a **pc2**: pc3 ➜ r4 ➜ r2 ➜ pc2
-  * Intenta realizar los mínimos cambios posibles. Comprueba que las rutas seguidas son las pedidas ejecutando traceroute desde **pc2** a **pc3** y viceversa
+  * Intenta realizar los mínimos cambios posibles. Comprueba que las rutas seguidas son las pedidas ejecutando `traceroute` desde **pc2** a **pc3** y viceversa
 
 5. Realiza los cambios necesarios para que **pc4** pueda intercambiar datagramas IP con **pc1**, **pc2** y **pc3**, independientemente de la ruta por la que lo haga. Intenta realizar los mínimos cambios posibles.
 
