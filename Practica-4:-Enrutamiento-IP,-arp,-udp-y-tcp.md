@@ -208,6 +208,16 @@ En este apartado utilizarás la orden `nc` para observar el funcionamiento de TC
 
 #### 3.1.1. Establecimiento de conexión
 
+1. Inicia una captura en el router **r1** y guarda su contenido en un fichero
+
+2. Usando `nc`, lanza una aplicación servidor en la máquina 12.0.0.10 que atienda peticiones de conexión destinadas
+al puerto TCP 11111: `nc -l -p 11111`  
+
+3. Lanza una aplicación cliente con `nc` en la máquina 11.0.0.10 para que se establezca una conexión TCP con la
+aplicación servidor, usando como puerto local TCP el 33333: `nc -p 33333 12.0.0.10 11111`. Explica cuántos
+paquetes deberían haberse capturado y por qué.
+
+Interrumpe la captura y comprueba si tus respuestas se corresponden con lo observado en la captura.
 
 ------
 
