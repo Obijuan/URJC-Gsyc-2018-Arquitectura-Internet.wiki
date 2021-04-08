@@ -19,6 +19,7 @@
     * [3.1.2. Cierre de conexión](#312-cierre-de-conexi%C3%B3n)  
   * [3.2. Buffer de recepción en TCP](#32-buffer-de-recepci%C3%B3n-en-tcp)  
   * [3.3. Errores en las comunicaciones TCP](#33-errores-en-las-comunicaciones-tcp)  
+* [4. Anexo: Funcionamiento de nc](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Practica-4:-Enrutamiento-IP,-arp,-udp-y-tcp#4-anexo-funcionamiento-de-nc)  
 * TODO
 
 # Práctica 4: Enrutamiento IP. ARP, UDP y TCP
