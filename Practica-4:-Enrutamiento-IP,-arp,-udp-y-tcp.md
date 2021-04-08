@@ -264,11 +264,21 @@ Provoca las siguientes situaciones de error:
 
 2. Existe la red 12.0.0.0 y hay ruta para llegar hasta ella, pero no existe la máquina 12.0.0.10. (Para realizar este apartado apaga la máquina 12.0.0.10). Prueba a lanzar el cliente y comprueba qué ocurre
   
-------
-
 ## 4. Anexo: Funcionamiento de nc
 
+Las aplicaciones que se utilizarán en esta práctica para generar tráfico TCP y UDP siguen el modelo de comunicaciones cliente/servidor. En este modelo, cuando dos aplicaciones se comunican una de ellas funcionará como servidor y la otra funcionará como cliente
+
+**Siempre es necesario lanzar primero la aplicación que funciona como servidor**, que quedará a la espera de recibir tráfico procedente de la aplicación cliente, que se deberá lanzar después
+
+En esta práctica utilizaremos la aplicación `nc` para arrancar aplicaciones que utilizan TCP o UDP. `nc` puede arrancarse como cliente o como servidor, utilizando TCP o UDP como protocolo de transporte. Una aplicación `nc` lanzada como cliente se comunicará con otra lanzada como servidor y viceversa. Una aplicación lanzada con `nc` como cliente lee de la entrada estándar (por omisión el teclado) los caracteres introducidos y al pulsar la tecla INTRO la línea de texto es enviada usando TCP o UDP a la aplicación servidor. Al recibir la línea de texto, la aplicación servidor lanzada con `nc` mostrará en la pantalla los datos recibidos de la aplicación cliente lanzada con `nc`
+
 ### 4.1. Tráfico UDP
+
+------
+
+
+
+
 
 #### 4.1.1. Aplicación servidor UDP
 #### 4.1.2. Aplicación cliente UDP
