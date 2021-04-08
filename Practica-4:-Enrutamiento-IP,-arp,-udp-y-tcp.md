@@ -328,17 +328,30 @@ Para interrumpir la ejecución de estas aplicaciones se debe utilizar Ctrl+C
 
 ### 4.2 Tráfico TCP
 
+#### 4.2.1. Aplicación servidor TCP
+
+Para arrancar una aplicación que funciona como servidor utilizando el protocolo TCP ejecutaremos la siguiente orden:
+
+```
+nc -l -p <Pto-Loc>
+```
+
+Donde:
+
+* `<Pto-Loc>` es el número de puerto local TCP en el que la aplicación servidor esperará recibir mensajes TCP de
+una aplicación cliente
+
+Por ejemplo, si queremos arrancar una aplicación servidor TCP en el puerto 7777 de la máquina pc1 utilizaremos la siguiente orden:
+
+```
+pc1:~# nc -l -p 7777
+```
+
+#### 4.2.2. Aplicación cliente TCP
+
+
 ------
 
 
 
-
-
-
-
-
-
-
-#### 4.2.1. Aplicación servidor TCP
-#### 4.2.2. Aplicación cliente TCP
 #### 4.2.3. Envio de datos TCP
