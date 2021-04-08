@@ -5,9 +5,8 @@
 
 ## Contenido
 
-* [1. Análisis de la cabecera IP]()  
-* [2. Análisis de la fragmentación en IP]()  
-* [Apéndice: Introducción al análisis del escenario en NETGUI]()
+* [1. Escenario A: Configuración enrutamiento IP](#1-escenario-a-configuraci%C3%B3n-enrutamiento-ip)  
+* TODO
 
 # Práctica 4: Enrutamiento IP. ARP, UDP y TCP
 
