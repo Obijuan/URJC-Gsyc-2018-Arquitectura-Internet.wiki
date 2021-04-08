@@ -74,18 +74,24 @@ La segunda línea es la respuesta recibida. Se han recibido 64bytes del destino.
 ```
 64 bytes from 8.8.8.8: icmp_seq=1 ttl=116 time=3.70 ms
 ```
+
+### Experimento 2: Ping a 8.8.8.9
+
+Ahora vamos a hacer otro ping a una dirección diferente, por ejemplo la 8.8.8.9. Ejecutamos el comando: ```ping -c 1 8.8.8.9```
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s5-ip-1/Images/ping-03.png)
+
+Al ejecutar este comando primero aparece este mensaje:
+
+```
+PING 8.8.8.9 (8.8.8.9) 56(84) bytes of data.
+```
+
+Como no hay ninguna máquina en la dirección 8.8.8.9, se queda **esperando** a recibir el mensaje de respuesta, que no llega. El tiempo por defecto que se queda esperando ping es de **10 segundos**. Transcurrido este tiempo sin recibir respuesta se termina y se indica que se han recibido **0 paquetes** de respuesta
+
+
 TODO:
 
-Mostrar lo que ocurre cuando se hace un ping a una dirección que no existe: 8.8.8.9
-
-
-
-TODO:
-
-* Necesitamos una manera de identificar las máquinas para comunicarnos con ellas
-* Abstracción de la parte física: me da igual....
-* Comunicación mínima: ping...  
-* ping a máquinas reales: 8.8.8.8 ....
 * Trabajar con direcciones ip para coger soltura
 * Esquema de ips: Direccion de red + direccion de máquina
 * Configuración de redes ip con ifconfig
