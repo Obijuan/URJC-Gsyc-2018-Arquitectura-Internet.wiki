@@ -36,6 +36,7 @@ Ficheros que debes **descargar** para realizar la práctica:
 * **Captura 1**: [p4-udp.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Download/p4-udp.cap)  
 * **Escenarios de red**: 
   * **Escenario A**: [lab-p4-a.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Download/lab-p4-a.zip) 
+  * **Escenario B**: [lab-p4-b.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Download/lab-p4-b.zip)  
 * **Información adicional**: 
 
 ## 1. Escenario A: Configuración enrutamiento IP
