@@ -46,7 +46,7 @@ En la **segunda parte** de la práctica se cubre el funcionamiento básico de lo
 
 ### Descargas
 
-* **Guión de la práctica en PDF**: TODO (opcional) (es lo mismo de esta wiki)
+* **Guión de la práctica en PDF**: [P4-guion.pdf]() (opcional) (es lo mismo de esta wiki)
 
 Ficheros que debes **descargar** para realizar la práctica:
 
@@ -73,7 +73,7 @@ en la configuración de **pc1** para que dicho ping funcione. Realiza los cambio
 nueva configuración aunque se apague y vuelva a encenderse
 
 3. La máquina **r3** no tiene configuradas sus interfaces de red. Configura direcciones IP adecuadas para sus interfaces
-**eth0**, **eth1** y **eth2**, de forma que dicha configuración se mantenga después de apagar y volver a encender r3
+**eth0**, **eth1** y **eth2**, de forma que dicha configuración se mantenga después de apagar y volver a encender **r3**
 
 4. Realiza los cambios necesarios para que **pc2** y **pc3** puedan intercambiar datagramas IP y lo hagan por las siguientes rutas:  
   * Desde **pc2** a **pc3**: pc2 ➜ r3 ➜ pc3 
