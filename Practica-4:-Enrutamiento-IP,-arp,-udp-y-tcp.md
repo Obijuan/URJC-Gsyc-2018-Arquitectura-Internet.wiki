@@ -112,7 +112,7 @@ obtenido. Observa y anota el valor de los siguientes campos en los mensajes de l
     * Dirección IP origen
     * Dirección IP destino
     * Campo TTL
-  * Datagrama IP que envía pc4 a pc1.
+  * Datagrama IP que envía **pc4** a **pc1**
     * Dirección Ethernet destino
     * Dirección Ethernet origen
     * Tipo en la cabecera Ethernet
@@ -120,97 +120,15 @@ obtenido. Observa y anota el valor de los siguientes campos en los mensajes de l
     * Dirección IP destino
     * Campo TTL
 
+
+## 2. Escenario B: Comunicación de aplicaciones usando el protocolo UDP  
+
 ------
 
 
-
-## 2. Análisis de la fragmentación en IP
-
 ## 4. Configuración de tablas de encaminamiento mediante ficheros de configuración
 
-**Arranca** el resto de las máquinas y routers de la red y obtendrás un diagrama similar a este:
-
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Images/Escenario-03.png)
-
-Ten en cuenta que en **pc1** ya tendrás configurada una dirección IP. Mantén esta configuración
-
-1. En base a la información que observas en las diferentes interfaces que muestra el esquema, indica la **dirección de red** y la **máscara** que se podría asignar para identificar a la red completa de la figura (es decir, que englobe a todas las subredes individuales que se muestran)
-
-2. ¿Cuántas subredes distintas observas en la figura? Escribe la dirección IP que identifica a cada una de estas subredes junto con su máscara
-
-3. Reinicia las máquinas **pc2**, **r2** y **r3**
-
-4. Consulta las tablas de encaminamiento en todas las máquinas y routers. Comprobarás que las rutas que configuraste en el apartado anterior han desaparecido. Los pcs y ruters sólo tienen ruta a las subredes a las que están directamente conectados. Por tanto sólo se podrán comunicar con sus máquinas vecinas en cada subred
-
-5. Con la configuración actual, indica qué máquinas se pueden comunicar entre sí, especificando sus direcciones IP (anota toda esta información en el cuaderno de bitácora para repasarla luego y comprenderla)
-
-6. Modifica el fichero **/etc/network/interfaces** en los ordenadores y en los rúters de la red de forma que funcionen las siguientes rutas. Podrás utilizar rutas de máquina, de subred o rutas por defecto:  
-  * a) Conectividad entre **pc1** y **pc3** en los dos sentidos, a través de las siguientes rutas:  
-    * pc1 ➜ r1 ➜ pc3
-    * pc3 ➜ r1 ➜ pc1
-    * Ejecuta en **pc1** la orden `ping -c 3 <dirIPpc3>` para comprobar si hay conectividad entre las máquinas. Para verificar que el camino es el descrito previamente, deberás ejecutar `route` en **pc1** y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc3**. Esta entrada debería indicar que el siguiente salto es **r1**. A continuación en **r1** deberás ejecutar `route` y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc3**. Esta entrada debería indicar que **r1** no necesita ningún rúter adicional para alcanzar **pc3**
-    * De forma análoga deberás consultar las tablas de encaminamiento en el sentido inverso: pc3 ➜ r1 ➜ pc1  
-  * b) Conectividad entre **pc3** y **pc5** en los dos sentidos, a través de las siguientes rutas:  
-    * pc3 ➜ r2 ➜ pc5
-    * pc5 ➜ r2 ➜ pc3
-    * Ejecuta en **pc3** la orden `ping -c 3 <dirIPpc5>` para comprobar si hay conectividad entre las máquinas. Para verificar que el camino es el descrito previamente, deberás ejecutar `route` en **pc3** y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc5**. Esta entrada debería indicar que el siguiente salto es **r2**. A continuación en **r2** deberás ejecutar `route` y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc5**. Esta entrada debería indicar que **r2** no necesita ningún rúter adicional para alcanzar **pc5**
-    * De forma análoga deberás consultar las tablas de encaminamiento en el sentido inverso: pc5 ➜ r2 ➜ pc3
-  * c) Conectividad entre **pc1** y **pc7** en los dos sentidos, a través de las siguientes rutas:  
-    * pc1 ➜ r1 ➜ r2 ➜ pc7
-    * pc7 ➜ r2 ➜ r1 ➜ pc1
-    * Ejecuta en **pc1** la orden `ping -c 3 <dirIPpc7>` para comprobar si hay conectividad entre las máquinas. Para verificar que el camino es el descrito previamente, deberás ejecutar `route` en **pc1** y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc7**. Esta entrada debería indicar que el siguiente salto es **r1**. Después, deberás ejecutar `route` en **r1** y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc7**. Esta entrada debería indica que el siguiente salto es **r2**. A continuación en **r2** deberás ejecutar `route` y observar qué entrada de la tabla de encaminamiento se utiliza cuando se desea alcanzar **pc7**. Esta entrada debería indicar que **r2** no necesita ningún rúter adicional para alcanzar **pc7**
-    * De forma análoga deberás consultar las tablas de encaminamiento en el sentido inverso: pc7 ➜ r2 ➜ r1 ➜ pc1  
-
-7. Ejecuta en **pc1** un `traceroute` hacia **pc3** y en **pc3** un `traceroute` hacia **pc1**, para comprobar que las rutas son las especificadas
-
-8. Ejecuta en **pc3** un `traceroute` hacia **pc5** y en **pc5** uno hacia **pc3** para comprobar que las rutas son las especificadas
-
-9. Ejecuta en **pc1** un `traceroute` hacia **pc7** y en **pc7** uno hacia **pc1** para comprobar que las rutas son las especificadas. En este último `traceroute` observarás que aparecen unos *. ¿A qué crees que se debe?
-
 ### 4.1 Capturas de tráfico
-
-Antes de comenzar a realizar los siguientes ejercicios asegúrate de que las rutas entre las máquinas son las
-especificadas en el apartado anterior, y que se pueden comunicar correctamente entre sí
-
-1. Lanza `tcpdump`, almacenando los paquetes capturados en ficheros diferentes, capturando tráfico en las siguientes interfaces: **r1(eth0)**, **r2(eth0)**, **r3(eth1)** y **pc5(eth0)**
-
-2. Ejecuta en **pc1** un `ping` a **pc5** que envíe sólo 2 paquetes (`ping -c 2 <máquinaDestino>`)
-
-3. Interrumpe las 4 capturas en todas las máquinas (ejecutando en cada ventana de terminal Ctrl+C)
-
-4. En un terminal de la máquina real lanza la aplicación **wireshark** 4 veces, una para cada fichero de captura creado en el punto anterior, de forma que se puedan ver simultáneamente las distintas capturas. Observa en las capturas cómo los datagramas IP que se envían y reciben con la orden `ping` contienen un mensaje de **ICMP**. Comprueba en estos datagramas los siguientes datos de las cabeceras IP e ICMP:
-  * Dirección IP origen
-  * Dirección IP destino
-  * TTL en la cabecera IP
-  * Tipo de Protocolo en la cabecera IP
-  * tipo y Código en la cabecera ICMP
-
-5. Consultando las capturas, responde a las siguientes cuestiones:
-  * a) ¿En qué se distinguen los mensajes "de ida" del `ping` de los mensajes "de vuelta"?  
-  * b) ¿En qué capturas se pueden ver los mensajes "de ida" del ping? ¿Y los mensajes de vuelta? ¿Por qué?
-  * c) Comprueba los valores del campo TTL de la cabecera IP de todos los datagramas de todas las capturas y explica dichos valores
-
-6. Arranca de nuevo `tcpdump` en las mismas máquinas e interfaces que lo has hecho anteriormente pero guardando las capturas en otros ficheros diferentes: en **r1(eth0)**, en **r2(eth0)**, en **r3(eth1)** y en **pc5(eth0)**
-
-7. Ejecuta en **pc1** la orden `traceroute` a **pc3**  
-
-8. Cuando la orden anterior haya terminado, interrumpe las capturas ( Ctrl+C )
-
-9. A la vista del resultado que se ha obtenido en **pc1**: ¿qué saltos intermedios ha atravesado un paquete para llegar de **pc1** a **pc5**?
-
-10. Abre con **wireshark** los nuevos ficheros de captura que has obtenido. Identifica en los ficheros de capturas los siguientes paquetes:
-  * Los 3 mensajes enviados por **pc1** con TTL=1
-  * Los 3 ICMP de TTL excedido enviados por **r1**
-  * Los 3 mensajes enviados por **pc1** con TTL=2  
-  * Los 3 ICMP de TTL excedido enviados por **r2**
-  * Los 3 mensajes enviados por **pc1** con TTL=3
-  * Los 3 ICMP de puerto inalcanzable enviados como respuesta por **pc5**
-
-11. Consultando las capturas, responde a las siguientes cuestiones:
-  * a) ¿Por qué ruta van viajando los mensajes enviados por **pc1** con TTL creciente?  
-  * b) ¿Por qué ruta viajan los ICMP enviados por **r1**? ¿Qué dirección IP usa **r1** como IP de origen al enviar esos ICMP?
-  * c) ¿Por qué ruta viajan los ICMP enviados por **r2**? ¿Qué dirección IP usa **r2** como IP de origen al enviar esos ICMP?  
-  * d) ¿Por qué ruta viajan los ICMP enviados por **pc5**?
 
 ## Apéndice: Introducción al análisis del escenario en NetGUI
 
