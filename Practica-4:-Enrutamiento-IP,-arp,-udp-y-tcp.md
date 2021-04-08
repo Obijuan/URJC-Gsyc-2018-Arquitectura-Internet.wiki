@@ -124,6 +124,8 @@ obtenido. Observa y anota el valor de los siguientes campos en los mensajes de l
 
 ## 2. Escenario B: Comunicación de aplicaciones usando el protocolo UDP  
 
+### 2.1. Análisis de captura de tráfico UDP  
+
 ------
 
 
