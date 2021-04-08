@@ -140,6 +140,17 @@ En la captura **p4-udp.cap** se muestra una **comunicación UDP**. Contesta a la
 
 Descarga el fichero **lab-p4-b.zip**, que contiene un escenario de red. Descomprímelo
 
+Lanza ahora NetGUI. En el menú, elige File → Open y selecciona la carpeta **lab-p4-b** en la que está el escenario. Verás aparecer la siguiente red:
+
+![]()
+
+**Arranca** todas las máquinas de una en una, esperando que una máquina haya terminado su arranque antes de arrancar la siguiente
+
+![]()
+
+En este apartado utilizarás la orden `nc` para observar el funcionamiento de UDP en diversas situaciones. Ve ahora al anexo de esta práctica en el que se explica cómo utilizar nc para arrancar clientes y servidores UDP, y vuelve aquí después para continuar
+
+
 ------
 
 
