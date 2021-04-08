@@ -9,6 +9,7 @@
   * [1.1. Capturas de tráfico (ARP)](#11-capturas-de-tr%C3%A1fico-arp)  
 * [2. Escenario B: Comunicación de aplicaciones usando el protocolo UDP](#2-escenario-b-comunicaci%C3%B3n-de-aplicaciones-usando-el-protocolo-udp)  
   * [2.1. Análisis de captura de tráfico UDP](#21-an%C3%A1lisis-de-captura-de-tr%C3%A1fico-udp)  
+  * [2.2. ](#22-estudio-de-udp-mediante-aplicaciones-cliente-y-servidor-lanzadas-con-nc)  
 * TODO
 
 # Práctica 4: Enrutamiento IP. ARP, UDP y TCP
