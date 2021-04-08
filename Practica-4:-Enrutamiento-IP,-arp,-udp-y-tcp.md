@@ -46,7 +46,7 @@ En la **segunda parte** de la práctica se cubre el funcionamiento básico de lo
 
 ### Descargas
 
-* **Guión de la práctica en PDF**: [P4-guion.pdf]() (opcional) (es lo mismo de esta wiki)
+* **Guión de la práctica en PDF**: [P4-guion.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Download/P4-guion.pdf) (opcional) (es lo mismo de esta wiki)
 
 Ficheros que debes **descargar** para realizar la práctica:
 
