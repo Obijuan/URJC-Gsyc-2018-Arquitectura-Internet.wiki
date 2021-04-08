@@ -11,6 +11,7 @@
   * [2.1. Análisis de captura de tráfico UDP](#21-an%C3%A1lisis-de-captura-de-tr%C3%A1fico-udp)  
   * [2.2. Estudio de UDP mediante aplicaciones cliente y servidor lanzadas con nc](#22-estudio-de-udp-mediante-aplicaciones-cliente-y-servidor-lanzadas-con-nc)  
     * [2.2.1. UDP es un protocolo basado en datagramas: no hay establecimiento de la conexión](#221-udp-es-un-protocolo-basado-en-datagramas-no-hay-establecimiento-de-conexi%C3%B3n)  
+    * [2.2.2. Fragmentación IP con envíos UDP](#222-fragmentaci%C3%B3n-ip-con-env%C3%ADos-udp)  
 * TODO
 
 # Práctica 4: Enrutamiento IP. ARP, UDP y TCP
