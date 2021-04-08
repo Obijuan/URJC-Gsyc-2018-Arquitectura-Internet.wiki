@@ -129,6 +129,14 @@ obtenido. Observa y anota el valor de los siguientes campos en los mensajes de l
 
 En la captura **p4-udp.cap** se muestra una **comunicación UDP**. Contesta a las siguientes preguntas:
 
+1. ¿Cuáles son las direcciones IP y puertos involucrados en la comunicación?  
+
+2. ¿Qué información puedes extraer de la captura sobre la red en la que se ha realizado la captura?  
+
+3. ¿Cuál es el número de paquetes UDP y número de bytes de datos intercambiados?
+
+### 2.2. Estudio de UDP mediante aplicaciones cliente y servidor lanzadas con nc
+
 ------
 
 
