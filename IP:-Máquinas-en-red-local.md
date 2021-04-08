@@ -90,6 +90,8 @@ PING 8.8.8.9 (8.8.8.9) 56(84) bytes of data.
 
 Como no hay ninguna máquina en la dirección 8.8.8.9, se queda **esperando** a recibir el mensaje de respuesta, que no llega. El tiempo por defecto que se queda esperando ping es de **10 segundos**. Transcurrido este tiempo sin recibir respuesta se termina y se indica que se han recibido **0 paquetes** de respuesta
 
+Por algún motivo, no hay conectividad con la máquina cuya ip es 8.8.8.9 (o porque no existe, o porque no está arrancada, o porque los paquetes no le llegan por no tener conectividad...)
+
 
 TODO:
 
