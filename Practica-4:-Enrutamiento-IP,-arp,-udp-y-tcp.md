@@ -29,9 +29,9 @@ En la **segunda parte** de la práctica se cubre el funcionamiento básico de lo
 
 Ficheros que debes **descargar** para realizar la práctica:
 
-* **Captura 1**: 
-* **Captura 2**: 
-* **Escenario de red**:  
+* **Captura 1**:  
+* **Escenarios de red**: 
+  * **Escenario A**: [lab-p4-a.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Download/lab-p4-a.zip) 
 * **Información adicional**: 
 
 ## 1. Escenario A: Configuración enrutamiento IP
