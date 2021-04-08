@@ -219,6 +219,15 @@ paquetes deberían haberse capturado y por qué.
 
 Interrumpe la captura y comprueba si tus respuestas se corresponden con lo observado en la captura.
 
+#### 3.1.2. Cierre de conexión
+
+1. Inicia una captura en el router **r1** y guarda el contenido en un fichero  
+
+2. Interrumpe la ejecución del cliente pulsando Ctrl+C en el cliente 2. Explica cuántos paquetes deberían haberse
+capturado y por qué  
+
+Interrumpe la captura y comprueba si tus respuestas se corresponden con lo observado en la captura.
+
 ------
 
 
