@@ -200,6 +200,10 @@ Explica cuántos paquetes deberían haberse capturado y por qué como consecuenc
 
 ## 3. Escenario C: Comunicación de aplicaciones usando el protocolo TPC  
 
+En este apartado utilizarás la orden `nc` para observar el funcionamiento de TCP en diversas situaciones. Ve ahora al anexo de esta práctica en el que se explica cómo utilizar `nc` para arrancar clientes y servidores TCP, y vuelve aquí después para continuar. Utilizaremos el **mismo escenario NetGUI del apartado anterior**
+
+### 3.1. TCP es un protocolo orientado a conexión  
+
 ------
 
 
