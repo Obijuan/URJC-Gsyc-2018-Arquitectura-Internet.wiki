@@ -229,11 +229,22 @@ capturado y por qué
 
 Interrumpe la captura y comprueba si tus respuestas se corresponden con lo observado en la captura.
 
+### 3.2. Buffer de recepción en TCP
+
+### 3.3 Errores en las comunicaciones TCP
+  
 ------
 
 
-## 4. Configuración de tablas de encaminamiento mediante ficheros de configuración
+## 4. Anexo: Funcionamiento de nc
 
-### 4.1 Capturas de tráfico
+### 4.1. Tráfico UDP
 
-## Apéndice: Introducción al análisis del escenario en NetGUI
+#### 4.1.1. Aplicación servidor UDP
+#### 4.1.2. Aplicación cliente UDP
+#### 4.1.3. Envío de datos UDP
+
+### 4.2 Tráfico TCP
+#### 4.2.1. Aplicación servidor TCP
+#### 4.2.2. Aplicación cliente TCP
+#### 4.2.3. Envio de datos TCP
