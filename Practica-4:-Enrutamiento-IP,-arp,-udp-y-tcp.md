@@ -69,6 +69,24 @@ datagramas IP entre sí. Intenta realizar los mínimos cambios posibles.
 
 ### 1.1 Capturas de tráfico (ARP)  
 
+Antes de comenzar a realizar los siguientes ejercicios, espera al menos 10 minutos después de haber ejecutado el
+último ping del apartado anterior   
+**Importante**: asegúrate también que los PCs **pc1**, **pc4** y el router **r2** tienen sus tablas de enrutamiento respectivas configuradas de forma que **r2** es el router que encamina el tráfico de ida y vuelta entre **pc1** y **pc4**.
+
+1. Consulta el estado de las cachés de ARP en los pcs y en los routers. Explica su contenido  
+
+2. Arranca en **r2** y en **pc4** un `tcpdump` para capturar tráfico en su **interfaz eth0**, guardando la captura en un fichero
+
+3. Ejecuta en **pc1** un ping a **pc4** que envíe sólo 1 paquete *ICMP Echo Request* (`ping -c 1 <máquinaDestino>`)  
+
+4. Interrumpe las capturas en **r2** y **pc4** (Ctrl+C)
+
+5. Comprueba el estado de las cachés de ARP en **pc1**, **pc4**, y **r2**. Explica su contenido.  
+
+6. Arranca en un terminal de la **máquina real** la aplicación **wireshark** para cargar el fichero de captura que has
+obtenido. Observa y anota el valor de los siguientes campos en los mensajes de la captura:  
+  * Mensaje de solicitud de ARP que envía pc1 a r2.
+
 ------
 
 
