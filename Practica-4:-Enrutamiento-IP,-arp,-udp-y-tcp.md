@@ -150,6 +150,7 @@ Lanza ahora NetGUI. En el menú, elige File → Open y selecciona la carpeta **l
 
 En este apartado utilizarás la orden `nc` para observar el funcionamiento de UDP en diversas situaciones. Ve ahora al anexo de esta práctica en el que se explica cómo utilizar nc para arrancar **clientes** y **servidores UDP**, y vuelve aquí después para continuar
 
+#### 2.2.1. UDP es un protocolo basado en datagramas: no hay establecimiento de conexión  
 
 ------
 
