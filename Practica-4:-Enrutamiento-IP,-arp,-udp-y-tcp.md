@@ -21,7 +21,8 @@
   * [3.3. Errores en las comunicaciones TCP](#33-errores-en-las-comunicaciones-tcp)  
 * [4. Anexo: Funcionamiento de nc](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Practica-4:-Enrutamiento-IP,-arp,-udp-y-tcp#4-anexo-funcionamiento-de-nc)  
   * [4.1. Tráfico UDP](#41-tr%C3%A1fico-udp)  
-  * [4.1. Aplicación servidor UDP](#411-aplicaci%C3%B3n-servidor-udp)  
+    * [4.1.1. Aplicación servidor UDP](#411-aplicaci%C3%B3n-servidor-udp)  
+    * [4.1.2. Aplicación cliente UDP](#412-aplicaci%C3%B3n-cliente-udp)  
 * TODO
 
 # Práctica 4: Enrutamiento IP. ARP, UDP y TCP
