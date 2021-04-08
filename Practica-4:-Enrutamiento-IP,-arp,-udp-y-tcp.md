@@ -27,8 +27,7 @@
   * [4.2. Tráfico TCP](#42-tr%C3%A1fico-tcp)  
     * [4.2.1. Aplicación servidor TCP](#421-aplicaci%C3%B3n-servidor-tcp)  
     * [4.2.2. Aplicación cliente TCP](#422-aplicaci%C3%B3n-cliente-tcp)  
-
-* TODO
+    * [4.2.3. Envío de datos TCP](#423-envio-de-datos-tcp)  
 
 # Práctica 4: Enrutamiento IP. ARP, UDP y TCP
 
