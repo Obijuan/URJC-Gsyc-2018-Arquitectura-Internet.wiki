@@ -85,7 +85,40 @@ Antes de comenzar a realizar los siguientes ejercicios, espera al menos 10 minut
 
 6. Arranca en un terminal de la **máquina real** la aplicación **wireshark** para cargar el fichero de captura que has
 obtenido. Observa y anota el valor de los siguientes campos en los mensajes de la captura:  
-  * Mensaje de solicitud de ARP que envía **pc1** a **r2**
+  * Mensaje de solicitud de ARP que envía **pc1** a **r2**  
+    * Dirección Ethernet destino  
+    * Dirección Ethernet origen  
+    * Tipo en la cabecera Ethernet  
+    * Contenido del mensaje de solicitud de ARP: localiza el campo que contiene la dirección IP de la máquina sobre la que se está preguntando su dirección Ethernet
+  * Mensaje de solicitud de ARP que envía **r2** a **pc4**
+    * Dirección Ethernet destino
+    * Dirección Ethernet origen
+    * Tipo en la cabecera Ethernet
+    * Contenido del mensaje de solicitud de ARP: localiza el campo que contiene la dirección IP de la máquina sobre la que se está preguntando su dirección Ethernet
+  * Mensaje de respuesta de ARP que envía **pc4** a **r2**
+    * Dirección Ethernet destino
+    * Dirección Ethernet origen
+    * Tipo en la cabecera Ethernet
+    * Contenido del mensaje de respuesta de ARP: localiza el campo que contiene la dirección Ethernet solicitada
+  * Mensaje de respuesta de ARP que envía **r2** a **pc1**.
+    * Dirección Ethernet destino
+    * Dirección Ethernet origen
+    * Tipo en la cabecera Ethernet
+    * Contenido del mensaje de respuesta de ARP: localiza el campo que contiene la dirección Ethernet solicitada
+  * Datagrama IP que envía **pc1** a **pc4**
+    * Dirección Ethernet destino
+    * Dirección Ethernet origen
+    * Tipo en la cabecera Ethernet
+    * Dirección IP origen
+    * Dirección IP destino
+    * Campo TTL
+  * Datagrama IP que envía pc4 a pc1.
+    * Dirección Ethernet destino
+    * Dirección Ethernet origen
+    * Tipo en la cabecera Ethernet
+    * Dirección IP origen
+    * Dirección IP destino
+    * Campo TTL
 
 ------
 
