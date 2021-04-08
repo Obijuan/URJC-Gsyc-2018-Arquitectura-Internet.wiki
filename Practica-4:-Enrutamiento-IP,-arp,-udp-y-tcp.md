@@ -66,6 +66,7 @@ nueva configuración aunque se apague y vuelva a encenderse
 7. Apaga **r1** y **r4**. Realiza los cambios necesarios para que **pc1**, **pc2**, **pc3** y **pc4** puedan seguir intercambiando
 datagramas IP entre sí. Intenta realizar los mínimos cambios posibles.
 
+### 1.1 Capturas de tráfico (ARP)  
 
 ------
 
