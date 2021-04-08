@@ -142,13 +142,13 @@ Descarga el fichero **lab-p4-b.zip**, que contiene un escenario de red. Descompr
 
 Lanza ahora NetGUI. En el menú, elige File → Open y selecciona la carpeta **lab-p4-b** en la que está el escenario. Verás aparecer la siguiente red:
 
-![]()
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Images/Escenario-B-01.png)
 
 **Arranca** todas las máquinas de una en una, esperando que una máquina haya terminado su arranque antes de arrancar la siguiente
 
-![]()
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Images/Escenario-B-02.png)
 
-En este apartado utilizarás la orden `nc` para observar el funcionamiento de UDP en diversas situaciones. Ve ahora al anexo de esta práctica en el que se explica cómo utilizar nc para arrancar clientes y servidores UDP, y vuelve aquí después para continuar
+En este apartado utilizarás la orden `nc` para observar el funcionamiento de UDP en diversas situaciones. Ve ahora al anexo de esta práctica en el que se explica cómo utilizar nc para arrancar **clientes** y **servidores UDP**, y vuelve aquí después para continuar
 
 
 ------
