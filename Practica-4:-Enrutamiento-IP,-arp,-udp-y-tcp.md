@@ -15,6 +15,7 @@
     * [2.2.3. UDP es un protocolo basado en datagramas: no hay cierre de conexión](#223-udp-es-un-protocolo-basado-en-datagramas-no-hay-cierre-de-conexi%C3%B3n)  
 * [3. Escenario C: Comunicación de aplicaciones usando el protocolo TCP](#3-escenario-c-comunicaci%C3%B3n-de-aplicaciones-usando-el-protocolo-tpc)  
   * [3.1. TCP es un protocolo orientado a conexión](#31-tcp-es-un-protocolo-orientado-a-conexi%C3%B3n)  
+    * [3.1.1. Establecimiento de conexión](#311-establecimiento-de-conexi%C3%B3n)  
 * TODO
 
 # Práctica 4: Enrutamiento IP. ARP, UDP y TCP
