@@ -205,6 +205,9 @@ En este apartado utilizarás la orden `nc` para observar el funcionamiento de TC
 
 ### 3.1. TCP es un protocolo orientado a conexión  
 
+#### 3.1.1. Establecimiento de conexión
+
+
 ------
 
 
