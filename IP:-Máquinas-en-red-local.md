@@ -97,9 +97,7 @@ Por algún motivo, no hay conectividad con la máquina cuya ip es 8.8.8.9 (o por
 
 Las **direcciones IP** se dividen en **dos campos** cuyos tamaños son **variables**. Los primeros **N bits** se usan para **identificar la subred**. Cada Subred, o grupo de máquinas conectadas en la misma red, tiene asignado un número. El resto de bits (32-N) se usan para **identificar a la máquina** (host) dentro de esa subred. Cada máquina de una subred tiene asignado un número
 
-(Dibujo)
-
-
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/s5-ip-1/Images/ip-address-03.svg)
 
 TODO:
 
