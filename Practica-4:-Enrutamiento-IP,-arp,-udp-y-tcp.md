@@ -320,6 +320,12 @@ pc2:~# nc -u -p 6666 200.0.0.1 7777
 
 #### 4.1.3. Envío de datos UDP
 
+Una vez lanzadas las aplicaciones servidor UDP y cliente UDP, el cliente puede enviarle líneas de texto al servidor. Después de que el cliente haya enviado al menos una línea de texto al servidor, todo lo que escribamos a través de la entrada estándar de un extremo será enviado al otro extremo como datagramas UDP: si escribimos en el terminal de la aplicación cliente, esto será enviado a la aplicación servidor, y viceversa
+
+Para interrumpir la ejecución de estas aplicaciones se debe utilizar Ctrl+C
+
+### 4.2 Tráfico TCP
+
 ------
 
 
@@ -330,7 +336,7 @@ pc2:~# nc -u -p 6666 200.0.0.1 7777
 
 
 
-### 4.2 Tráfico TCP
+
 #### 4.2.1. Aplicación servidor TCP
 #### 4.2.2. Aplicación cliente TCP
 #### 4.2.3. Envio de datos TCP
