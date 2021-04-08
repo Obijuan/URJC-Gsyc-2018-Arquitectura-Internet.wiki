@@ -92,14 +92,13 @@ Como no hay ninguna máquina en la dirección 8.8.8.9, se queda **esperando** a 
 
 Por algún motivo, no hay conectividad con la máquina cuya ip es 8.8.8.9 (o porque no existe, o porque no está arrancada, o porque los paquetes no le llegan por no tener conectividad...)
 
+## Esquema de IP: dirección de red + dirección de máquina
 
 TODO:
 
-* Trabajar con direcciones ip para coger soltura
 * Esquema de ips: Direccion de red + direccion de máquina
 * Configuración de redes ip con ifconfig
 * comunicando mis máquinas con ping
-
 
 
 # Ejercicios para practicar
