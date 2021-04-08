@@ -40,6 +40,12 @@ Descarga el fichero **lab-p4-a.zip**, que contiene un escenario de red y descomp
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Images/Escenario-A-01.png)
 
+**Arranca** todas las máquinas de una en una, esperando que una máquina haya terminado su arranque antes de arrancar la siguiente.
+
+1. Observa las **direcciones IP** que aparecen configuradas en el escenario de red. Comprobarás que todas las máquinas 
+excepto **r3** tienen ya configurada su dirección IP. Comprueba **qué rutas** tienen configuradas
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Images/Escenario-A-02.png)  
 
 ------
 
