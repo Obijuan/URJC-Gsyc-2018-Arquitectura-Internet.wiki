@@ -85,69 +85,13 @@ Antes de comenzar a realizar los siguientes ejercicios, espera al menos 10 minut
 
 6. Arranca en un terminal de la **máquina real** la aplicación **wireshark** para cargar el fichero de captura que has
 obtenido. Observa y anota el valor de los siguientes campos en los mensajes de la captura:  
-  * Mensaje de solicitud de ARP que envía pc1 a r2.
+  * Mensaje de solicitud de ARP que envía **pc1** a **r2**
 
 ------
 
 
 
 ## 2. Análisis de la fragmentación en IP
-
-Carga en **wireshark** el fichero **P3-cap2.cap**
-
-**Responde** a las siguientes preguntas:
-
-1. ¿Crees que **IP** está aplicando **fragmentación** en alguno de los datagramas mostrados en la captura? Piensa en argumentos y evidencias que puedan justicar tu respuesta
-
-2. ¿Cuántos **datagramas IP completos** se pueden encontrar en esta captura? En caso de que se haya aplicado fragmentación sobre alguno de ellos, indica los siguientes datos para cada datagrama fragmentado:  
-  * a) Identificador del datagrama.  
-  * b) Número total de fragmentos en que ha sido dividido.  
-  * c) Número de secuencia de captura en wireshark (panel superior, primera columna a la izquierda) del fragmento que ha permitido reconstruir por completo el datagrama  
-  * d) ¿Cuál es el primer fragmento? Indica su número de secuencia de captura en Wireshark. ¿Por qué sabemos que lo es?  
-  * e) ¿Cuál es el último fragmento? Indica su número de secuencia de captura en Wireshark. ¿Por qué sabemos que lo es?  
-
-3. Estima cuál es el tamaño de la **MTU** de la capa por debajo de IP que está provocando que se realice fragmentación (si es que en verdad se produce fragmentación). Comprueba, para los fragmentos de datagramas que encuentres en la captura, el valor del campo offset de fragmentación. Verifica que los valores permiten reconstruir el datagrama original
-
-## 3. Configuración de tablas de encaminamiento con route
-
-Lanza ahora **NetGUI** y abre el escenario **P3-escenario**. Te aparecerá la siguiente red:
-
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Images/Escenario-01.png)
-
-Este escenario realiza una configuración asignando **direcciones IP** a **todas las interfaces** de las máquinas, excepto a pc2. Esta configuración inicial está almacenada en el fichero **/etc/network/interfaces** de cada una de las máquinas, tal y como se ha visto en la práctica anterior
-
-**Arranca** únicamente las siguientes máquinas: **pc2**, **pc5**, **r2** y **r3**. Esto es lo que te aparecerá:
-
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p3-ip-icmp/Images/Escenario-02.png)
-
-Teniendo en cuenta que **sólo están estas máquinas arrancadas**, responde a las siguientes **cuestiones**:
-
-1. Escribe en **pc2** la orden `ping 127.0.0.1`. ¿Obtienes mensajes de respuesta? ¿Quién está enviando esos mensajes de respuesta? Con la orden `route` puedes consultar la **tabla de encaminamiento**. Comprueba la tabla de encaminamiento de **pc2** para ayudarte a entender lo que está pasando
-
-2. Modifica el fichero **/etc/network/interfaces** de **pc2** para que pc2 tenga una **dirección IP** acorde a la subred a la que está conectado. (Nota: Deberás consultar previamente la máscara de la subred que tienen las otras máquinas conectadas a la misma subred que pc2 y que estén arrancadas en ese momento). **Reinicia** la red en pc2 para que se **aplique la configuración** que has escrito en el fichero **/etc/network/interfaces**
-
-3. Comprueba con `route` cómo en **pc2**, tras asignar la dirección IP a su interfaz de red, se ha añadido automáticamente una nueva entrada en la tabla de encaminamiento. Con esta tabla de encaminamiento en **pc2**, ¿a qué otras direcciones IP crees que podrá **pc2** enviar datagramas IP?
-
-4. Dado que el resto de las máquinas tienen ya configurada una dirección IP, deberías poder suponer cuál es el contenido de su **tabla de encaminamiento**:  
-  * ¿Cuál crees que será la tabla de encaminamiento de **pc5**?. Compruébalo consultando su tabla. Con esta tabla de encaminamiento, ¿a que otras direcciones IP crees que pc5 podrá enviar datagramas IP?
-  * ¿Cuál crees que será la tabla de encaminamiento de **r3**?. Compruébalo consultando su tabla. Con esta tabla de encaminamiento, ¿crees que **r3** puede enviar datagramas IP a **pc2** y **pc5**? ¿Y a **pc9**?
-  * ¿Cuál crees que será la tabla de encaminamiento de **r2**?. Compruébalo consultando su tabla. Con esta tabla de encaminamiento, ¿crees que **r2** puede enviar datagramas IP a **pc2** y **pc5**?. ¿Y a **pc7**?
-
-5. Haz `ping` desde **pc2** a **pc5** y haz `ping` desde **pc5** a la dirección de **r3(eth0)**. Ten en cuenta que no puedes utilizar los nombres pc2, pc5, etc en el comando ping, sino que **debes usar las direcciones IP correspondientes**. ¿Funcionan estos comandos ping? ¿Qué entradas de las tablas de encaminamiento se consultan en cada caso?
-
-6. Haz un `ping` de **pc2** a la dirección de **r3(eth1)**. ¿Funciona este ping? ¿Por qué?
-
-7. Añade una ruta con el comando `route` en **pc2** para que los datagramas IP que no sean para su propia subred los envíe a traves del router **r3** a otras direcciones (según corresponda en cada caso). Comprueba después que la nueva configuración ha funcionado en **r3**
-
-8. Haz ahora `ping` de **pc2** a **r2(eth2)**. ¿Funciona este ping? ¿Qué entradas de las tablas de encaminamiento se consultan?  
-
-9. Haz `ping` de **pc1** a **pc8**. ¿Por qué no funciona este ping?
-
-10. En función del contenido actual de las tablas de encaminamiento de las máquinas y del **router**, explica qué máquinas de la red **no podrán comunicarse** con el resto, en la situación actual
-
-11. Añade las rutas que consideres necesarias utilizando el comando `route` para que funcione un **ping** de **pc2** a **pc5** y de **pc2** a **pc8**. Ten en cuenta que podrás utilizar rutas de máquinas, rutas de subred o ruta por defecto
-
-12. Indica si crees que con la configuración que has realizado funcionará un **ping** de **pc8** a **pc2** y de **pc9** a **pc2**. Compruébalo
 
 ## 4. Configuración de tablas de encaminamiento mediante ficheros de configuración
 
