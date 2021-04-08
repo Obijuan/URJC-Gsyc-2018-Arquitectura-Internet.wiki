@@ -189,6 +189,16 @@ Interrumpe ahora la captura y comprueba si tus suposiciones son correctas. Expli
 
 #### 2.2.3. UDP es un protocolo basado en datagramas: no hay cierre de conexión    
 
+1. Inicia una captura en el router **r1**. Esta vez no es necesario guardar el contenido en un fichero  
+
+2. Interrumpe la ejecución del cliente pulsando Ctrl+C
+
+3. Interrumpe la ejecución del servidor pulsando Ctrl+C
+
+Explica cuántos paquetes deberían haberse capturado y por qué como consecuencia de terminar el cliente con Ctrl+C. Interrumpe la captura y comprueba tu suposición.
+
+## 3. Escenario C: Comunicación de aplicaciones usando el protocolo TPC  
+
 ------
 
 
