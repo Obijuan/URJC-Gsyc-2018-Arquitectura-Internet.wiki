@@ -138,6 +138,8 @@ En la captura **p4-udp.cap** se muestra una **comunicación UDP**. Contesta a la
 
 ### 2.2. Estudio de UDP mediante aplicaciones cliente y servidor lanzadas con nc
 
+Descarga el fichero **lab-p4-b.zip**, que contiene un escenario de red. Descomprímelo
+
 ------
 
 
