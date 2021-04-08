@@ -166,7 +166,24 @@ Explica qué paquetes deberían haberse capturado. Observa la captura y comprueb
 
 #### 2.2.2. Fragmentación IP con envíos UDP  
 
+1. Inicia una nueva captura en el router **r1** para que guarde los paquetes capturados en un fichero  
 
+2. Escribe en el terminal donde tienes lanzado el cliente 20 líneas de texto, pulsando una letra cualquiera del teclado
+(con el tamaño por defecto del terminal de NetGUI, cada línea permite escribir 80 caracteres, así que estarás
+generando una línea de 80x20=1600 carácteres, cada uno de ellos ocupando 1 byte)  
+
+3. A continuación pulsa la tecla ENTER
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Images/Escenario-B-03.png)  
+
+Antes de observar en la captura lo que ha ocurrido responde a estas preguntas:
+3.1. ¿cuántos datagramas UDP crees que se han enviado, y por qué?  
+3.2. ¿cuántos datagramas IP crees que se han enviado, y por qué?  
+3.3. ¿cuántos bytes de datos irán en cada datagrama UDP?  
+
+Interrumpe ahora la captura y comprueba si tus suposiciones son correctas. Explica razonadamente el número de datagramas UDP, el número de datagramas IP, y el número de bytes de datos que va en cada uno de los datagramas UDP
+
+#### 2.2.3. UDP es un protocolo basado en datagramas: no hay cierre de conexión    
 
 ------
 
