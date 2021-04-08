@@ -35,10 +35,10 @@
 
 En la **primera parte** de esta práctica se afianzan los siguientes conceptos y capacidades:
 * Trabajar con escenarios de red preconfigurados
-* Estudiar las direcciones IP y las tablas de encaminamiento existentes en máquinas preconfiguradas,
+* Estudiar las direcciones IP y las tablas de encaminamiento existentes en máquinas preconfiguradas
 * Realizar cambios a tablas de encaminamiento para cumplir las condiciones pedidas
 * Elegir direcciones IP y máscaras de subred apropiadas
-* Estudiar la salida del comando `traceroute` para deducir las rutas entre máquinas.
+* Estudiar la salida del comando `traceroute` para deducir las rutas entre máquinas
 
 En la **segunda parte** de la práctica se cubre el funcionamiento básico de los **protocolos de nivel de transporte** UDP y TCP.
 
