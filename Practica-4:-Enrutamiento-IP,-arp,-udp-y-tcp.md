@@ -18,6 +18,7 @@
     * [3.1.1. Establecimiento de conexión](#311-establecimiento-de-conexi%C3%B3n)  
     * [3.1.2. Cierre de conexión](#312-cierre-de-conexi%C3%B3n)  
   * [3.2. Buffer de recepción en TCP](#32-buffer-de-recepci%C3%B3n-en-tcp)  
+  * [3.3. Errores en las comunicaciones TCP](#33-errores-en-las-comunicaciones-tcp)  
 * TODO
 
 # Práctica 4: Enrutamiento IP. ARP, UDP y TCP
