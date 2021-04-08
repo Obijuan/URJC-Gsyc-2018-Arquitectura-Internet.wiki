@@ -278,6 +278,24 @@ En esta práctica utilizaremos la aplicación `nc` para arrancar aplicaciones qu
 
 #### 4.1.1. Aplicación servidor UDP
 
+Para arrancar una aplicación que funciona como servidor utilizando el protocolo UDP ejecutaremos la siguiente orden:
+
+```
+nc -u -l -p <Pto-Loc>
+```
+
+Donde:
+
+* `<Pto-Loc>` es el número de puerto local UDP en el que la aplicación servidor esperará recibir los datagramas UDP de una aplicación cliente
+
+Por ejemplo, si queremos arrancar una aplicación servidor UDP en el puerto 7777 de la máquina **pc1** utilizaremos la siguiente orden:
+
+```
+pc1:~# nc -u -l -p 7777
+```
+
+#### 4.1.2. Aplicación cliente UDP
+
 ------
 
 
@@ -285,7 +303,7 @@ En esta práctica utilizaremos la aplicación `nc` para arrancar aplicaciones qu
 
 
 
-#### 4.1.2. Aplicación cliente UDP
+
 #### 4.1.3. Envío de datos UDP
 
 ### 4.2 Tráfico TCP
