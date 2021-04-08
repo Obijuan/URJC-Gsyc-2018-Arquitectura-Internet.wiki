@@ -96,7 +96,12 @@ Por algún motivo, no hay conectividad con la máquina cuya ip es 8.8.8.9 (o por
 
 TODO:
 
-* Esquema de ips: Direccion de red + direccion de máquina
+* De los 32 bits, los n primeros indican la subred (o segmento), y los 32-n siguientes la máquina dentro de la subred
+* Dibujo en binario con la separación
+* Ejemplos de red local con varias máquinas y sus IPs
+
+TODO:
+
 * Configuración de redes ip con ifconfig
 * comunicando mis máquinas con ping
 
