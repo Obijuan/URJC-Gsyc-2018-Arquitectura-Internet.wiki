@@ -8,6 +8,7 @@
 * [1. Escenario A: Configuración enrutamiento IP](#1-escenario-a-configuraci%C3%B3n-enrutamiento-ip)  
   * [1.1. Capturas de tráfico (ARP)](#11-capturas-de-tr%C3%A1fico-arp)  
 * [2. Escenario B: Comunicación de aplicaciones usando el protocolo UDP](#2-escenario-b-comunicaci%C3%B3n-de-aplicaciones-usando-el-protocolo-udp)  
+  * [2.1. Análisis de captura de tráfico UDP](#21-an%C3%A1lisis-de-captura-de-tr%C3%A1fico-udp)  
 * TODO
 
 # Práctica 4: Enrutamiento IP. ARP, UDP y TCP
