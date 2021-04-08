@@ -153,6 +153,20 @@ En este apartado utilizarás la orden `nc` para observar el funcionamiento de UD
 
 #### 2.2.1. UDP es un protocolo basado en datagramas: no hay establecimiento de conexión  
 
+1. Inicia una captura en el router **r1**.  (Esta captura puedes realizarla sin necesidad de guardar el contenido en un fichero. La utilizaremos para ver los paquetes que se generan. Para ello ejecuta en r1: `tcpdump -i eth0`  
+
+2. Usando `nc` lanza una aplicación servidor UDP en la máquina 12.0.0.10 y puerto 11111: `nc -u -l -p 11111`    
+
+3. Usando `nc` lanza una aplicación cliente UDP en la máquina 11.0.0.10 para que se comunique con el servidor. (no envíes datos ni desde el cliente al servidor ni desde el servidor al cliente), desde el puerto local 33333: `nc -u -p 33333 12.0.0.10 11111`  
+
+4. Interrumpe la captura  
+
+Explica qué paquetes deberían haberse capturado. Observa la captura y comprueba tu suposición.
+
+#### 2.2.2. Fragmentación IP con envíos UDP  
+
+
+
 ------
 
 
