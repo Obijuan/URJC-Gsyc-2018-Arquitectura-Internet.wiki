@@ -36,7 +36,7 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 ## 1. Escenario A: Configuración enrutamiento IP
 
-Descarga el fichero **lab-p4-a.zip**, que contiene un escenario de red y descomprímelo. Lanza ahora NetGUI. En el menú, elige File → Open y selecciona la **lab-p4-a**. Verás aparecer la siguiente red:
+Descarga el fichero **lab-p4-a.zip**, que contiene un escenario de red y descomprímelo. Lanza ahora NetGUI. En el menú, elige File → Open y selecciona la carpeta **lab-p4-a**. Verás aparecer la siguiente red:
 
 
 
