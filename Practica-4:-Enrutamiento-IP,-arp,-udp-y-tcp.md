@@ -232,6 +232,28 @@ Interrumpe la captura y comprueba si tus respuestas se corresponden con lo obser
 
 ### 3.2. Buffer de recepción en TCP
 
+Vamos a visualizar los bufferes in/out (recepción/emisión) en TCP. Inicia una captura en el terminal de r1 guardando el contenido en un fichero
+
+1. Lanza una aplicación servidor utilizando `nc` en la máquina 12.0.0.10 que acepte conexiones en el puerto TCP 11111 (arráncala en segundo plano): `nc -l -p 11111 &`
+
+2. Lanza una aplicación cliente con nc en la máquina 11.0.0.10 para que se conecte al servidor, desde el puerto local TCP 33333: `nc -p 33333 12.0.0.10 11111`  
+
+3. Observa el estado que muestra `netstat -tna` en el servidor y sus buffers  
+
+4. Trae a primer plano la ejecución de nc ejecutando en el terminal: `fg`  
+
+5. Pausa con Ctrl+Z la ejecución de `nc` en el servidor, para que la aplicación del servidor siga arrancada pero no se ejecute, por tanto, si TCP en el lado servidor recibe datos, estos no se se van a leer en nc quedarán almacenados en la cola de entrada de la implementación de TCP
+
+6. Para ver cómo los datos se quedan almacenados en el servidor, envía una cadena de caracteres desde el cliente y pulsa INTRO
+
+7. Ejecuta `netstat -tna` en el servidor para ver cómo esos datos se quedan en el buffer de recepción y no los lee la aplicación
+
+8. Interrumpe la captura y fíjate cómo hay un asentimiento que indica que todos los datos han sido recibidos. Dado que la aplicación servidor está suspendida, los datos se encuentran almacenados en el buffer de recepción de la implementación de TCP, en el kernel del sistema operativo, pero no los ha leído aún la aplicación servidora arrancada con nc
+
+9. Trae a primer plano la ejecución del servidor, para ello usa `fg`. Verás como los datos que habías enviado desde el cliente se muestran en la pantalla. El servidor los ha leído del buffer de recepción y el buffer está vacío. 
+
+Una vez realizada la prueba puedes interrumpir la ejecución del cliente y el servidor
+
 ### 3.3 Errores en las comunicaciones TCP
   
 ------
