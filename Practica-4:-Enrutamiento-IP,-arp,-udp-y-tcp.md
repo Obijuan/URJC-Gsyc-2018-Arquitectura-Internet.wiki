@@ -47,33 +47,29 @@ excepto **r3** tienen ya configurada su dirección IP. Comprueba **qué rutas** 
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Images/Escenario-A-02.png)  
 
+2. Comprueba que en **pc1** no funciona un `ping` a la dirección 30.0.0.2. ¿Por qué? Realiza los cambios necesarios
+en la configuración de **pc1** para que dicho ping funcione. Realiza los cambios de forma que pc1 mantenga su
+nueva configuración aunque se apague y vuelva a encenderse
+
+3. La máquina **r3** no tiene configuradas sus interfaces de red. Configura direcciones IP adecuadas para sus interfaces
+**eth0**, **eth1** y **eth2**, de forma que dicha configuración se mantenga después de apagar y volver a encender r3
+
+4. Realiza los cambios necesarios para que **pc2** y **pc3** puedan intercambiar datagramas IP y lo hagan por las siguientes rutas:  
+  * Desde **pc2** a **pc3**: pc2 ➜ r3 ➜ pc3 
+  * Desde **pc3** a **pc2**: pc3 ➜ r4 ➜ r2 ➜ pc2
+  * Intenta realizar los mínimos cambios posibles. Comprueba que las rutas seguidas son las pedidas ejecutando traceroute desde **pc2** a **pc3** y viceversa
+
+5. Realiza los cambios necesarios para que **pc4** pueda intercambiar datagramas IP con **pc1**, **pc2** y **pc3**, independientemente de la ruta por la que lo haga. Intenta realizar los mínimos cambios posibles.
+
+6. Localiza qué máquinas de entre **pc1**, **pc2**, **pc3** y **pc4** no pueden intercambiar datagramas entre sí. Realiza los cambios necesarios para que puedan. Intenta realizar los mínimos cambios posibles.
+
+7. Apaga **r1** y **r4**. Realiza los cambios necesarios para que **pc1**, **pc2**, **pc3** y **pc4** puedan seguir intercambiando
+datagramas IP entre sí. Intenta realizar los mínimos cambios posibles.
+
+
 ------
 
-## 1. Análisis de la cabecera IP
 
-Carga en **Wireshark** el fichero de captura **P3-cap1.cap**
-
-Selecciona el **primer paquete** y despliega los campos de la **cabecera IP**, en la zona donde se muestran los detalles de los protocolos para el paquete que está seleccionado.
-
-**Responde** a las siguientes preguntas:
-
-1. ¿Cuál es la dirección **IP origen** y la dirección **IP destino** del paquete?
-
-2. ¿Crees que las máquinas que se están comunicando son **vecinas** y se están comunicando directamente o crees que lo hacen a través de uno o más **routers**? Piensa en los argumentos y evidencias que pueden justificar tu respuesta
-
-3. Indica el valor del **campo TTL** para este paquete
-
-4. Indica cuál es la **longitud total** del campo de datos de este datagrama. 
-
-Ahora selecciona el **segundo paquete** de la secuencia mostrada en el archivo de captura
-
-5. ¿Cuál es el valor del **campo TTL** en este caso?
-
-6. Sabiendo que la captura de tráfico se ha realizado en la **máquina destinataria** del paquete, y que inicialmente el paquete lo envió la máquina origen con TTL=128, indica cuántos **routers intermedios** ha atravesado dicho paquete
-
-7. Indica cuál es la **longitud total** del **campo de datos** de este datagrama
-
-8. ¿Qué protocolo de nivel superior a IP debe recibir, en la máquina de destino el mensaje de datos encapsulado dentro del datagrama?
 
 ## 2. Análisis de la fragmentación en IP
 
