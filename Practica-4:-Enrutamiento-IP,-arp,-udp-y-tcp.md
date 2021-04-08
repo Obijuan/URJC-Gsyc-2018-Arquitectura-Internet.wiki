@@ -351,9 +351,22 @@ pc1:~# nc -l -p 7777
 
 #### 4.2.2. Aplicación cliente TCP
 
+Para arrancar una aplicación que funciona como cliente utilizando el protocolo TCP ejecutaremos la siguiente orden:
 
-------
+```
+nc -p <Pto-Loc> <IP-dest> <Pto-dest>
+```
+Donde:
 
+* `<Pto-Loc>` es el número de puerto local TCP en el que la aplicación cliente esperará recibir los mensajes de la aplicación servidor TCP  
+* `<IP-dest>` es la dirección IP de la máquina donde se está ejecutando la aplicación servidor TCP  
+* `<Pto-dest>` es el número de puerto TCP en el que escucha la aplicación servidor TCP  
 
+Por ejemplo, si queremos arrancar una aplicación cliente TCP que utilice el puerto origen 6666 para establecer una conexión TCP con un servidor TCP que escuche en el puerto destino 7777 de la máquina 200.0.0.1, utilizaremos la siguiente orden:
 
+```
+pc2:~# nc -p 6666 200.0.0.1 7777
+```
 #### 4.2.3. Envio de datos TCP
+
+
