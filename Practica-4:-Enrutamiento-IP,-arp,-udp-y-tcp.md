@@ -38,6 +38,7 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 Descarga el fichero **lab-p4-a.zip**, que contiene un escenario de red y descomprímelo. Lanza ahora NetGUI. En el menú, elige File → Open y selecciona la carpeta **lab-p4-a**. Verás aparecer la siguiente red:
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Images/Escenario-A-01.png)
 
 
 ------
