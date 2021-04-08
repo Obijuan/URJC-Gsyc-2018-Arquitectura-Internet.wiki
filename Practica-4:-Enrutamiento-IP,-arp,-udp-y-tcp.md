@@ -127,6 +127,8 @@ obtenido. Observa y anota el valor de los siguientes campos en los mensajes de l
 
 ### 2.1. Análisis de captura de tráfico UDP  
 
+En la captura **p4-udp.cap** se muestra una **comunicación UDP**. Contesta a las siguientes preguntas:
+
 ------
 
 
