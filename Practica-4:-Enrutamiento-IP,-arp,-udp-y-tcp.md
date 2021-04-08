@@ -368,4 +368,10 @@ pc2:~# nc -p 6666 200.0.0.1 7777
 ```
 #### 4.2.3. Envio de datos TCP
 
+Una vez iniciada la aplicación servidor TCP, ésta se queda esperando recibir mensajes de una aplicación cliente TCP
 
+Una vez iniciada la aplicación cliente TCP, ésta intercambiará unos mensajes de control (apertura de conexión) con la aplicación servidor, por lo que es imprescindible que dicha aplicación servidor haya sido lanzada antes
+
+Si la comunicación entre ambas aplicaciones es posible, a partir de este momento todo lo que escribamos a través de la entrada estándar de una aplicación será enviada a la otra: si escribimos en el terminal de la aplicación cliente,esto será enviado a la aplicación servidor, y viceversa
+
+Para interrumpir la ejecución de estas aplicaciones se debe utilizar Ctrl+C.
