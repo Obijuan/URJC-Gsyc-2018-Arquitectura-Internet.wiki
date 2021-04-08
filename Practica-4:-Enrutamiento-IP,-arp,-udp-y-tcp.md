@@ -297,6 +297,28 @@ pc1:~# nc -u -l -p 7777
 
 #### 4.1.2. Aplicación cliente UDP
 
+Para arrancar una aplicación que funciona como cliente utilizando el protocolo UDP ejecutaremos la siguiente orden:
+
+```
+nc -u -p <Pto-Loc> <IP-dest> <Pto-dest>
+```
+
+Donde:
+
+* `<Pto-Loc>`: es el número de puerto local UDP en el que la aplicación cliente esperará recibir los datagramas UDP que vengan del servidor
+
+* `<IP-dest>`: es la dirección IP de la máquina donde se está ejecutando la aplicación servidor UDP
+
+* `<Pto-dest>`: es el número de puerto UDP en el que escucha la aplicación servidor UDP
+
+Por ejemplo, si queremos arrancar una aplicación cliente UDP que espere recibir datagramas UDP en el puerto 6666 y que envíe datagramas UDP a la dirección IP 200.0.0.1 y puerto 7777 (donde se encuentra esperando recibir datagramas UDP la aplicación servidor) utilizaremos la siguiente orden:
+
+```
+pc2:~# nc -u -p 6666 200.0.0.1 7777
+```
+
+#### 4.1.3. Envío de datos UDP
+
 ------
 
 
@@ -305,7 +327,7 @@ pc1:~# nc -u -l -p 7777
 
 
 
-#### 4.1.3. Envío de datos UDP
+
 
 ### 4.2 Tráfico TCP
 #### 4.2.1. Aplicación servidor TCP
