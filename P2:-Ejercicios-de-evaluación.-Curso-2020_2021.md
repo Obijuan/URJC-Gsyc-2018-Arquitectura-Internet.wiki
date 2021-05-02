@@ -34,10 +34,8 @@ Ficheros que debes **descargar** para realizar los ejercicios:
 
 ## Parte 1. xxxxx
 
-**Abre** el fichero de captura `evp1-captura1.cap` con [wireshark](https://www.wireshark.org/) y **responde** a las siguientes preguntas:
 
-1. ¿Cuántas tramas se han capturado en total?  
-
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P2/Images/p2-01.png)
 
 
 ## Parte 2. xxx
