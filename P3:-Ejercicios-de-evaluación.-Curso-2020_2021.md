@@ -45,7 +45,7 @@ Selecciona la **trama número 16** y **responde** a las siguientes preguntas:
 
 2. Indica el valor del **campo TTL** para este paquete
 
-3. ¿Las máquinas implicadas son **vecinas** y se están comunicando directamente? Justifica tu respuesta
+3. ¿Las máquinas implicadas son **vecinas** y se están comunicando directamente? Justifica tu respuesta. En caso de que no sean vecinas indica el número de rúters que ha atravesado el paquete
 
 4. Indica cuál es la **longitud** del **campo de datos** de este datagrama IP
 
@@ -60,6 +60,21 @@ Selecciona la **trama número 16** y **responde** a las siguientes preguntas:
 Carga en **Wireshark** el fichero de captura **evp3-captura2.cap**
 
 Selecciona la **trama número 6** y **responde** a las siguientes preguntas:
+
+1. ¿Cuál es la dirección **IP origen** y la dirección **IP destino** del paquete?
+
+2. Indica el valor del **campo TTL** para este paquete
+
+3. ¿Las máquinas implicadas son **vecinas** y se están comunicando directamente? Justifica tu respuesta. En caso de que no sean vecinas indica el número de rúters que ha atravesado el paquete
+
+4. Indica cuál es la **longitud** del **campo de datos** de este datagrama IP
+
+5. Indica cuál es la **longitud total** de este datagrama IP
+
+6. ¿Esta datagra IP está fragmentando?
+
+7. ¿Qué protocolo de nivel superior a IP debe recibir, en la máquina de destino el mensaje de datos encapsulado dentro del datagrama? 
+
 
 ## Parte 2: TODO
 
