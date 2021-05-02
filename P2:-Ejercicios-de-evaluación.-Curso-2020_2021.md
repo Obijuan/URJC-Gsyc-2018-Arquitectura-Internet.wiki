@@ -52,7 +52,7 @@ Los nombres de los ordenadores deben seguir este patrón: `pcn-xxx`, donde `n` e
 
 4. Comprueba la conectividad entre las máquinas PC1 y PC2. **Adjunta un pantallazo** del terminal de la máquina PC1 donde se vea el comando que has usado y que demuestre que hay conectividad
 
-5. ¿Hay conectividad entre PC2 y la máquina cuya IP es 5.20.21.50?. Explicalo y adjunta un pantallazo del terminal de la máquina que corresponda mostrando lo que ha ocurrido
+5. ¿Hay conectividad entre PC2 y la máquina cuya IP es `5.20.21.50`?. Explicalo y **adjunta un pantallazo** del terminal de la máquina que corresponda mostrando lo que ha ocurrido
 
 6. Configura la red utilizando **archivos de configuración** de manera que al apagar las máquinas y volver a encenderlas mantengan las direcciones IP asignadas. Indica qué ficheros has editado en cada máquina y muestra su contenido
 
