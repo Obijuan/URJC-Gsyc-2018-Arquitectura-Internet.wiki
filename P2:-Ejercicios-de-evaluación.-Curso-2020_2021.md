@@ -32,7 +32,7 @@ Ficheros que debes **descargar** para realizar los ejercicios:
 
 * fichero1
 
-## Parte 1. xxxxx
+## Parte 1. Configuración de direcciones IP
 
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P2/Images/p2-01.png)
