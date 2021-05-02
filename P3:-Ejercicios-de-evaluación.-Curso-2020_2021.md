@@ -28,7 +28,13 @@
 
 * **Guión de la práctica en PDF**: evp3.pdf (opcional) (es lo mismo de esta wiki)
 
-## Parte 1: TODO
+## Parte 1: Análisis de la cabecera IP
+
+### Captura 1
+
+Carga en **Wireshark** el fichero de captura **evp3-captura1.cap**
+
+Selecciona la **trama número 16** y **responde** a las siguientes preguntas:
 
 
 
