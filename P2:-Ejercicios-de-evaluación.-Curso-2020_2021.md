@@ -46,11 +46,11 @@ Los nombres de los ordenadores deben seguir este patrón: `pcn-xxx`, donde `n` e
 | pc3-xxx        | ----            | 5.20.21.30   | -------        |
 | pc4-xxx        | ----            | 5.20.21.40   | -------        |
 
-2. Adjunta un pantallazo  de los terminales de cada máquina donde se vea el **comando** que has utilizado para la configuración de la red
+2. **Adjunta un pantallazo**  de los terminales de cada máquina donde se vea el **comando** que has utilizado para la configuración de la red
 
 3. Muestra **cuáles son las interfaces de red activas** de cada máquina. **Adjunta pantallazos** de los terminales de cada máquina, donde se vea el comando que has utilizado para ello
 
-4. Comprueba la conectividad entre las máquinas PC1 y PC2. **Adjunta un pantallazo del terminal de la máquina PC1 donde se vea el comando que has usado y que demuestre que hay conectividad
+4. Comprueba la conectividad entre las máquinas PC1 y PC2. **Adjunta un pantallazo** del terminal de la máquina PC1 donde se vea el comando que has usado y que demuestre que hay conectividad
 
 5. ¿Hay conectividad entre PC2 y la máquina cuya IP es 5.20.21.50?. Explicalo y adjunta un pantallazo del terminal de la máquina que corresponda mostrando lo que ha ocurrido
 
