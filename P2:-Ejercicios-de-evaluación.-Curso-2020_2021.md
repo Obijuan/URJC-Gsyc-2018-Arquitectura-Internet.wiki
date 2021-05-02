@@ -34,8 +34,21 @@ Ficheros que debes **descargar** para realizar los ejercicios:
 
 ## Parte 1. Configuración de direcciones IP
 
+**Crea** un **escenario** como el mostrado en la siguiente figura
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P2/Images/p2-01.png)
+
+Los nombres de los ordenadores deben seguir este patrón: `pc-xxx`, donde `xxx` lo debes sustituir por **tus iniciales**. Así, el escenario de la figura es el que ha creado el estudiante **Antonio González Martínez**, cuyas iniciales son `agm`
+
+1. **Configura** las **direcciones IP** de las máquinas del escenario usando los datos de la siguiente **tabla**. La información que no está proporcionada la debes deducir, de manera que la **configuración sea correcta**
+
+| Nombre máquina | Interfaz de red | Dirección IP | Máscara de red |
+|----------------|-----------------|--------------|----------------|
+| pc1-xxx        | eth0            | 5.20.21.10   | 255.255.255.0  |
+| pc2-xxx        | ----            | 5.20.21.20   | -------        |
+| pc3-xxx        | ----            | 5.20.21.30   | -------        |
+| pc4-xxx        | ----            | 5.20.21.40   | -------        |
+
 
 
 ## Parte 2. xxx
