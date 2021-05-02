@@ -29,10 +29,6 @@
 
 * **Guión de la práctica en PDF**: evp2.pdf (opcional) (es lo mismo de esta wiki)
 
-Ficheros que debes **descargar** para realizar los ejercicios:
-
-* fichero1
-
 ## Escenario 1
 
 **Crea** un **escenario** como el mostrado en la siguiente figura
