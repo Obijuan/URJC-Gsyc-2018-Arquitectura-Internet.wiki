@@ -58,7 +58,7 @@ Selecciona la **trama número 16** y **responde** a las siguientes preguntas:
 
 Carga en **Wireshark** el fichero de captura **evp3-captura2.cap**
 
-
+Selecciona la **trama número 6** y **responde** a las siguientes preguntas:
 
 ## Parte 2: TODO
 
