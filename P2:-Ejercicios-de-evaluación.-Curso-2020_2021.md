@@ -58,7 +58,7 @@ Los nombres de los ordenadores deben seguir este patrón: `pcn-xxx`, donde `n` e
 
 7. Al arrancar las máquinas, se configurarán automáticamente con sus IPs. Pero, antes de arrancar, ¿Qué comando habría que ejecutar en PC3 para probar la nueva configuración?
 
-8. Haz un ping de PC3 a PC4 y captura el tráfico desde PC4. Asegúrate de que al menos se capturen **4 mensajes de ping**, con sus correspondientes respuestas. Abre la captura con wireshark y adjunta un pantallazo donde se vean las tramas generadas. En este pantallazo la **ventana de wireshark** debe estar **encima de la de Netgui**, donde se vea al menos **el nombre de una máquina con tus iniciales**. Esto garantiza que ese pantallazo es único, y que se corresponde con tus ejercicios
+8. Haz un `ping` de PC3 a PC4 y captura el tráfico desde PC4. Asegúrate de que al menos se capturen **4 mensajes de ping**, con sus correspondientes respuestas. Abre la captura con wireshark y adjunta un pantallazo donde se vean las tramas generadas. En este pantallazo la **ventana de wireshark** debe estar **encima de la de Netgui**, donde se vea al menos **el nombre de una máquina con tus iniciales**. Esto garantiza que ese pantallazo es único, y que se corresponde con tus ejercicios
 
 9. Indica qué comandos has usado en PC3 y PC4. Muestra una captura del terminal de PC3 y del de PC4
 
