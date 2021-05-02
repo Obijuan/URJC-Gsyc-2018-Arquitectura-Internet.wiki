@@ -40,6 +40,24 @@ Carga en **Wireshark** el fichero de captura **evp3-captura1.cap**
 
 Selecciona la **trama número 16** y **responde** a las siguientes preguntas:
 
+1. ¿Cuál es la dirección **IP origen** y la dirección **IP destino** del paquete?
+
+2. Indica el valor del **campo TTL** para este paquete
+
+3. ¿Las máquinas implicadas son **vecinas** y se están comunicando directamente? Justifica tu respuesta
+
+4. Indica cuál es la **longitud** del **campo de datos** de este datagrama IP
+
+5. Indica cuál es la **longitud total** de este datagrama IP
+
+6. ¿Esta datagra IP está fragmentando?
+
+7. ¿Qué protocolo de nivel superior a IP debe recibir, en la máquina de destino el mensaje de datos encapsulado dentro del datagrama? 
+
+### Captura 2
+
+Carga en **Wireshark** el fichero de captura **evp3-captura2.cap**
+
 
 
 ## Parte 2: TODO
