@@ -38,7 +38,7 @@ Ficheros que debes **descargar** para realizar los ejercicios:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P2/Images/p2-01.png)
 
-Los nombres de los ordenadores deben seguir este patrón: `pc-xxx`, donde `xxx` lo debes sustituir por **tus iniciales**. Así, el escenario de la figura es el que ha creado el estudiante **Antonio González Martínez**, cuyas iniciales son `agm`
+Los nombres de los ordenadores deben seguir este patrón: `pcn-xxx`, donde `n` en el número de máquina y `xxx` lo debes sustituir por **tus iniciales**. Así, el escenario de la figura es el que ha creado el estudiante **Antonio González Martínez**, cuyas iniciales son `agm`
 
 1. **Configura** las **direcciones IP** de las máquinas del escenario usando los datos de la siguiente **tabla**. La información que no está proporcionada la debes deducir, de manera que la **configuración sea correcta**. Adjunta un **pantallazo** del escenario con las direcciones IP ya configuradas (que aparecen en azul)
 
@@ -67,8 +67,33 @@ Los nombres de los ordenadores deben seguir este patrón: `pc-xxx`, donde `xxx` 
 
 ## Escenario 2
 
+**Crea** un **escenario** como el mostrado en la siguiente figura
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P2/Images/p2-02.png)
 
+Los nombres de los ordenadores deben seguir este patrón: `pcn-xxx`, donde `n` en el número de máquina y `xxx` lo debes sustituir por **tus iniciales**. Y lo mismo para el rúter, cuyo nombre debe tener esta forma: `r1-xxx`. Así, el escenario de la figura es el que ha creado el estudiante **Antonio González Martínez**, cuyas iniciales son `agm`
 
+1. **Configura las direcciones IP** de **TODAS** las interfaces de red de las máquinas del escenario conforme al **siguiente criterio**. El primer *byte* de todas las IPs debe estar formado por los **dos primeros dígitos de tu DNI**, y el **segundo** por los dos siguientes. El resto de Bytes y la máscara de subred pueden ser las que tú elijas, pero compatibles con que los ordenadores pertenezcan a la misma subred. Por ejemplo, si el DNI de Antonio González Márquez es 1234567W, las direcciones IP deben ser de la forma `12.34.x.x`. La configuración debe ser **PERMANENTE** de manera que al apagar las máquinas y volver a arrancarlas la configuración no se pierda (Configura sólo las direcciones IP. **No añadas nada** relacionado con el **enRutamiento**, que se hará en los ejercicios de la práctica 3)
 
+Una vez configurado el escenario, **adjunta un pantallazo** en el que se puedan ver todas las máquinas con sus direcciones IP
 
+2. **Completa** esta tabla añadiendo todos los datos de configuración de tu escenario, para TODAS las interfaces de red
+
+| Nombre máquina | Interfaz de red | Dirección IP | Máscara de red |
+|----------------|-----------------|--------------|----------------|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+3. Indica la información del **fichero de configuración** de la red para el rúter r1
+
+4. ¿Hay conectividad entre PC1 y R1? Justifícalo poniendo un pantallazo en el que aparezcan los comandos que has usado y su resultado
+
+5. ¿Hay conectividad entre PC4 y R1? Justifícalo poniendo un pantallazo en el que aparezcan los comandos que has usado y su resultado
+
+6. ¿Hay conectividad entre PC1 y PC4? Justifícalo poniendo un pantallazo en el que aparezcan los comandos que has usado y su resultado
+
+7. Explica con detalle lo que ocurre en la conectividad entre PC1 y PC4
