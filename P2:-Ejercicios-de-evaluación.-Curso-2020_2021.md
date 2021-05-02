@@ -7,6 +7,7 @@
 ## Contenido
 
 1. [Escenario 1](#escenario-1)  
+2. [Escenario 2](#escenario-2)  
 
 
 # Ejercicios de Evaluación. P2: Direcciones IP
