@@ -32,7 +32,7 @@ Ficheros que debes **descargar** para realizar los ejercicios:
 
 * fichero1
 
-## Parte 1. Configuración de direcciones IP
+## Escenario 1
 
 **Crea** un **escenario** como el mostrado en la siguiente figura
 
@@ -40,7 +40,7 @@ Ficheros que debes **descargar** para realizar los ejercicios:
 
 Los nombres de los ordenadores deben seguir este patrón: `pc-xxx`, donde `xxx` lo debes sustituir por **tus iniciales**. Así, el escenario de la figura es el que ha creado el estudiante **Antonio González Martínez**, cuyas iniciales son `agm`
 
-1. **Configura** las **direcciones IP** de las máquinas del escenario usando los datos de la siguiente **tabla**. La información que no está proporcionada la debes deducir, de manera que la **configuración sea correcta**
+1. **Configura** las **direcciones IP** de las máquinas del escenario usando los datos de la siguiente **tabla**. La información que no está proporcionada la debes deducir, de manera que la **configuración sea correcta**. Adjunta un **pantallazo** del escenario con las direcciones IP ya configuradas (que aparecen en azul)
 
 | Nombre máquina | Interfaz de red | Dirección IP | Máscara de red |
 |----------------|-----------------|--------------|----------------|
@@ -49,9 +49,25 @@ Los nombres de los ordenadores deben seguir este patrón: `pc-xxx`, donde `xxx` 
 | pc3-xxx        | ----            | 5.20.21.30   | -------        |
 | pc4-xxx        | ----            | 5.20.21.40   | -------        |
 
+2. Adjunta un pantallazo  de los terminales de cada máquina donde se vea el **comando** que has utilizado para la configuración de la red
+
+3. Muestra **cuáles son las interfaces de red activas** de cada máquina. **Adjunta pantallazos** de los terminales de cada máquina, donde se vea el comando que has utilizado para ello
+
+4. Comprueba la conectividad entre las máquinas PC1 y PC2. **Adjunta un pantallazo del terminal de la máquina PC1 donde se vea el comando que has usado y que demuestre que hay conectividad
+
+5. ¿Hay conectividad entre PC2 y la máquina cuya IP es 5.20.21.50?. Explicalo y adjunta un pantallazo del terminal de la máquina que corresponda mostrando lo que ha ocurrido
+
+6. Configura la red utilizando **archivos de configuración** de manera que al apagar las máquinas y volver a encenderlas mantengan las direcciones IP asignadas. Indica qué ficheros has editado en cada máquina y muestra su contenido
+
+7. Al arrancar las máquinas, se configurarán automáticamente con sus IPs. Pero, antes de arrancar, ¿Qué comando habría que ejecutar en PC3 para probar la nueva configuración?
+
+8. Haz un ping de PC3 a PC4 y captura el tráfico desde PC4. Asegúrate de que al menos se capturen **4 mensajes de ping**, con sus correspondientes respuestas. Abre la captura con wireshark y adjunta un pantallazo donde se vean las tramas generadas. En este pantallazo la **ventana de wireshark** debe estar **encima de la de Netgui**, donde se vea al menos **el nombre de una máquina con tus iniciales**. Esto garantiza que ese pantallazo es único, y que se corresponde con tus ejercicios
+
+9. Indica qué comandos has usado en PC3 y PC4. Muestra una captura del terminal de PC3 y del de PC4
+
+## Escenario 2
 
 
-## Parte 2. xxx
 
 
 
