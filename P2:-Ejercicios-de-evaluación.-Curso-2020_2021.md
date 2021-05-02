@@ -16,7 +16,7 @@
 
 * 📅 **Fecha de entrega**: La fecha tope de entrega de estos ejercicios es el **xxxxx xx de xxxx de 2021 a las 23:59**.
 
-* 🔧️ **Herramientas software**: Utiliza NetGUI, Wireshark así como las herramientas Linux que se han ido introduciendo en las Prácticas, ara contestar las preguntas de cada apartado.
+* 🔧️ **Herramientas software**: Utiliza NetGUI, Wireshark y las herramientas Linux que se han ido introduciendo en las Prácticas, para contestar las preguntas de cada apartado.
 
 * 📄️ **Formato**: Puedes enviar tus respuestas en un fichero de procesador de textos (LibreOffice
   u OpenOffice) o en formato PDF. También es válido componer un documento con una herramienta
