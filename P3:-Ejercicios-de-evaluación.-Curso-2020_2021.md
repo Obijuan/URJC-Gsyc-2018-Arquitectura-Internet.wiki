@@ -31,6 +31,7 @@
 Ficheros que debes **descargar** para realizar los ejercicios:
 
 * **Captura 1**: [evp3-captura1.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P3/Download/evp3-captura1.cap)
+* **Captura 2**: [evp3-captura2.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P3/Download/evp3-captura2.cap)
 
 ## Parte 1: Análisis de la cabecera IP
 
