@@ -9,7 +9,7 @@
 1. xxx
 
 
-# Ejercicios de Evaluación. P2: Protocolos y Ethernet
+# Ejercicios de Evaluación. P2: Direcciones IP
 
 * ✈️ **Envío**: El envío se realizará a través del espacio de entrega habilitado en el apartado **Evaluación** de la página de la asignatura en Aula Virtual.
 
