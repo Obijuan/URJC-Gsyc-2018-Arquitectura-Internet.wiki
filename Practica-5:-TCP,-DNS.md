@@ -26,7 +26,7 @@ ello, pulsa en la pestaña **Time** , de esta forma podremos analizar lo que ha 
 
 ### Descargas
 
-* **Guión de la práctica en PDF**: P5-guion.pdf (opcional) (es lo mismo de esta wiki)  
+* **Guión de la práctica en PDF**: [P5-guion.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p5-tcp-dns/Download/P5-guion.pdf) (opcional) (es lo mismo de esta wiki)  
 * **Información adicional**: [herramientas-conexiones.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p5-tcp-dns/Download/herramientas-conexiones.pdf): Herramientas para el análisis de comunicaciones TCP/UDP
 
 Ficheros que debes **descargar** para realizar la práctica:
