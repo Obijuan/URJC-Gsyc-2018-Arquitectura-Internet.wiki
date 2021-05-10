@@ -27,7 +27,7 @@
 
 ### Descargas
 
-* **Guión de la práctica en PDF**: evp3.pdf (opcional) (es lo mismo de esta wiki)
+* **Guión de la práctica en PDF**: [p3ev.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P3/Download/P3ev.pdf) (opcional) (es lo mismo de esta wiki)
 
 Ficheros que debes **descargar** para realizar los ejercicios:
 
