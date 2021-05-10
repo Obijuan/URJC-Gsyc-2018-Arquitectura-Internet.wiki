@@ -39,6 +39,8 @@ Contesta a las siguientes preguntas:
 3. ¿Cuántos segmentos TCP se han enviado desde el servidor al cliente?  
 4. Indica qué extremo cierra antes la conexión (cliente o servidor)  
 
+### 1.2. Números de secuencia
+
 -------------------
 ## 1. Escenario A: Configuración enrutamiento IP
 
