@@ -117,11 +117,9 @@ En la **captura 4** (captura-4tcp-timeout-probes.cap) se muestra el **principio*
 1. El paquete **número 16** es una retransmisión, aunque Wireshark no lo etiqueta como tal:
  * a) Mirando la gráfica tcptrace , ¿cómo puede identificarse que dicho paquete 16 es una retransmisión?  
  * b) ¿Qué número de paquete es la primera transmisión de los bytes de datos que viajan en este paquete 16?  
-c) ¿Cuál ha sido el plazo de retransmisión aplicado a esa primera transmisión del paquete?
-d) Mirando la gráfica tcptrace , ¿vuelve a ser retransmitido este paquete en la conexión? ¿Con qué plazo de
-retransmisión? ¿Por qué?
-2. Identifica en la gráfica tcptrace otros segmentos que son retransmisión.
-3. En el momento de transmitir el paquete 18, ¿cuántos bytes están transmitidos y pendientes de que llegue su
-asentimiento? ¿Y cuántos paquetes (indica su número de paquete)?
-4. El paquete 19 es un asentimiento. ¿Cuántos bytes asiente? ¿Y cuántos segmentos?
-5. Identifica con ayuda de la gráfica tcptrace otros asentimientos que asienten varios paquetes a la vez.
+ * c) ¿Cuál ha sido el plazo de retransmisión aplicado a esa primera transmisión del paquete?
+ * d) Mirando la gráfica tcptrace , ¿vuelve a ser retransmitido este paquete en la conexión? ¿Con qué plazo de retransmisión? ¿Por qué?
+2. Identifica en la gráfica tcptrace otros segmentos que son retransmisión  
+3. En el momento de transmitir el paquete 18, ¿cuántos bytes están transmitidos y pendientes de que llegue su asentimiento? ¿Y cuántos paquetes (indica su número de paquete)?  
+4. El paquete 19 es un asentimiento. ¿Cuántos bytes asiente? ¿Y cuántos segmentos?  
+5. Identifica con ayuda de la gráfica tcptrace otros asentimientos que asienten varios paquetes a la vez  
