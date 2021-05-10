@@ -9,6 +9,7 @@
   * [1.1. Análisis inicial de la captura de TCP](#11-an%C3%A1lisis-inicial-de-la-captura-de-tcp)  
   * [1.2. Números de secuencia](#12-n%C3%BAmeros-de-secuencia)  
   * [1.3. RTT](#13-rtt)  
+  * [1.4. MSS](#14-mss)  
 
 # Práctica 5: TCP, DNS
 
