@@ -56,4 +56,6 @@ de los números relativos que muestra por omisión Wireshark
 Cuando hayas observado los números de secuencia reales, **vuelve a activar** la opción **Relative Sequence Numbers &
 Window Scaling** para que resulte más fácil analizar la captura en los siguientes apartados
 
+### 1.3. RTT
+
 
