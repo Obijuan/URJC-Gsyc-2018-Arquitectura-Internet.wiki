@@ -58,4 +58,10 @@ Window Scaling** para que resulte más fácil analizar la captura en los siguien
 
 ### 1.3. RTT
 
+Continúa analizando la captura 1
+
+1. Para cada uno de los segmentos de datos que envía el cliente al servidor, indica cuál es el RTT. Observa para ello
+los tiempos de envío de los segmentos y los de recepción de sus correspondientes asentimientos
+
+### 1.4. MSS
 
