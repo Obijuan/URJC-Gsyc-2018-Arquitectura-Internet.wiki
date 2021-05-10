@@ -26,6 +26,8 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 ## 1. Comunicación de aplicaciones usando el protocolo TCP
 
+### 1.1 Análisis inicial de la captura de TCP
+
 -------------------
 ## 1. Escenario A: Configuración enrutamiento IP
 
