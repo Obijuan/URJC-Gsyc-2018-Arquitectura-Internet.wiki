@@ -108,3 +108,21 @@ Wireshark los números de secuencia relativos al principio de la conexión. Ayud
 7. Identifica en la gráfica tcptrace de este sentido de la comunicación en qué otro periodo de tiempo se produce una situación similar a la que ocurre al enviarse el paquete número 13
 
 ### 1.6. Retransmisiones y asentimientos
+
+------------
+
+En la captura tcp-timeout-probes.cap se muestra el principio de una comunicación TCP. Para este apartado,
+utiliza en Wireshark los números de secuencia relativos al principio de la conexión.
+Ayudándote de la gráfica tcptrace , contesta a las siguientes preguntas relativas al sentido de comunicación 12.0.0.100
+→ 13.0.0.100:
+1. El paquete número 16 es una retransmisión, aunque Wireshark no lo etiqueta como tal:
+a) Mirando la gráfica tcptrace , ¿cómo puede identificarse que dicho paquete 16 es una retransmisión?
+b) ¿Qué número de paquete es la primera transmisión de los bytes de datos que viajan en este paquete 16?
+c) ¿Cuál ha sido el plazo de retransmisión aplicado a esa primera transmisión del paquete?
+d) Mirando la gráfica tcptrace , ¿vuelve a ser retransmitido este paquete en la conexión? ¿Con qué plazo de
+retransmisión? ¿Por qué?
+2. Identifica en la gráfica tcptrace otros segmentos que son retransmisión.
+3. En el momento de transmitir el paquete 18, ¿cuántos bytes están transmitidos y pendientes de que llegue su
+asentimiento? ¿Y cuántos paquetes (indica su número de paquete)?
+4. El paquete 19 es un asentimiento. ¿Cuántos bytes asiente? ¿Y cuántos segmentos?
+5. Identifica con ayuda de la gráfica tcptrace otros asentimientos que asienten varios paquetes a la vez.
