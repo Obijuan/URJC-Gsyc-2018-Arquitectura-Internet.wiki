@@ -27,7 +27,7 @@
 
 ### Descargas
 
-* **Guión de la práctica en PDF**: evp2.pdf (opcional) (es lo mismo de esta wiki)
+* **Guión de la práctica en PDF**: [p2ev.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P2/Download/p2ev.pdf) (opcional) (es lo mismo de esta wiki)
 
 ## Escenario 1
 
