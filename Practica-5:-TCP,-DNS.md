@@ -35,6 +35,7 @@ Ficheros que debes **descargar** para realizar la práctica:
 * **Captura 2**: [captura-2-tcp-mss-pmtu.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p5-tcp-dns/Download/captura-2-tcp-mss-pmtu.cap)  
 * **Captura 3**: [captura-3-tcp-window.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p5-tcp-dns/Download/captura-3-tcp-window.cap)  
 * **Captura 4**: [captura-4-tcp-timeout-probes.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p5-tcp-dns/Download/captura-4-tcp-timeout-probes.cap)  
+* **Captura 5**: [captura-5-nav-web-browser.pcap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p5-tcp-dns/Download/captura-5-nav-web-browser.pcap)
 
 
 ## 1. Comunicación de aplicaciones usando el protocolo TCP
