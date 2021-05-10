@@ -34,10 +34,10 @@ Utilizando Wireshark, abre la captura 1 (captura-1-tcp.cap). En ella se muestra 
 
 Contesta a las siguientes preguntas:
 
-* 1. ¿Cuál es la dirección IP y el puerto del cliente TCP y la dirección IP y el puerto del servidor TCP?  
-* 2. ¿Cuántos segmentos TCP se han enviado desde el cliente al servidor?
-* 3. ¿Cuántos segmentos TCP se han enviado desde el servidor al cliente?
-* 4. Indica qué extremo cierra antes la conexión (cliente o servidor).
+1. ¿Cuál es la dirección IP y el puerto del cliente TCP y la dirección IP y el puerto del servidor TCP?  
+2. ¿Cuántos segmentos TCP se han enviado desde el cliente al servidor?  
+3. ¿Cuántos segmentos TCP se han enviado desde el servidor al cliente?  
+4. Indica qué extremo cierra antes la conexión (cliente o servidor)  
 
 -------------------
 ## 1. Escenario A: Configuración enrutamiento IP
