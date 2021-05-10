@@ -11,6 +11,7 @@
 * [Práctica-2: Direcciones IP](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Practica-2:-Direcciones-IP)  
 * [Práctica-3: Protocolos IP e ICMP](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Practica-3:-Protocolos-IP-e-ICMP)  
 * [Práctica-4: Enrutamiento IP, ARP, UDP y TCP](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Practica-4:-Enrutamiento-IP,-arp,-udp-y-tcp)  
+* [Práctica-5: TCP. DNS](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/Practica-5:-TCP,-DNS)  
 
 ### Ejercicios de evaluación
 
