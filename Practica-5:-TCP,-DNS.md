@@ -71,20 +71,13 @@ Abre ahora el archivo de captura 2 (captura-2-tcp-mss-pmtu.cap). En ella se mues
 
 Contesta a las siguientes preguntas:
 
--------------
+1. Indica cuál es el **valor anunciado** de **MSS** en las cabeceras opcionales de los **paquetes SYN** de los dos sentidos de la conexión. Dados estos dos valores, indica qué tamaño de datos crees usarán ambos sentidos de la conexión si tienen que enviar datos
 
-1. Indica cuál es el valor anunciado de MSS en las cabeceras opcionales de los paquetes SYN de los dos sentidos de
-la conexión. Dados estos dos valores, indica qué tamaño de datos crees usarán ambos sentidos de la conexión si
-tienen que enviar datos.
-2. Mira los tamaños de las cabeceras de los distintos segmentos, medidos en palabras de 4 bytes y razona por qué
-no todos los segmentos tienen el mismo tamaño. ¿Crees que el tamaño de la cabecera puede influir en el tamaño
-máximo de datos que posteriormente utilizará TCP para enviar segmentos?
-3. Teniendo en cuenta que en el instante en el que se envía el segmento número 4, la máquina 11.0.0.11 tenía más
-de 2.000 bytes de datos que enviar a la máquina 12.0.0.12, ¿por qué envía menos? ¿Cuántos bytes envía en ese
-segmento 4? ¿Cómo se justifica el número de bytes de datos que contiene el segmento 4 dados los valores de
-MSS anunciados en los segmentos SYN?
-4. Explica qué tipo de paquete son los paquetes 5 y 7 de la captura. ¿Qué significan y cuál puede ser la razón de que
-se hayan enviado? ¿Qué campo de la cabecera IP de los paquetes 4 y 6 ha provocado que se envíen los paquetes
-5 y 7?
-5. Mira el paquete 8 de la captura. ¿Por qué se retransmite este segmento? Comprueba el tamaño de su campo de
-datos. Explica la relación de este valor con la información contenida en los paquetes 5 y 7.
+2. Mira los **tamaños de las cabeceras** de los distintos segmentos, medidos en palabras de **4 bytes** y razona por qué no todos los segmentos tienen el mismo tamaño. ¿Crees que el tamaño de la cabecera puede influir en el tamaño máximo de datos que posteriormente utilizará TCP para enviar segmentos?
+
+3. Teniendo en cuenta que en el instante en el que se envía el **segmento número 4**, la máquina 11.0.0.11 tenía más de 2.000 bytes de datos que enviar a la máquina 12.0.0.12, ¿por qué envía menos? ¿Cuántos bytes envía en ese segmento 4? ¿Cómo se justifica el número de bytes de datos que contiene el segmento 4 dados los valores de MSS anunciados en los segmentos SYN?
+
+4. Explica qué tipo de paquete son los **paquetes 5** y **7** de la captura. ¿Qué significan y cuál puede ser la razón de que se hayan enviado? ¿Qué campo de la cabecera IP de los paquetes 4 y 6 ha provocado que se envíen los paquetes 5 y 7?
+
+5. Mira el **paquete 8** de la captura. ¿Por qué se retransmite este segmento? Comprueba el tamaño de su campo de
+datos. Explica la relación de este valor con la información contenida en los paquetes 5 y 7
