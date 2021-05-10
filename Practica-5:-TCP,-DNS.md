@@ -130,18 +130,14 @@ En la **captura 4** (captura-4tcp-timeout-probes.cap) se muestra el **principio*
 
 --------------
 
-Tal y como hemos visto en teoría, el servicio DNS ofrece mecanismos para poder descubrir la dirección IP que
-corresponde a una máquina con la que queremos establecer un diálogo a nivel de transporte (con TCP o UDP). Uno de
-los ejemplos más típicos de uso de este servicio es al utilizar un navegador web.
-El archivo de captura nav-web-browser.pcap contiene un extracto de una captura original de tráfico de red con
-Wireshark. Abre ese archivo con Wireshark y contesta a las siguientes preguntas:
-1. ¿Cuántas solicitudes de resolución de la IP correspondiente a un FQDN se realizan en esta captura? Identifica,
-concretamente, cuáles son los FQDN cuya dirección IP se solicita, así como la IP que el servicio DNS informa que
-corresponde a esos nombres de dominio. ¿Qué dirección IP tiene el servidor DNS que contesta?
-2. Dibuja un pequeño diagrama en el que se indique cúantos diálogos TCP puedes idetificar en esta captura. Para
-cada diálo TCP debes indicar:
-La IP de la máquina cliente y la IP del servidor, así como el puerto de comunicación empleado en ambos
-extremos.
-Los números de secuencia anunciados en la apertura de cada conexión por ambos extremos.
-¿Cuántos de los diálogos TCP abiertos finalizan correctamente? Indica, concretamente, el número de trama
-capturada en Wireshark que corresponde a los segmentos TCP intercambiados para cerrar cada conexión.
+Tal y como hemos visto en teoría, el **servicio DNS** ofrece mecanismos para poder **descubrir la dirección IP** que corresponde a una máquina con la que queremos establecer un diálogo a nivel de transporte (con TCP o UDP). Uno de los ejemplos más típicos de uso de este servicio es al utilizar un navegador web
+
+El archivo de **captura 5** (captura-5-nav-web-browser.pcap) contiene un extracto de una captura original de tráfico de red con Wireshark. Abre ese archivo con Wireshark y contesta a las siguientes preguntas:
+
+1. ¿Cuántas solicitudes de resolución de la IP correspondiente a un FQDN se realizan en esta captura? Identifica, concretamente, cuáles son los FQDN cuya dirección IP se solicita, así como la IP que el servicio DNS informa que corresponde a esos nombres de dominio. ¿Qué dirección IP tiene el servidor DNS que contesta?
+
+2. Dibuja un pequeño diagrama en el que se indique cúantos diálogos TCP puedes idetificar en esta captura. Para cada diálo TCP debes indicar:
+
+* La IP de la máquina cliente y la IP del servidor, así como el puerto de comunicación empleado en ambos extremos  
+* Los números de secuencia anunciados en la apertura de cada conexión por ambos extremos
+* ¿Cuántos de los diálogos TCP abiertos finalizan correctamente? Indica, concretamente, el número de trama capturada en Wireshark que corresponde a los segmentos TCP intercambiados para cerrar cada conexión
