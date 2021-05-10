@@ -10,6 +10,7 @@
   * [1.2. Números de secuencia](#12-n%C3%BAmeros-de-secuencia)  
   * [1.3. RTT](#13-rtt)  
   * [1.4. MSS](#14-mss)  
+  * [1.5. Funcionamiento básico de la ventana anunciada](#15-funcionamiento-b%C3%A1sico-de-la-ventana-anunciada)  
 
 # Práctica 5: TCP, DNS
 
