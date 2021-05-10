@@ -106,3 +106,4 @@ Wireshark los números de secuencia relativos al principio de la conexión. Ayud
 
 7. Identifica en la gráfica tcptrace de este sentido de la comunicación en qué otro periodo de tiempo se produce una situación similar a la que ocurre al enviarse el paquete número 13
 
+### 1.6. Retransmisiones y asentimientos
