@@ -24,7 +24,7 @@ ello, pulsa en la pestaña **Time** , de esta forma podremos analizar lo que ha 
 
 Ficheros que debes **descargar** para realizar la práctica:
 
-* **Captura 1**: 
+* **Captura 1**: [captura-1-tcp.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p5-tcp-dns/Download/captura-1-tcp.cap)  
 
 ## 1. Comunicación de aplicaciones usando el protocolo TCP
 
