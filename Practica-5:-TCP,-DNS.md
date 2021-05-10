@@ -11,6 +11,7 @@
   * [1.3. RTT](#13-rtt)  
   * [1.4. MSS](#14-mss)  
   * [1.5. Funcionamiento básico de la ventana anunciada](#15-funcionamiento-b%C3%A1sico-de-la-ventana-anunciada)  
+  * [1.6. Retransmisiones y asentimientos](#16-retransmisiones-y-asentimientos)  
 
 # Práctica 5: TCP, DNS
 
