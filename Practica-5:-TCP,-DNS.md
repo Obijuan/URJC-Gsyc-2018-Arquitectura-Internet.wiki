@@ -29,6 +29,7 @@ Ficheros que debes **descargar** para realizar la práctica:
 
 * **Captura 1**: [captura-1-tcp.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p5-tcp-dns/Download/captura-1-tcp.cap)  
 * **Captura 2**: [captura-2-tcp-mss-pmtu.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p5-tcp-dns/Download/captura-2-tcp-mss-pmtu.cap)  
+* **Captura 3**: [captura-3-tcp-window.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p5-tcp-dns/Download/captura-3-tcp-window.cap)  
 
 ## 1. Comunicación de aplicaciones usando el protocolo TCP
 
