@@ -14,6 +14,7 @@
 
 En esta práctica continuaremos aprendiendo sobre el funcionamiento básico del **protocolo de nivel de transporte
 TCP**, así como también sobre el **servicio DNS**  
+
 ⚠️ **Nota importante**: Al cargar capturas en Wireshark es necesario **ordenar los paquetes** por su **marca de tiempo**. Para
 ello, pulsa en la pestaña **Time** , de esta forma podremos analizar lo que ha ocurrido ordenadamente, siguiendo el eje temporal
 
