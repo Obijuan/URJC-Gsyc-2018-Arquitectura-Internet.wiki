@@ -90,7 +90,7 @@ datos. Explica la relación de este valor con la información contenida en los p
 
 
 En la **captura 3** (captura-3-tcp-window.cap) se muestra el **principio** de una **comunicación TCP**. Para este apartado, utiliza en
-Wireshark los números de secuencia relativos al principio de la conexión. Ayudándote de la gráfica tcptrace 1, en la segunda sección Análisis de gráficas tcptrace de conexiones TCP, contesta a las siguientes preguntas relativas al sentido de comunicación 12.0.0.100 → 13.0.0.100:  
+Wireshark los números de secuencia relativos al principio de la conexión. Ayudándote de la gráfica `tcptrace` (Consulta el documento *Herramientas para el análisis de comunicaciones TCP/UDP*), en la segunda sección Análisis de gráficas tcptrace de conexiones TCP, contesta a las siguientes preguntas relativas al sentido de comunicación 12.0.0.100 → 13.0.0.100:  
 
 1. ¿Cuál es el número de secuencia del primer byte de datos contenido en el paquete número 6?  
 
