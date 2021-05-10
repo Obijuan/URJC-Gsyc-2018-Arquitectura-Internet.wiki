@@ -6,6 +6,7 @@
 ## Contenido
 
 * [1. Comunicación de aplicaciones usando el protocolo TCP](#1-comunicaci%C3%B3n-de-aplicaciones-usando-el-protocolo-tcp)  
+  * [1.1. Análisis inicial de la captura de TCP](#11-an%C3%A1lisis-inicial-de-la-captura-de-tcp)  
 
 # Práctica 5: TCP, DNS
 
