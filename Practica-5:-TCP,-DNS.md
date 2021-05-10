@@ -128,8 +128,6 @@ En la **captura 4** (captura-4tcp-timeout-probes.cap) se muestra el **principio*
 
 ## 2. Tráfico DNS y HTTP
 
---------------
-
 Tal y como hemos visto en teoría, el **servicio DNS** ofrece mecanismos para poder **descubrir la dirección IP** que corresponde a una máquina con la que queremos establecer un diálogo a nivel de transporte (con TCP o UDP). Uno de los ejemplos más típicos de uso de este servicio es al utilizar un navegador web
 
 El archivo de **captura 5** (captura-5-nav-web-browser.pcap) contiene un extracto de una captura original de tráfico de red con Wireshark. Abre ese archivo con Wireshark y contesta a las siguientes preguntas:
