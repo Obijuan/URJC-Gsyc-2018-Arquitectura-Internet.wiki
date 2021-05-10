@@ -86,21 +86,21 @@ datos. Explica la relación de este valor con la información contenida en los p
 
 ### 1.5. Funcionamiento básico de la ventana anunciada
 
------------------------
 
-En la captura tcp-window.cap se muestra el principio de una comunicación TCP. Para este apartado, utiliza en
-Wireshark los números de secuencia relativos al principio de la conexión.
-Ayudándote de la gráfica tcptrace 1 , en la segunda sección Análisis de gráficas tcptrace de conexiones TCP, contesta
-a las siguientes preguntas relativas al sentido de comunicación 12.0.0.100 → 13.0.0.100:
-1. ¿Cuál es el número de secuencia del primer byte de datos contenido en el paquete número 6?
-2. ¿Cuál es el número de secuencia del último byte de datos contenido en el paquete número 6?
-3. El paquete número 7, ¿cuántos bytes de datos asiente?
-4. En el momento de enviar el paquete número 8, ¿cuál es el último valor de ventana anunciada por el receptor que
-ha recibido el emisor? ¿En qué número de paquete venía anunciado? ¿Cuántos bytes de datos puede enviar como
-máximo el emisor en ese momento, en uno o más segmentos, antes de volver a recibir otro ACK del receptor?
-5. En el momento de enviar el paquete número 13, ¿cuál es el último valor de ventana anunciada por el receptor que
-ha recibido el emisor? ¿En qué número de paquete venía anunciado? ¿Cuántos bytes de datos puede enviar como
-máximo el emisor en ese momento, en uno o más segmentos, antes de volver a recibir otro ACK del receptor?
-6. ¿Podría haber enviado el emisor un segmento con datos nuevos en el instante 0.321000 segundos? ¿Por qué?
-7. Identifica en la gráfica tcptrace de este sentido de la comunicación en qué otro periodo de tiempo se produce
-una situación similar a la que ocurre al enviarse el paquete número 13
+En la **captura 3** (captura-3-tcp-window.cap) se muestra el **principio** de una **comunicación TCP**. Para este apartado, utiliza en
+Wireshark los números de secuencia relativos al principio de la conexión. Ayudándote de la gráfica tcptrace 1, en la segunda sección Análisis de gráficas tcptrace de conexiones TCP, contesta a las siguientes preguntas relativas al sentido de comunicación 12.0.0.100 → 13.0.0.100:  
+
+1. ¿Cuál es el número de secuencia del primer byte de datos contenido en el paquete número 6?  
+
+2. ¿Cuál es el número de secuencia del último byte de datos contenido en el paquete número 6?  
+
+3. El paquete número 7, ¿cuántos bytes de datos asiente?  
+
+4. En el momento de enviar el paquete número 8, ¿cuál es el último valor de ventana anunciada por el receptor que ha recibido el emisor? ¿En qué número de paquete venía anunciado? ¿Cuántos bytes de datos puede enviar como máximo el emisor en ese momento, en uno o más segmentos, antes de volver a recibir otro ACK del receptor?
+
+5. En el momento de enviar el paquete número 13, ¿cuál es el último valor de ventana anunciada por el receptor que ha recibido el emisor? ¿En qué número de paquete venía anunciado? ¿Cuántos bytes de datos puede enviar como máximo el emisor en ese momento, en uno o más segmentos, antes de volver a recibir otro ACK del receptor?
+
+6. ¿Podría haber enviado el emisor un segmento con datos nuevos en el instante 0.321000 segundos? ¿Por qué?  
+
+7. Identifica en la gráfica tcptrace de este sentido de la comunicación en qué otro periodo de tiempo se produce una situación similar a la que ocurre al enviarse el paquete número 13
+
