@@ -105,6 +105,8 @@ TODO:
 * Dibujo en binario con la separación
 * Ejemplos de red local con varias máquinas y sus IPs
 
+# Configuración de redes IP
+
 TODO:
 
 * Configuración de redes ip con ifconfig
