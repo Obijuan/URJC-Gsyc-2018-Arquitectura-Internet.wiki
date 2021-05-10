@@ -11,30 +11,22 @@
 
 ## Resumen
 
--------------------------
-
-En la **primera parte** de esta práctica se afianzan los siguientes conceptos y capacidades:
-* Trabajar con escenarios de red preconfigurados
-* Estudiar las direcciones IP y las tablas de encaminamiento existentes en máquinas preconfiguradas
-* Realizar cambios a tablas de encaminamiento para cumplir las condiciones pedidas
-* Elegir direcciones IP y máscaras de subred apropiadas
-* Estudiar la salida del comando `traceroute` para deducir las rutas entre máquinas
-
-En la **segunda parte** de la práctica se cubre el funcionamiento básico de los **protocolos de nivel de transporte** UDP y TCP.
-
-**Nota**: Al cargar capturas en Wireshark es necesario ordenar los paquetes por su marca de tiempo, pulsando en la pestaña Time, de esta forma podremos analizar lo que ha ocurrido ordenadamente siguiendo el eje temporal.
+En esta práctica continuaremos aprendiendo sobre el funcionamiento básico del **protocolo de nivel de transporte
+TCP**, así como también sobre el **servicio DNS**
+⚠️ **Nota importante**: Al cargar capturas en Wireshark es necesario **ordenar los paquetes** por su **marca de tiempo**. Para
+ello, pulsa en la pestaña **Time** , de esta forma podremos analizar lo que ha ocurrido ordenadamente, siguiendo el eje temporal
 
 ### Descargas
 
-* **Guión de la práctica en PDF**: [P4-guion.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Download/P4-guion.pdf) (opcional) (es lo mismo de esta wiki)
+* **Guión de la práctica en PDF**: P5-guion.pdf (opcional) (es lo mismo de esta wiki)
 
 Ficheros que debes **descargar** para realizar la práctica:
 
-* **Captura 1**: [p4-udp.cap](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Download/p4-udp.cap)  
-* **Escenarios de red**: 
-  * **Escenario A**: [lab-p4-a.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Download/lab-p4-a.zip) 
-  * **Escenario B**: [lab-p4-b.zip](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/p4-ip-arp-udp-tcp/Download/lab-p4-b.zip)  
+* **Captura 1**: 
 
+## 1. Comunicación de aplicaciones usando el protocolo TCP
+
+-------------------
 ## 1. Escenario A: Configuración enrutamiento IP
 
 Descarga el fichero **lab-p4-a.zip**, que contiene un escenario de red y descomprímelo. Lanza ahora NetGUI. En el menú, elige File → Open y selecciona la carpeta **lab-p4-a**. Verás aparecer la siguiente red:
