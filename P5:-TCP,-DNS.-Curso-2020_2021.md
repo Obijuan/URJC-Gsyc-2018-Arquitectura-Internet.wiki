@@ -82,6 +82,10 @@ Abre la **captura 4** y contesta a las siguientes preguntas:
 3. En el momento de transmitir el paquete 18, ¿cuántos bytes están transmitidos y pendientes de que llegue su asentimiento?  
 4. El paquete 19, ¿Cuántos bytes y segmentos asiente?  
 
+## Tráfico DNS y HTTP
+
+
+
 TODO
 
 
