@@ -43,7 +43,9 @@ Abre la **captura 1** y contesta a las siguientes preguntas:
 3. ¿Cuántos segmentos TCP se han enviado desde el servidor al cliente?  
 4. Indica qué extremo cierra antes la conexión (cliente o servidor)  
 5. ¿Cuántos bytes de datos envía el servidor al cliente? Razona la respuesta. Indica cuáles son los números de secuencia del SYN y del FIN que envía el servidor, y qué relación tienen con la cantidad de datos enviada por el servidor al cliente
-6. ¿Cuántos bytes de datos envía el cliente al servidor? Razona la respuesta. Indica cuáles son los números de secuencia del SYN y del FIN que envía el cliente, y qué relación tienen con la cantidad de datos enviada por el cliente al servidor
+6. ¿Cuántos bytes de datos envía el cliente al servidor? Razona la respuesta. Indica cuáles son los números de secuencia del SYN y del FIN que envía el cliente, y qué relación tienen con la cantidad de datos enviada por el cliente al servidor  
+7. Para cada uno de los segmentos de datos que envía el cliente al servidor, indica cuál es el RTT. Observa para ello
+los tiempos de envío de los segmentos y los de recepción de sus correspondientes asentimientos  
 
 TODO
 
