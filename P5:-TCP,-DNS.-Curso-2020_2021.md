@@ -11,7 +11,7 @@
   * [Captura 2](#captura-2)  
   * [Captura 3](#captura-3)  
   * [Captura 4](#captura-4)  
-
+* [Parte II: Tráfico DNS y HTTP](#parte-ii-tr%C3%A1fico-dns-y-http)  
 
 # Ejercicios de Evaluación. P5: TCP. DNS
 
