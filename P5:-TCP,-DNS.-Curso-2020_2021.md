@@ -62,6 +62,16 @@ Abre la **captura 2** y contesta a las siguientes preguntas:
 
 ### Captura 3
 
+Abre la **captura 3** y contesta a las siguientes preguntas:
+
+1. ¿Cuales son los números de secuencia relativos del primer byte y del último del paquete 6?  
+2. Tras el envío del paquete 7 y antes de recibir el paquete 8, ¿Cuántos bytes como máximo podría enviar el emisor (en uno o varios paquetes)?  
+3. Tras recibirse el paquete 8, ¿Cuántos bytes como máximo se puede enviar el emisor (en uno o varios paquetes)?  
+4. Si en el instante 0.310000 el emisor quiere enviar más datos, ¿Podría hacerlo?  
+5. Si en el instalte 0.350000 el emisor queire enviar más datos, ¿Podría hacerlo?  
+6. Explica la diferencia que existe, si la hay, entre la situación de la pregunta 4 y la pregunta 5  
+
+### Captura 4
 
 
 TODO
