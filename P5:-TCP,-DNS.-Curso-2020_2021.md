@@ -34,12 +34,16 @@ Ficheros que debes **descargar** para realizar los ejercicios:
 
 ## Parte I: TCP
 
+### Captura 1
+
 Abre la **captura 1** y contesta a las siguientes preguntas:
 
 1. ¿Cuál es la dirección IP y el puerto del cliente TCP y la dirección IP y el puerto del servidor TCP?  
 2. ¿Cuántos segmentos TCP se han enviado desde el cliente al servidor?   
 3. ¿Cuántos segmentos TCP se han enviado desde el servidor al cliente?  
 4. Indica qué extremo cierra antes la conexión (cliente o servidor)  
+5. ¿Cuántos bytes de datos envía el servidor al cliente? Razona la respuesta. Indica cuáles son los números de secuencia del SYN y del FIN que envía el servidor, y qué relación tienen con la cantidad de datos enviada por el servidor al cliente
+6. ¿Cuántos bytes de datos envía el cliente al servidor? Razona la respuesta. Indica cuáles son los números de secuencia del SYN y del FIN que envía el cliente, y qué relación tienen con la cantidad de datos enviada por el cliente al servidor
 
 TODO
 
