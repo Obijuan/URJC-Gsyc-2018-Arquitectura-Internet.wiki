@@ -34,21 +34,14 @@ Ficheros que debes **descargar** para realizar los ejercicios:
 
 ## Parte I: TCP
 
--------------------------
+Abre la **captura 1** y contesta a las siguientes preguntas:
 
+1. ¿Cuál es la dirección IP y el puerto del cliente TCP y la dirección IP y el puerto del servidor TCP?  
+2. ¿Cuántos segmentos TCP se han enviado desde el cliente al servidor?   
+3. ¿Cuántos segmentos TCP se han enviado desde el servidor al cliente?  
+4. Indica qué extremo cierra antes la conexión (cliente o servidor)  
 
-## Parte I: Enrutamiento IP
-
-Descomprime el escenario y ábrelo con Netgui. Arranca todas las máquinas
-
-1. Obtén las **tablas de enrutamiento** de **TODAS las máquinas** que estén configuradas e indica el **comando** que hay que usar. Adjunta pantallazos de los resultados en el terminal en todas las máquinas
-
-2. Comprueba si pc2 y pc4 pueden intercambiar datagramas. Indica el comando que has usado para ello, la salida que produce y porqué deduces que hay conectividad
-
-## Parte II: ARP
-
-7. Partimos del escenario que ya tenías configurado en el apartado 6. Asegúrate que hay conectividad entre PC2 y PC4 a través de r5. Cierra todas las máquinas y arranca sólo PC2, PC4 y r5. Completa la siguiente tabla:
-
+TODO
 
 
 
