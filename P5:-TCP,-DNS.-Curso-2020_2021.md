@@ -74,7 +74,9 @@ Abre la **captura 3** y contesta a las siguientes preguntas:
 
 ### Captura 4
 
+Abre la **captura 4** y contesta a las siguientes preguntas:
 
+1. dd
 TODO
 
 
