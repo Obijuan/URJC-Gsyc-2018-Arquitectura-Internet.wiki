@@ -39,7 +39,7 @@ Ficheros que debes **descargar** para realizar los ejercicios:
 
 Descomprime el escenario y ábrelo con Netgui. Arranca todas las máquinas
 
-1. Obtén las **tablas de enrutamiento** de TODAS las máquinas que estén configuradas e indica el comando que hay que usar. Adjunta pantallazos de los resultados en el terminal en todas las máquinas
+1. Obtén las **tablas de enrutamiento** de **TODAS las máquinas** que estén configuradas e indica el **comando** que hay que usar. Adjunta pantallazos de los resultados en el terminal en todas las máquinas
 
 2. Comprueba si pc2 y pc4 pueden intercambiar datagramas. Indica el comando que has usado para ello, la salida que produce y porqué deduces que hay conectividad
 
