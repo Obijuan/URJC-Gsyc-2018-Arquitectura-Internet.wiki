@@ -7,7 +7,10 @@
 ## Contenido
 
 * [Parte I: TCP](#parte-i-tcp)  
-  * 
+  * [Captura 1](#captura-1)  
+  * [Captura 2](#captura-2)  
+  * [Captura 3](#captura-3)  
+  * [Captura 4](#captura-4)  
 
 
 # Ejercicios de Evaluación. P5: TCP. DNS
