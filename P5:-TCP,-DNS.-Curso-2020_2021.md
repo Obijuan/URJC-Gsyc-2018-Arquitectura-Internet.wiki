@@ -84,11 +84,14 @@ Abre la **captura 4** y contesta a las siguientes preguntas:
 
 ## Tráfico DNS y HTTP
 
+Abre la **captura 5** y contesta a las siguientes preguntas:
 
-
-TODO
-
-
+1. ¿Cuántas solicitudes de resolución de la IP correspondiente a un FQDN se realizan en esta captura? 
+2. Indica cuáles son los FQDN cuya dirección IP se solicita, así como la IP que el servicio DNS informa que corresponde a esos nombres de dominio. 
+3. ¿Qué dirección IP tiene el servidor DNS que se está utilizando?
+4. ¿Cuántos diálogos TCP hay?  
+5. Indica la IP del cliente y del servidor, así como puertos empleados para cada diálogo
+6. ¿Cual es la misión del paquete 64?
 
 
 
