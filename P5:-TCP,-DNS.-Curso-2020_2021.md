@@ -47,6 +47,18 @@ Abre la **captura 1** y contesta a las siguientes preguntas:
 7. Para cada uno de los segmentos de datos que envía el cliente al servidor, indica cuál es el RTT. Observa para ello
 los tiempos de envío de los segmentos y los de recepción de sus correspondientes asentimientos  
 
+### Captura 2
+
+Abre la **captura 2** y contesta a las siguientes preguntas:
+
+1. ¿Cual es el valor anunciado del **MSS** en ambos sentidos?    
+2. ¿Qué tamaño tienen las cabeceras de los segmentos 1, 19 y 20?  
+3. ¿Qué tamaño tienen los segmentos 4 y 6?  
+4. ¿Qué tamaño tienen los segmentos 8,9,12 y 13?  
+5. Explica si el segmento 4 está relacionado con los segmentos 8 y 9  
+6. Explica por qué aparece el paquete 5  
+
+
 TODO
 
 
