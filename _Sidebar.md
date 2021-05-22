@@ -20,6 +20,7 @@
 * [P2: Direcciones IP](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/P2:-Ejercicios-de-evaluaci%C3%B3n.-Curso-2020_2021)  
 * [P3: Protocolos IP e ICMP](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/P3:-Ejercicios-de-evaluaci%C3%B3n.-Curso-2020_2021)  
 * [P4: Enrutamiento IP. ARP. UDP y TCP](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/P4:-Ejercicios-de-evaluaci%C3%B3n.-Curso-2020_2021)  
+* [P5: TCP, DNS](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/wiki/P5:-TCP,-DNS.-Curso-2020_2021)  
 
 # Curso 2019/2020
 
