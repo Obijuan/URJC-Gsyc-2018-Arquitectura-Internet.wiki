@@ -9,6 +9,7 @@
 1. [Enrutamiento IP](#parte-i-enrutamiento-ip)  
 2. [ARP](#parte-ii-arp)  
 3. [UDP](#parte-iii-udp)  
+4. [TCP](#parte-iv-tcp)
 
 
 # Ejercicios de Evaluación. P4: Enrutamiento IP. ARP, UDP y TCP
