@@ -76,7 +76,11 @@ Abre la **captura 3** y contesta a las siguientes preguntas:
 
 Abre la **captura 4** y contesta a las siguientes preguntas:
 
-1. dd
+1. ¿Cuántos paquetes se han tenido que retransmitir? ¿Cuántas veces cada uno de ellos?  
+2. Del primer paquete retransmitido, ¿Cuál ha sido el plazo de la primera retransmisión?  
+3. En el momento de transmitir el paquete 18, ¿cuántos bytes están transmitidos y pendientes de que llegue su asentimiento?  
+4. El paquete 19, ¿Cuántos bytes y segmentos asiente?  
+
 TODO
 
 
