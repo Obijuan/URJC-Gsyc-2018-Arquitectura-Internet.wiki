@@ -17,7 +17,7 @@
 
 * ✈️ **Envío**: El envío se realizará a través del espacio de entrega habilitado en el apartado **Evaluación** de la página de la asignatura en Aula Virtual.
 
-* 📅 **Fecha de entrega**: La fecha tope de entrega de estos ejercicios es el **xxx de xxx de 2021 a las 23:59**.
+* 📅 **Fecha de entrega**: La fecha tope de entrega de estos ejercicios es el **Lunes 4 de Junio de 2021 a las 23:59**.
 
 * 🔧️ **Herramientas software**: Utiliza NetGUI, Wireshark y las herramientas Linux que se han ido introduciendo en las Prácticas, para contestar las preguntas de cada apartado.
 
@@ -30,7 +30,7 @@
 
 ### Descargas
 
-* **Guión de la práctica en PDF**: TODO (opcional) (es lo mismo de esta wiki)
+* **Guión de la práctica en PDF**: [P5ev.pdf](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-2021-Ej-Evaluacion/P5/Download/P5ev.pdf) (opcional) (es lo mismo de esta wiki)
 
 Ficheros que debes **descargar** para realizar los ejercicios:
 
