@@ -489,7 +489,7 @@ pc4:~#
 
 * Sol: En total se han capturado 14 tramas
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-iii/udp2-agm.png)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Arquitectura-Internet/raw/master/wiki/2020-mayo/bloque-iii/tcp-agm.png)
 
 25. Indica de entre todas las tramas capturadas cuáles son de apertura de la conexión, y cuáles de cierre
 
